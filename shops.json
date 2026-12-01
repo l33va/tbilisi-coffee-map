@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "shops": [
     {
       "id": "shavi-original",
@@ -4577,6 +4577,37 @@
       "place_id": "ChIJeQ3pcp8NREARRBuLgLeeTAQ",
       "note": "Brunch café on Chavchavadze Avenue with pancakes, salads and pastries. Open till 22:00.",
       "note_ka": "საუზმის კაფე ჭავჭავაძის გამზირზე, ბლინებით, სალათებით და ნამცხვრებით. ღიაა 22:00-მდე."
+    },
+    {
+      "id": "haus-by-roots",
+      "name": "HAUS by Roots",
+      "area": "Vera",
+      "address": "4 Vashlovani St",
+      "coords": [
+        41.70591,
+        44.7886879
+      ],
+      "hours": [
+        "09:00-22:00",
+        "09:00-22:00",
+        "09:00-22:00",
+        "09:00-22:00",
+        "09:00-24:00",
+        "09:00-24:00",
+        "09:00-24:00"
+      ],
+      "roasts": false,
+      "beans": false,
+      "brew": [
+        "espresso"
+      ],
+      "score": null,
+      "roaster": [
+        "Coffee LAB"
+      ],
+      "instagram": "roots.coffeeandmore",
+      "note": "Café and restaurant from the Roots team in Vera, with breakfast, lunch and dinner. Open till midnight Friday to Sunday.",
+      "note_ka": "Roots-ის გუნდის კაფე-რესტორანი ვერაზე, საუზმით, სადილით და ვახშმით. პარასკევიდან კვირამდე ღიაა შუაღამემდე."
     }
   ]
 }
