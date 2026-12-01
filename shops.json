@@ -4608,7 +4608,21 @@
       "instagram": "roots.coffeeandmore",
       "note": "Café and restaurant from the Roots team in Vera, with breakfast, lunch and dinner. Open till midnight Friday to Sunday.",
       "note_ka": "Roots-ის გუნდის კაფე-რესტორანი ვერაზე, საუზმით, სადილით და ვახშმით. პარასკევიდან კვირამდე ღიაა შუაღამემდე.",
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "photos": [
+        {
+          "src": "photos/haus-by-roots-1.webp",
+          "alt": "Bar with a black espresso machine and a cold-brew tower under an arched alcove"
+        },
+        {
+          "src": "photos/haus-by-roots-2.webp",
+          "alt": "Wooden shelf of books and objects beside tables on the terrazzo floor"
+        },
+        {
+          "src": "photos/haus-by-roots-3.webp",
+          "alt": "Latte beside the breakfast and coffee menus"
+        }
+      ]
     }
   ]
 }
