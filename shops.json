@@ -4598,7 +4598,8 @@
       "roasts": false,
       "beans": false,
       "brew": [
-        "espresso"
+        "espresso",
+        "batch"
       ],
       "score": null,
       "roaster": [
@@ -4621,7 +4622,12 @@
           "src": "photos/haus-by-roots-3.webp",
           "alt": "Latte beside the breakfast and coffee menus"
         }
-      ]
+      ],
+      "prices": {
+        "espresso": 8,
+        "cappuccino": 12,
+        "batch": 11
+      }
     }
   ]
 }
