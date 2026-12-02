@@ -457,6 +457,12 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 #fave-rows .row,#rows .row{transition:filter .42s ease,opacity .36s ease,transform .42s ease,background-color .11s ease}
 #fave-rows.busy .row:not(.pressed),#rows.busy .row:not(.pressed){transform:scale(.985);opacity:.9}
 #fave-rows .row.pressed,#rows .row.pressed{background:var(--press)}
+/* hold-and-drag to reorder favourites */
+#fave-rows .row{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+#fave-rows.sorting .row{transition:transform .22s cubic-bezier(.2,.8,.2,1)}
+#fave-rows .row.lift{position:relative;z-index:5;background:var(--bg);transition:none !important;
+  box-shadow:0 14px 34px var(--pill-shadow),inset 0 0 0 1px var(--hair);border-radius:14px}
+#fave-rows .row.lift .nm{filter:none !important;opacity:1 !important}
 #fave-rows .row.pressed .nm,#rows .row.pressed .nm,#rows .row.pressed .nmt{filter:blur(0) !important;opacity:1 !important}
 .glass{
   position:fixed;inset:0;z-index:2000;color:var(--fg);visibility:hidden;box-sizing:border-box;
@@ -1104,7 +1110,9 @@ function renderList(list){
 
 /* ---------- Favourites ---------- */
 const favBtn = id => { const on = favs.has(id); return `<button class="fav" type="button" data-fav="${esc(id)}" aria-pressed="${on}" aria-label="${on ? tr("Remove from favourites","რჩეულებიდან წაშლა") : tr("Add to favourites","რჩეულებში დამატება")}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart-${on ? "on" : "off"}"/></svg></button>`; };
-const faveList = () => { const now = tbilisiNow(); return SHOPS.filter(s => favs.has(s.id)).map(s => decorate(s, now)).sort(rank); };
+const faveList = () => { const now = tbilisiNow(), list = SHOPS.filter(s => favs.has(s.id)).map(s => decorate(s, now));
+  if(prefs.faveOrder !== "mine") return list.sort(rank);
+  const pos = new Map([...favs].map((id, i) => [id, i])); return list.sort((a, b) => pos.get(a.id) - pos.get(b.id)); };
 function renderFaves(){
   const now = tbilisiNow();
   const list = faveList();
@@ -1120,7 +1128,10 @@ function renderFaves(){
     </div>`;
     return;
   }
-  el.innerHTML = `<div class="legend">${tr("Open first · tap the heart to remove","ჯერ ღია · წასაშლელად დააჭირე გულს")}</div>` + list.map((s,i) => `
+  const mine = prefs.faveOrder === "mine";
+  el.innerHTML = `<div class="legend">${mine
+      ? tr("Your order · hold a shop to move it · ","შენი რიგი · გადასატანად დააჭირე და გეჭიროს · ") + `<button class="sortby" type="button" id="fave-auto">${tr("Open first","ჯერ ღია")}</button>`
+      : tr("Open first · hold a shop to move it · tap the heart to remove","ჯერ ღია · გადასატანად დააჭირე და გეჭიროს · წასაშლელად დააჭირე გულს")}</div>` + list.map((s,i) => `
     <article class="row ${s._f.cls}" data-id="${esc(s.id)}">
       <span class="ix">${String(i+1).padStart(2,"0")}</span>
       <div>
@@ -1696,7 +1707,70 @@ async function shareFaves(){
     if(err && err.name !== "AbortError") toast(tr("Couldn't make the picture. Try again.","სურათი ვერ შეიქმნა. სცადე თავიდან."));
   }finally{ if(btn) btn.disabled = false; }
 }
+/* ---------- Faves: hold a row, then drag it to a new place ---------- */
+(function(){
+  const box = document.getElementById("fave-rows"), scroller = document.getElementById("faves");
+  let timer = null, drag = null, startY = 0, startX = 0, justDropped = false;
+  const rows = () => [...box.querySelectorAll(".row")];
+  function cancelHold(){ clearTimeout(timer); timer = null; }
+  function begin(row, y){
+    const list = rows(), i = list.indexOf(row);
+    drag = {row, list, from:i, to:i, y0:y, scroll0:scroller.scrollTop, h:row.offsetHeight, mids:list.map(r => r.offsetTop + r.offsetHeight/2)};
+    box.classList.add("sorting"); row.classList.add("lift");
+    if(navigator.vibrate) try{ navigator.vibrate(12); }catch(e){}
+  }
+  function moveTo(y){
+    const d = drag, dy = (y - d.y0) + (scroller.scrollTop - d.scroll0);
+    d.row.style.transform = `translateY(${dy}px) scale(1.02)`;
+    const mid = d.mids[d.from] + dy; let to = d.from;
+    while(to < d.list.length - 1 && mid > d.mids[to + 1]) to++;
+    while(to > 0 && mid < d.mids[to - 1]) to--;
+    d.to = to;
+    d.list.forEach((r, i) => { if(r === d.row) return;
+      r.style.transform = (d.from < to && i > d.from && i <= to) ? `translateY(${-d.h}px)` : (d.from > to && i >= to && i < d.from) ? `translateY(${d.h}px)` : ""; });
+    // scroll along when dragging near the top or bottom
+    const r = scroller.getBoundingClientRect(), edge = 90;
+    d.auto = y < r.top + edge + 140 ? -8 : y > r.bottom - edge - 80 ? 8 : 0;
+    if(d.auto && !d.raf){ const step = () => { if(!drag || !drag.auto){ if(drag) drag.raf = 0; return; } scroller.scrollTop += drag.auto; moveTo(drag.lastY); drag.raf = requestAnimationFrame(step); }; d.raf = requestAnimationFrame(step); }
+  }
+  function end(commit){
+    const d = drag; drag = null; if(!d) return;
+    if(d.raf) cancelAnimationFrame(d.raf);
+    box.classList.remove("sorting"); d.row.classList.remove("lift");
+    d.list.forEach(r => r.style.transform = "");
+    if(commit && d.to !== d.from){
+      const ids = d.list.map(r => r.dataset.id); ids.splice(d.to, 0, ids.splice(d.from, 1)[0]);
+      // keep favourites that aren't on screen (e.g. not in shops.json any more) after the visible ones
+      const rest = [...favs].filter(id => !ids.includes(id));
+      favs.clear(); [...ids, ...rest].forEach(id => favs.add(id));
+      store.set("cm-favs", [...favs]);
+      if(prefs.faveOrder !== "mine"){ prefs.faveOrder = "mine"; store.set("cm-prefs", prefs); }
+      countEvent("faves/reorder", "Reordered favourites");
+      renderFaves();
+    }
+    justDropped = true; setTimeout(() => justDropped = false, 350);
+  }
+  function hold(row, x, y){ startY = y; startX = x; cancelHold(); timer = setTimeout(() => { timer = null; begin(row, startY); drag.lastY = startY; }, 420); }
+  function track(x, y){
+    if(timer && (Math.abs(y - startY) > 8 || Math.abs(x - startX) > 8)) cancelHold();   // that was a scroll, not a hold
+    if(drag){ drag.lastY = y; moveTo(y); }
+  }
+  const target = e => { const row = e.target.closest(".row"); return row && !e.target.closest(".fav, a, button") ? row : null; };
+  // fingers: touch events, so a drag can't be taken over by page scrolling
+  box.addEventListener("touchstart", e => { const row = target(e); if(row && e.touches.length === 1) hold(row, e.touches[0].clientX, e.touches[0].clientY); else cancelHold(); }, {passive:true});
+  box.addEventListener("touchmove", e => { const t = e.touches[0]; if(drag) e.preventDefault(); track(t.clientX, t.clientY); }, {passive:false});
+  box.addEventListener("touchend", () => { cancelHold(); if(drag) end(true); });
+  box.addEventListener("touchcancel", () => { cancelHold(); if(drag) end(false); });
+  // mouse: pointer events
+  box.addEventListener("pointerdown", e => { if(e.pointerType !== "mouse" || e.button > 0) return; const row = target(e); if(row) hold(row, e.clientX, e.clientY); });
+  addEventListener("pointermove", e => { if(e.pointerType === "mouse") track(e.clientX, e.clientY); });
+  addEventListener("pointerup", e => { if(e.pointerType !== "mouse") return; cancelHold(); if(drag) end(true); });
+  box.addEventListener("contextmenu", e => { if(drag || timer) e.preventDefault(); });
+  addEventListener("keydown", e => { if(e.key === "Escape" && drag) end(false); });
+  box.addEventListener("click", e => { if(justDropped){ e.stopPropagation(); e.preventDefault(); } }, true);
+})();
 document.getElementById("fave-rows").addEventListener("click", e => {
+  if(e.target.closest("#fave-auto")){ prefs.faveOrder = "open"; store.set("cm-prefs", prefs); renderFaves(); return; }
   if(e.target.closest(".fav") || e.target.closest("a")) return;
   const c = e.target.closest(".row"); if(c) openGlass(c.dataset.id);
 });
