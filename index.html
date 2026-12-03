@@ -1168,7 +1168,8 @@ const markers = {};
    The key is public by design and locked to this site's address.
    ============================================================ */
 const MT_KEY = "wDnLSX33vrRkdPOWDx6d";
-const mtStyle = () => `https://api.maptiler.com/maps/${document.documentElement.dataset.theme === "light" ? "dataviz" : "dataviz-dark"}/style.json?key=${MT_KEY}`;
+// our own map styles in the app's colours ("Ink" for dark, "Paper" for light), built on MapTiler's data
+const mtStyle = () => new URL(document.documentElement.dataset.theme === "light" ? "map/paper.json" : "map/ink.json", location.href).href;
 const MT_ATTR = '<a href="https://www.maptiler.com/copyright/" target="_blank" rel="noopener">&copy; MapTiler</a> <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">&copy; OpenStreetMap contributors</a>';
 let gl = null, osmLayer = null;
 function loadScript(src){ return new Promise((ok, no) => { const e = document.createElement("script"); e.src = src; e.onload = ok; e.onerror = no; document.head.appendChild(e); }); }

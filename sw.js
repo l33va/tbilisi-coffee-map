@@ -5,7 +5,7 @@
    - Map tiles you've looked at are kept (up to MAX_TILES) for offline use.
    Bump VERSION whenever you change index.html, icons or vendor files. */
 
-const VERSION = "v57";
+const VERSION = "v58";
 const SHELL = `shell-${VERSION}`;
 const FONTS = "fonts";
 const TILES = "tiles";
@@ -22,6 +22,8 @@ const SHELL_FILES = [
   "vendor/maplibre/maplibre-gl.js",
   "vendor/maplibre/maplibre-gl.css",
   "vendor/maplibre/leaflet-maplibre-gl.js",
+  "map/ink.json",
+  "map/paper.json",
   "vendor/fonts/fonts.css",
   "vendor/fonts/archivo-black-latin-400-normal.woff2",
   "vendor/fonts/ibm-plex-mono-latin-400-normal.woff2",
