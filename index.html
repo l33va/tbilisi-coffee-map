@@ -193,7 +193,8 @@ main{position:fixed;top:0;bottom:0;left:0;right:0}   /* lists run under both gla
   scroll-padding:calc(var(--hdr-b) + 10px) 0 calc(var(--nav) + var(--safe-b) + 10px)}
 /* the map runs under the floating header; its controls start below the glass */
 .leaflet-top{top:calc(var(--hdr-b) + 4px) !important}
-body.v-faves .search,body.v-faves .chips,body.v-contact .search,body.v-contact .chips,body.v-events .search,body.v-events .chips{display:none}
+body.v-faves .search,body.v-faves .chips,body.v-contact .search,body.v-contact .chips,body.v-events #chips{display:none}
+body:not(.v-events) #ev-chips{display:none}
 #map{background:var(--bg)}
 /* map tiles go black and white, then dark */
 #map.osm .leaflet-tile-pane{filter:invert(1) grayscale(1) brightness(.8) contrast(1.15)}   /* OpenStreetMap fallback only */
@@ -580,7 +581,6 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 /* ---------- Events: what's coming up at the shops, from their Instagram ---------- */
 nav .nbadge{position:absolute;top:9px;left:50%;margin-left:7px;width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 0 2px var(--pill-in)}
 nav .nbadge[hidden]{display:none}
-.evchips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
 .evgroup{border-top:1.5px solid var(--fg);padding:10px 0 2px;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
 .evrow{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:start;padding:12px 0 13px;border-bottom:1px solid var(--line);cursor:pointer}
 .evrow:active{background:var(--row-active)}
@@ -681,6 +681,7 @@ nav .nbadge[hidden]{display:none}
     <button id="q-clear" type="button" aria-label="Clear search" data-ta="qclear" hidden>&times;</button>
   </div>
   <div class="chips" id="chips" role="group" aria-label="Filters" data-ta="filters"></div>
+  <div class="chips" id="ev-chips" role="group" aria-label="Event filters" data-ta="evfilters"></div>
 </header>
 
 <main>
@@ -878,7 +879,7 @@ const KA = {
 };
 const KA_PH = {q:"მოძებნე კაფე, უბანი, ქუჩა", sname:"მაგ. Kokoro Coffee", sarea:"მაგ. ვაკე, ჭავჭავაძის გამზ.", swhy:"კარგი V60, დილით მშვიდია…",
   pname:"შენი კაფის სახელი", paddr:"ქუჩა, ნომერი, უბანი", phours:"ორშ–პარ 08–21, შაბ–კვ 09–20"};
-const KA_ARIA = {qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evaria:"რა ხდება კაფეებში მალე",
+const KA_ARIA = {qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evfilters:"ივენთების ფილტრები", evaria:"რა ხდება კაფეებში მალე",
   share:"რჩეულების გაზიარება სურათად", logo:"ლოგო: ფინჯანი ზემოდან, წითელი ნიშნულით", details:"კაფის დეტალები", photo:"ფოტო", closephoto:"ფოტოს დახურვა"};
 const AREA_KA = {"Avlabari":"ავლაბარი","Bagebi":"ბაგები","Chugureti":"ჩუღურეთი","Dedaena Park":"დედაენის პარკი","Marjanishvili":"მარჯანიშვილი","Mtatsminda":"მთაწმინდა","Ortachala":"ორთაჭალა",
   "Old Tbilisi":"ძველი თბილისი","Rustaveli":"რუსთაველი","Saburtalo":"საბურთალო","Sololaki":"სოლოლაკი","Station Square":"სადგურის მოედანი","Vake":"ვაკე","Vera":"ვერა"};
@@ -1209,11 +1210,12 @@ function renderFaves(){
      who: name shown in the feed (English, like shop names)
      shops: shop ids that get the red dot (every branch for brand-wide news)
      date "YYYY-MM-DD", time "HH:MM" or "" · outside: true when not in Tbilisi
+     type: "cupping" | "workshop" | "popup" (optional; drives the filter chips)
      title/title_ka, text/text_ka, where/where_ka, tag/tag_ka, entry/entry_ka (optional)
      source: "post" or "story" · url: the post (stories expire, so no url)
    Only add what a shop actually posted. Never guess dates, times or prices.
    ============================================================ */
-let EVENTS = [], EV_UPDATED = "", evFilter = "all";
+let EVENTS = [], EV_UPDATED = "", evFilter = "all", evQuery = "";
 const MENU_DAYS = 21;
 const evSeen = new Set(store.get("cm-ev-seen", []));
 const tbToday = () => new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Tbilisi"}).format(new Date());
@@ -1235,7 +1237,8 @@ const fmtDay = d => { const x = evDay(d); return `${x.n} ${x.mon}`; };
 const evRel = e => { const d = dayDiff(e.date, tbToday()); return d === 0 ? tr("Today","დღეს") : d === 1 ? tr("Tomorrow","ხვალ") : ""; };
 // "Sat 5 Dec · 16:30 · Tomorrow" (Today/Tomorrow in red)
 const evWhen = e => { const x = evDay(e.date), rel = evRel(e); return [`${x.wd} ${x.n} ${x.mon}`, esc(e.time || ""), rel ? `<em>${rel}</em>` : ""].filter(Boolean).join(" · "); };
-const evTag = e => e.outside ? tr("Outside Tbilisi","თბილისის გარეთ") : e.kind === "menu" ? tr("New on the menu","მენიუს სიახლე") : (evL(e, "tag") || tr("Event","ივენთი"));
+const EV_TYPE = {cupping:["Cupping","ქაფინგი"], workshop:["Workshop","ვორქშოპი"], popup:["Pop-up","პოპ-აპი"]};
+const evTag = e => e.outside ? tr("Outside Tbilisi","თბილისის გარეთ") : e.kind === "menu" ? tr("New on the menu","მენიუს სიახლე") : (evL(e, "tag") || (EV_TYPE[e.type] && tr(...EV_TYPE[e.type])) || tr("Event","ივენთი"));
 const evShop = e => (e.shops || []).map(id => SHOPS.find(s => s.id === id)).find(Boolean);
 function evLinks(e){
   const sh = evShop(e);
@@ -1295,15 +1298,32 @@ function renderEvents(){
     el.innerHTML = `<div class="empty">${tr("Nothing coming up right now.<br>When shops post an event or new menu, it shows up here.","ახლა არაფერია დაგეგმილი.<br>როცა კაფეები ივენთს ან ახალ მენიუს გამოაქვეყნებენ, აქ გამოჩნდება.")}</div>`;
     return;
   }
-  if(evFilter === "event" && !evs.length || evFilter === "menu" && !menus.length) evFilter = "all";
+  // filter chips stay even when a type has nothing this week; the list then says so
+  const TYPES = {cupping: tr("Cuppings","ქაფინგები"), workshop: tr("Workshops","ვორქშოპები"), popup: tr("Pop-ups","პოპ-აპები")};
   const chip = (k, label) => `<button class="chip" type="button" data-evf="${k}" aria-pressed="${evFilter === k}">${label}</button>`;
-  const chips = evs.length && menus.length ? `<div class="evchips" role="group" aria-label="${tr("Show","ჩვენება")}">${chip("all", tr("All","ყველა"))}${chip("event", tr("Events","ივენთები"))}${chip("menu", tr("New on the menu","მენიუს სიახლეები"))}</div>` : "";
-  const t = tbToday(), soon = evs.filter(e => dayDiff(e.date, t) <= 6), later = evs.filter(e => dayDiff(e.date, t) > 6);
+  const ec = document.getElementById("ev-chips"), x = ec.scrollLeft;
+  ec.innerHTML = chip("all", tr("All","ყველა")) + chip("event", tr("Events","ივენთები")) + chip("menu", tr("New on the menu","მენიუს სიახლეები")) + Object.entries(TYPES).map(([k, l]) => chip(k, l)).join("");
+  ec.scrollLeft = x; evChipsEnd();
+  const q = norm(evQuery), hit = e => !q || norm([e.who, e.title, e.title_ka, e.text, e.text_ka, e.where, e.where_ka, e.tag, e.tag_ka].filter(Boolean).join(" ")).includes(q);
+  const shown = (evFilter === "all" || evFilter === "event" ? evs : evFilter === "menu" ? [] : evs.filter(e => e.type === evFilter)).filter(hit);
+  const menusShown = menus.filter(hit);
+  const t = tbToday(), soon = shown.filter(e => dayDiff(e.date, t) <= 6), later = shown.filter(e => dayDiff(e.date, t) > 6);
   const group = (title, list) => list.length ? `<div class="evgroup">${title}</div>` + list.map(evRow).join("") : "";
-  el.innerHTML = chips +
-    (evFilter !== "menu" ? group(tr("This week","ამ კვირაში"), soon) + group(tr("Later","მოგვიანებით"), later) : "") +
-    (evFilter !== "event" ? group(tr("New on the menu","მენიუს სიახლეები"), menus) : "") +
+  const none = q && !shown.length && !(evFilter === "all" || evFilter === "menu" ? menusShown.length : 0)
+    ? `<div class="empty">${tr(`Nothing matches “${esc(evQuery)}”.<br>Try a shop's name.`, `„${esc(evQuery)}“ ვერ მოიძებნა.<br>სცადე კაფის სახელი.`)}</div>`
+    : TYPES[evFilter] && !shown.length
+    ? `<div class="empty">${tr(`No ${TYPES[evFilter].toLowerCase()} coming up right now.<br>When a shop posts one, it shows up here.`, `ახლა ${TYPES[evFilter]} არ იგეგმება.<br>როცა კაფე გამოაქვეყნებს, აქ გამოჩნდება.`)}</div>`
+    : evFilter === "event" && !shown.length ? `<div class="empty">${tr("No dated events right now.","ახლა თარიღიანი ივენთები არ არის.")}</div>`
+    : evFilter === "menu" && !menusShown.length ? `<div class="empty">${tr("No menu news right now.","ახლა მენიუს სიახლეები არ არის.")}</div>` : "";
+  el.innerHTML = none +
+    group(tr("This week","ამ კვირაში"), soon) + group(tr("Later","მოგვიანებით"), later) +
+    (evFilter === "all" || evFilter === "menu" ? group(tr("New on the menu","მენიუს სიახლეები"), menusShown) : "") +
     `<p class="foot">${tr("From the shops' Instagram posts. Past events drop off on their own.","კაფეების ინსტაგრამ პოსტებიდან. გასული ივენთები თავისით ქრება.")} <button class="sortby" type="button" id="ev-tell">${tr("Missing one? Tell us →","რამე გამოგვრჩა? მოგვწერე →")}</button></p>`;
+}
+// the event chips scroll sideways and fade at the edge with more chips, like the list's filters
+function evChipsEnd(){
+  const ec = document.getElementById("ev-chips");
+  ec.classList.toggle("start", ec.scrollLeft <= 4); ec.classList.toggle("end", ec.scrollLeft + ec.clientWidth >= ec.scrollWidth - 4);
 }
 // the news block inside a shop card
 function newsHtml(id){
@@ -1331,9 +1351,15 @@ async function loadEvents(){
 
 /* ---------- Header text follows the tab ---------- */
 let current = "list";
+let qBoxEvents = false; // which search the box holds now
 function updateHeader(){
   const mid = document.getElementById("mid"), cnt = document.getElementById("count") || {};
   document.body.className = "v-" + current;
+  // the search box searches events on the Events tab, shops everywhere else
+  const qb = document.getElementById("q"), qx = document.getElementById("q-clear"), qe = current === "events";
+  if(qb && qBoxEvents !== qe){ qBoxEvents = qe; qb.value = qe ? evQuery : query; qx.hidden = !qb.value; }
+  if(qb){ qb.placeholder = current === "events" ? tr("Search events, shops","მოძებნე ივენთი, კაფე") : (lang === "ka" && KA_PH.q ? KA_PH.q : EN.tp.q);
+    qb.setAttribute("aria-label", current === "events" ? tr("Search events","ივენთების ძებნა") : (lang === "ka" ? KA_ARIA.q : EN.ta.q)); }
   if(current === "contact"){ mid.innerHTML = ""; cnt.textContent = tr("Contact us","კონტაქტი"); return; }
   if(current === "events"){
     const n = evLive().filter(e => e.kind !== "menu").length;
@@ -1978,7 +2004,6 @@ document.getElementById("rows").addEventListener("click", e => {
 });
 VIEWS.forEach(v => { const t = document.getElementById("tab-"+v); if(t) t.onclick = () => show(v); });
 document.getElementById("ev-rows").addEventListener("click", e => {
-  const f = e.target.closest("[data-evf]"); if(f){ evFilter = f.dataset.evf; renderEvents(); return; }
   if(e.target.closest("#ev-tell")){
     show("contact"); document.querySelector('#seg [data-panel="suggest"]').click();
     document.getElementById("s-why").value = tr("Event or menu news: ","ივენთი ან მენიუს სიახლე: "); return;
@@ -1986,6 +2011,11 @@ document.getElementById("ev-rows").addEventListener("click", e => {
   if(e.target.closest("a")) return;   // links act on their own
   const c = e.target.closest(".evrow[data-evid]"); if(c) openEvent(c.dataset.evid);
 });
+document.getElementById("ev-chips").addEventListener("click", e => {
+  const f = e.target.closest("[data-evf]"); if(!f) return;
+  evFilter = f.dataset.evf; renderEvents(); document.getElementById("events").scrollTo({top:0});
+});
+document.getElementById("ev-chips").addEventListener("scroll", evChipsEnd, {passive:true});
 document.addEventListener("click", e => { const c = e.target.closest("[data-cal]"); if(c){ e.preventDefault(); evCalendar(c.dataset.cal); } });
 
 
@@ -2513,13 +2543,14 @@ function fitToMatches(){
 }
 let qTimer;
 qEl.addEventListener("input", () => {
+  if(current === "events"){ evQuery = qEl.value.trim(); qClear.hidden = !qEl.value; renderEvents(); return; }
   query = qEl.value.trim();
   qClear.hidden = !qEl.value;
   render();
   clearTimeout(qTimer); qTimer = setTimeout(fitToMatches, 350);
 });
 qEl.addEventListener("keydown", e => { if(e.key === "Enter"){ qEl.blur(); fitToMatches(); } });
-qClear.onclick = () => { qEl.value = ""; query = ""; qClear.hidden = true; render(); qEl.focus(); };
+qClear.onclick = () => { qEl.value = ""; if(current === "events") evQuery = ""; else query = ""; qClear.hidden = true; render(); qEl.focus(); };
 
 // Fit content under the header, whatever its real height on this phone
 function fitHeader(){
