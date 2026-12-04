@@ -2145,7 +2145,6 @@ function evPageHtml(e, i, total){
   return `
     <div class="gtop">
       <span class="fx s1"><button class="gback" id="gback" type="button"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M6 1 1 6l5 5M1 6h14" stroke="currentColor" stroke-width="1.6"/></svg>${tr("Events","ივენთები")}</button></span>
-      <button type="button" class="fx s1 gshare" id="gevshare" aria-label="${tr("Share event","ივენთის გაზიარება")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
     </div>
     <div class="fx s1 ep-tag"><span class="t">${esc(evTag(e))}</span>${x ? `<span>· ${x.wd} ${x.n} ${x.mon}${e.time ? " · " + esc(e.time) : ""}</span>` : `<span>· ${tr("seen ","ნანახია ")}${fmtDay(e.seen)}</span>`}</div>
     <h2 class="fx s2 ep-title">${esc(evL(e, "title"))}</h2>
@@ -2167,17 +2166,8 @@ function fillEvent(e){
   glassShop = null;
   gc.innerHTML = evPageHtml(e, i, all.length);
   document.getElementById("gback").onclick = closeGlass;
-  document.getElementById("gevshare").onclick = () => shareEvent(e);
   const b = document.getElementById("gevshop"), sh = evShop(e);
   if(b && sh) b.onclick = () => swapGlass(() => fillCard(decorate(sh, tbilisiNow()), 0, 1, tr("Event","ივენთი"), () => swapGlass(() => fillEvent(e))));
-}
-async function shareEvent(e){
-  const x = e.date ? evDay(e.date) : null;
-  const text = `${evL(e, "title")} · ${e.who}${x ? ` · ${x.wd} ${x.n} ${x.mon}${e.time ? " " + e.time : ""}` : ""}`;
-  const url = e.url || location.origin + location.pathname;
-  countEvent("event-share/" + e.id, "Event shared: " + e.id);
-  if(navigator.share){ try{ await navigator.share({title: evL(e, "title"), text, url}); }catch(err){} return; }
-  try{ await navigator.clipboard.writeText(text + "\n" + url); toast(tr("Link copied","ბმული დაკოპირდა")); }catch(err){ toast(url); }
 }
 function openEvent(evid){
   if(glassPhase !== "closed") return;
