@@ -38,6 +38,11 @@ More than one Claude chat works on this repo (one for shop data, one for design)
 - Never copy Google ratings or review text into the app.
 - Bump `"updated"` at the top of shops.json to today's date.
 
+## Events (`events.json`)
+- Menu updates (`"kind": "menu"`) need `"seen"`: the date they were added. The app hides one
+  a month after that date, or sooner when a newer menu update for any of the same shops is added.
+  Don't delete old ones by hand; the app handles it.
+
 ## Photos
 - `convert in.jpg -auto-orient -resize "1400x1400>" -strip -quality 78 photos/<id>-<n>.webp`
 - Location data stripped (`-strip`). Blur faces and number plates.

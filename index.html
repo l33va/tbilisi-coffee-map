@@ -1206,7 +1206,8 @@ function renderFaves(){
    EVENTS — what's coming up at the shops, from their Instagram.
    Data lives in events.json (not shops.json). Each item:
      kind: "event" (has a date, drops off the day after) or
-           "menu" (menu news, no date; shown for MENU_DAYS after "seen")
+           "menu" (menu news, no date; shown for one month after "seen",
+           or until a newer menu update for any of the same shops replaces it)
      who: name shown in the feed (English, like shop names)
      shops: shop ids that get the red dot (every branch for brand-wide news)
      date "YYYY-MM-DD", time "HH:MM" or "" · outside: true when not in Tbilisi
@@ -1216,15 +1217,22 @@ function renderFaves(){
    Only add what a shop actually posted. Never guess dates, times or prices.
    ============================================================ */
 let EVENTS = [], EV_UPDATED = "", evFilter = "all", evQuery = "";
-const MENU_DAYS = 21;
+// a menu update stays one month from the day it was added ("seen")
+const menuEnd = seen => { const d = new Date(seen + "T00:00:00Z"), day = d.getUTCDate();
+  d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() + 1);
+  d.setUTCDate(Math.min(day, new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).getUTCDate()));
+  return d.toISOString().slice(0, 10); };
 const evSeen = new Set(store.get("cm-ev-seen", []));
 const tbToday = () => new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Tbilisi"}).format(new Date());
 const dayDiff = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5);
 function evLive(){
   const t = tbToday();
-  const live = EVENTS.filter(e => e.kind === "menu" ? !!e.seen && dayDiff(t, e.seen) <= MENU_DAYS : !!e.date && dayDiff(e.date, t) >= 0);
+  const menus = EVENTS.filter(e => e.kind === "menu" && e.seen && e.seen <= t && t < menuEnd(e.seen));
+  // a newer menu update from any of the same shops replaces the older one
+  const newer = (a, b) => b.seen > a.seen && (b.shops || []).some(id => (a.shops || []).includes(id));
+  const liveMenus = menus.filter(a => !menus.some(b => newer(a, b))).sort((a, b) => b.seen.localeCompare(a.seen));
   const key = e => (e.date || "") + " " + (e.time || "");
-  return live.filter(e => e.kind !== "menu").sort((a, b) => key(a).localeCompare(key(b))).concat(live.filter(e => e.kind === "menu"));
+  return EVENTS.filter(e => e.kind !== "menu" && !!e.date && dayDiff(e.date, t) >= 0).sort((a, b) => key(a).localeCompare(key(b))).concat(liveMenus);
 }
 const newsFor = id => evLive().filter(e => (e.shops || []).includes(id));
 const hasNews = id => EVENTS.length > 0 && newsFor(id).length > 0;
