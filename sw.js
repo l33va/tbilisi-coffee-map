@@ -1,11 +1,11 @@
 /* Tbilisi Coffee Map — offline support
    - App files are saved on first visit, so the app opens with no signal.
-   - The page and shops.json are fetched fresh when online (with a short
-     timeout for bad signal), so edits to shops.json show up right away.
+   - The page, shops.json and events.json are fetched fresh when online (with a
+     short timeout for bad signal), so edits to them show up right away.
    - Map tiles you've looked at are kept (up to MAX_TILES) for offline use.
    Bump VERSION whenever you change index.html, icons or vendor files. */
 
-const VERSION = "v58";
+const VERSION = "v59";
 const SHELL = `shell-${VERSION}`;
 const FONTS = "fonts";
 const TILES = "tiles";
@@ -16,6 +16,7 @@ const SHELL_FILES = [
   "./",
   "index.html",
   "shops.json",
+  "events.json",
   "manifest.json",
   "vendor/leaflet/leaflet.js",
   "vendor/leaflet/leaflet.css",
@@ -56,7 +57,7 @@ self.addEventListener("fetch", event => {
   const url = new URL(req.url);
 
   // Page and shop list: fresh when possible, saved copy when not
-  if (req.mode === "navigate" || (url.origin === location.origin && url.pathname.endsWith("/shops.json"))) {
+  if (req.mode === "navigate" || (url.origin === location.origin && (url.pathname.endsWith("/shops.json") || url.pathname.endsWith("/events.json")))) {
     event.respondWith(networkFirst(req));
     return;
   }

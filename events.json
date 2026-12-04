@@ -1,0 +1,112 @@
+{
+  "updated": "2026-12-04",
+  "events": [
+    {
+      "id": "coffeelab-amerimeri-2026-12-05",
+      "kind": "event",
+      "who": "Coffee LAB",
+      "shops": [
+        "coffeelab-kazbegi",
+        "coffeelab-chavchavadze",
+        "coffeelab-paliashvili",
+        "coffeelab-orbeliani",
+        "coffeelab-lisi",
+        "coffeelab-citymall"
+      ],
+      "date": "2026-12-05",
+      "time": "",
+      "outside": true,
+      "title": "Coffee LAB at Amerimeri",
+      "title_ka": "Coffee LAB ამერიმერიში",
+      "where": "Amerimeri, Tskaltubo",
+      "where_ka": "ამერიმერი, წყალტუბო",
+      "text": "In Tskaltubo, outside Tbilisi. Tickets via the link in @naturalwineassociation bio.",
+      "text_ka": "წყალტუბოში, თბილისის გარეთ. ბილეთები @naturalwineassociation-ის ბიოში.",
+      "source": "post",
+      "url": "https://www.instagram.com/naturalwineassociation/reel/DgPLjA0HSjB/"
+    },
+    {
+      "id": "okro-rue-run-2026-12-06",
+      "kind": "event",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "date": "2026-12-06",
+      "time": "16:30",
+      "tag": "Run + coffee",
+      "tag_ka": "სირბილი + ყავა",
+      "title": "Sip n’ Rave",
+      "title_ka": "Sip n’ Rave",
+      "where": "Vake Park entrance",
+      "where_ka": "ვაკის პარკის შესასვლელი",
+      "text": "OKRO and Rue Run Club: a 3 km run, then coffee and music. 5 GEL, limited spots; sign up via the link in @ruerunclub_ bio.",
+      "text_ka": "OKRO და Rue Run Club: 3 კმ სირბილი, მერე ყავა და მუსიკა. 5 ლარი, ადგილები შეზღუდულია; რეგისტრაცია @ruerunclub_-ის ბიოში.",
+      "source": "post",
+      "url": "https://www.instagram.com/ruerunclub_/p/Dgc6QY_tihU/"
+    },
+    {
+      "id": "shavi-tiramisu-2026-12",
+      "kind": "menu",
+      "who": "Shavi Coffee Roasters",
+      "shops": [
+        "shavi-original",
+        "shavi-ninoshvili",
+        "shavi-garage",
+        "shavi-bagebi"
+      ],
+      "seen": "2026-12-04",
+      "title": "Tiramisu",
+      "title_ka": "ტირამისუ",
+      "where": "All locations",
+      "where_ka": "ყველა ფილიალში",
+      "text": "New tiramisu, at all Shavi locations.",
+      "text_ka": "ახალი ტირამისუ, Shavi-ს ყველა ფილიალში.",
+      "source": "post"
+    },
+    {
+      "id": "okro-french-toast-2026-12",
+      "kind": "menu",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "seen": "2026-12-04",
+      "title": "French toast",
+      "title_ka": "ფრანგული ტოსტი",
+      "text": "New French toast on the menu.",
+      "text_ka": "მენიუში ახალი ფრანგული ტოსტია.",
+      "source": "post"
+    },
+    {
+      "id": "chika-bacon-2026-12",
+      "kind": "menu",
+      "who": "Chika",
+      "shops": [
+        "chika-rustaveli",
+        "chika-laghidze",
+        "chika-orbeliani"
+      ],
+      "seen": "2026-12-04",
+      "title": "Pancakes with bacon",
+      "title_ka": "ბლინები ბეკონით",
+      "text": "Cottage cheese pancakes, now with a bacon option.",
+      "text_ka": "ხაჭოს ბლინები, ახლა ბეკონითაც.",
+      "source": "post"
+    },
+    {
+      "id": "slow-chugureti-sandwiches-2026-12",
+      "kind": "menu",
+      "who": "Slow — Chugureti",
+      "shops": [
+        "slow-chugureti"
+      ],
+      "seen": "2026-12-04",
+      "title": "Sandwiches and seasonal teas",
+      "title_ka": "სენდვიჩები და სეზონური ჩაი",
+      "text": "Sandwiches now at Chugureti too. Seasonal teas: spiced cherry, mango chili, ginger pear.",
+      "text_ka": "სენდვიჩები ახლა ჩუღურეთშიც. სეზონური ჩაი: ალუბალი სანელებლებით, მანგო და ჩილი, ჯანჯაფილი და მსხალი.",
+      "source": "post"
+    }
+  ]
+}
