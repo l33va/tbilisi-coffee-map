@@ -304,7 +304,6 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .pin.shut{background:var(--shut)}
 .pin.new{background:radial-gradient(circle at 35% 30%,var(--nb2),var(--nb1));box-shadow:0 0 0 4px var(--nb-halo),0 0 14px 4px var(--nb-glow)}
 .pin.starred{background:var(--gold)}
-.pdot{position:absolute;left:11px;top:-4px;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 2px var(--bg);pointer-events:none}
 .pin.sel{box-shadow:0 0 0 5px var(--sel-ring),0 0 0 6px var(--fg);filter:none;opacity:1}
 .leaflet-container{font-family:var(--mono)}
 .leaflet-bar{border:1px solid var(--fg) !important;border-radius:0 !important;box-shadow:none !important}
@@ -1464,7 +1463,7 @@ function renderMap(list){
   list.forEach(s => {
     const f = s._f;
     const lab = s._st.open && f.b < 1 ? `<span class="plab${f.cls === "soon" ? " soon" : ""}">${esc(s.name)}${f.cls === "soon" ? " · " + tr(`${s._st.closesIn} min`, `${s._st.closesIn} წთ`) : ""}</span>` : "";
-    const icon = L.divIcon({className:"", html:`<div class="pin ${f.cls} ${isNew(s)?"new":""} ${favs.has(s.id)?"starred":""} ${s.id===sel?"sel":""}" style="--b:${f.b}px;--o:${f.o}"></div>${hasNews(s.id) ? '<i class="pdot" aria-hidden="true"></i>' : ""}${lab}`, iconSize:[16,16], iconAnchor:[8,8]});
+    const icon = L.divIcon({className:"", html:`<div class="pin ${f.cls} ${isNew(s)?"new":""} ${favs.has(s.id)?"starred":""} ${s.id===sel?"sel":""}" style="--b:${f.b}px;--o:${f.o}"></div>${lab}`, iconSize:[16,16], iconAnchor:[8,8]});
     markers[s.id] = L.marker(s.coords, {icon, title:s.name, alt:s.name}).on("click", () => openSheet(s.id)).addTo(layer);
   });
   if(sel && !markers[sel]) closeSheet();
