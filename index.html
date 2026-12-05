@@ -1210,7 +1210,9 @@ function renderFaves(){
            or until a newer menu update for any of the same shops replaces it)
      who: name shown in the feed (English, like shop names)
      shops: shop ids that get the red dot (every branch for brand-wide news)
-     date "YYYY-MM-DD", time "HH:MM", "HH:MM–HH:MM" or "" · outside: true when not in Tbilisi
+     date "YYYY-MM-DD", time "HH:MM", "HH:MM–HH:MM" or ""
+     days: [0..6] (Mon = 0) + until "YYYY-MM-DD": repeats on those weekdays from date to until;
+           the app shows the next one. On a menu update, until ends it before the usual month · outside: true when not in Tbilisi
      type: "cupping" | "workshop" | "popup" (optional; drives the filter chips)
      title/title_ka, text/text_ka, where/where_ka, tag/tag_ka, entry/entry_ka (optional)
      source: "post" or "story" · url: the post (stories expire, so no url)
@@ -1227,13 +1229,25 @@ const tbToday = () => new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Tbilisi"}
 const dayDiff = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5);
 function evLive(){
   const t = tbToday();
-  const menus = EVENTS.filter(e => e.kind === "menu" && e.seen && e.seen <= t && t < menuEnd(e.seen));
+  const menus = EVENTS.filter(e => e.kind === "menu" && e.seen && e.seen <= t && t < menuEnd(e.seen) && !(e.until && t > e.until));
   // a newer menu update from any of the same shops replaces the older one
   const newer = (a, b) => b.seen > a.seen && (b.shops || []).some(id => (a.shops || []).includes(id));
   const liveMenus = menus.filter(a => !menus.some(b => newer(a, b))).sort((a, b) => b.seen.localeCompare(a.seen));
   const key = e => (e.date || "") + " " + (e.time || "");
-  return EVENTS.filter(e => e.kind !== "menu" && !!e.date && dayDiff(e.date, t) >= 0).sort((a, b) => key(a).localeCompare(key(b))).concat(liveMenus);
+  return EVENTS.filter(e => e.kind !== "menu" && !!e.date).map(e => evNext(e, t)).filter(e => e && dayDiff(e.date, t) >= 0).sort((a, b) => key(a).localeCompare(key(b))).concat(liveMenus);
 }
+// a repeating event stands in as its next date (or drops off once "until" has passed)
+function evNext(e, t){
+  if(!Array.isArray(e.days)) return e;
+  const x = new Date((e.date > t ? e.date : t) + "T12:00:00Z");
+  for(let i = 0; i < 7; i++, x.setUTCDate(x.getUTCDate() + 1)){
+    const iso = x.toISOString().slice(0, 10);
+    if(e.until && iso > e.until) return null;
+    if(e.days.includes((x.getUTCDay() + 6) % 7)) return {...e, date: iso};
+  }
+  return null;
+}
+const evById = id => evLive().find(x => x.id === id) || EVENTS.find(x => x.id === id);
 const newsFor = id => evLive().filter(e => (e.shops || []).includes(id));
 const hasNews = id => EVENTS.length > 0 && newsFor(id).length > 0;
 const evL = (e, k) => lang === "ka" && e[k + "_ka"] ? e[k + "_ka"] : (e[k] || "");
@@ -1257,7 +1271,7 @@ function evLinks(e){
 }
 // a small .ics file, so the phone's own calendar app can save the event
 function evCalendar(id){
-  const e = EVENTS.find(x => x.id === id); if(!e || !e.date) return;
+  const e = evById(id); if(!e || !e.date) return;
   const icsText = s => String(s || "").replace(/[\\;,]/g, m => "\\" + m).replace(/\n/g, "\\n");
   const [y, m, d] = e.date.split("-").map(Number);
   let start;
@@ -2210,7 +2224,7 @@ function fillEvent(e){
 }
 function openEvent(evid){
   if(glassPhase !== "closed") return;
-  const e = EVENTS.find(x => x.id === evid); if(!e) return;
+  const e = evById(evid); if(!e) return;
   glassSrc = "events"; glassId = evid;
   glassTimers.forEach(clearTimeout); glassTimers = [];
   fillEvent(e);
@@ -2365,7 +2379,7 @@ rgc.addEventListener("click", e => {
 gc.addEventListener("click", e => {
   const ev = e.target.closest("[data-evpage]");
   if(ev){
-    const item = EVENTS.find(x => x.id === ev.dataset.evpage), shop = glassShop && SHOPS.find(x => x.id === glassShop);
+    const item = evById(ev.dataset.evpage), shop = glassShop && SHOPS.find(x => x.id === glassShop);
     if(!item || !shop) return;
     const back = document.getElementById("gback").onclick, backLabel = document.getElementById("gback").textContent;
     // the event page's back button returns to this shop card

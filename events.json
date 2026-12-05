@@ -70,6 +70,178 @@
       "entry_ka": "55 ლარი"
     },
     {
+      "kind": "event",
+      "source": "post",
+      "id": "haus-opening-2026-12-05",
+      "who": "HAUS by Roots",
+      "shops": [
+        "haus-by-roots"
+      ],
+      "date": "2026-12-05",
+      "time": "18:00",
+      "tag": "Opening party",
+      "tag_ka": "გახსნის წვეულება",
+      "title": "Opening Party",
+      "title_ka": "Opening Party",
+      "where": "4 Vashlovani St",
+      "where_ka": "4 Vashlovani St",
+      "text": "DJs Nino Kvantrishvili and Natalia Vasadze, special drinks, food and music.",
+      "text_ka": "დიჯეები ნინო კვანტრიშვილი და ნატალია ვასაძე, სპეციალური სასმელები, საჭმელი და მუსიკა.",
+      "url": "https://www.instagram.com/roots.coffeeandmore/p/DgZegg2tUNo/"
+    },
+    {
+      "kind": "event",
+      "source": "post",
+      "id": "ayanoma-painting-2026-12-05",
+      "who": "Ayanoma",
+      "shops": [
+        "ayanoma"
+      ],
+      "date": "2026-12-05",
+      "time": "",
+      "type": "workshop",
+      "tag": "Painting workshop",
+      "tag_ka": "ხატვის ვორქშოპი",
+      "title": "Painting with wine and coffee",
+      "title_ka": "ხატვა ღვინით და ყავით",
+      "where": "16 Shota Rustaveli Ave",
+      "where_ka": "16 Shota Rustaveli Ave",
+      "text": "A painting workshop with wine and coffee. 1+1: bring a friend. Limited spots; register by DM.",
+      "text_ka": "ხატვის ვორქშოპი ღვინით და ყავით. 1+1: მოიყვანე მეგობარი. ადგილები შეზღუდულია; რეგისტრაცია DM-ით.",
+      "url": "https://www.instagram.com/ayanomacoffee/p/DgfMADiiuPS/"
+    },
+    {
+      "kind": "event",
+      "source": "post",
+      "id": "brewio-finland-2026-12-06",
+      "who": "Brewio x Unfound",
+      "shops": [
+        "brewio-unfound"
+      ],
+      "date": "2026-12-06",
+      "time": "12:00–17:00",
+      "type": "popup",
+      "tag": "Finnish pop-up",
+      "tag_ka": "ფინური პოპ-აპი",
+      "title": "Finnish Independence Day",
+      "title_ka": "ფინეთის დამოუკიდებლობის დღე",
+      "where": "111 Davit Aghmashenebeli Ave (Unfound Door)",
+      "where_ka": "111 Davit Aghmashenebeli Ave (Unfound Door)",
+      "text": "Finnish food for the day: toast Skagen, lohikeitto salmon soup, korvapuusti cinnamon buns, blueberry pie and walnut-almond cake. A Finnish chocolate with every coffee. Limited portions; reserve by DM.",
+      "text_ka": "ფინური კერძები: ტოსტი სკაგენი, ორაგულის სუპი ლოჰიკეიტო, დარიჩინის ფუნთუშა კორვაპუუსტი, მოცვის ღვეზელი და ნიგვზის და ნუშის ნამცხვარი. ყოველ ყავასთან ფინური შოკოლადი. პორციები შეზღუდულია; დაჯავშნა DM-ით.",
+      "url": "https://www.instagram.com/brewio.ge/p/DgdXKWyDFnR/"
+    },
+    {
+      "kind": "event",
+      "source": "post",
+      "id": "slink-pet-day-2026-12-06",
+      "who": "Slink Café",
+      "shops": [
+        "slink"
+      ],
+      "date": "2026-12-06",
+      "time": "",
+      "tag": "Pet day",
+      "tag_ka": "ცხოველების დღე",
+      "title": "Pet day",
+      "title_ka": "ცხოველების დღე",
+      "where": "73a Davit Aghmashenebeli Ave",
+      "where_ka": "73a Davit Aghmashenebeli Ave",
+      "text": "In memory of their dog Shkafi. Bring your pets; there's a special menu for them.",
+      "text_ka": "მათი ძაღლის, შკაფის ხსოვნას. მოიყვანე შენი ცხოველი; მათთვის სპეციალური მენიუა.",
+      "url": "https://www.instagram.com/slinkcafe/p/DgiBTAsh9aE/"
+    },
+    {
+      "kind": "event",
+      "source": "post",
+      "id": "808-kojori-onigiri-2026-12-06",
+      "who": "808",
+      "shops": [
+        "808"
+      ],
+      "date": "2026-12-06",
+      "time": "",
+      "type": "popup",
+      "tag": "Onigiri stand",
+      "tag_ka": "ონიგირის დახლი",
+      "title": "Onigiri at the Kojori Mountain Trail race",
+      "title_ka": "ონიგირი კოჯრის სამთო ტრეილ რბოლაზე",
+      "where": "Kojori, race start and finish",
+      "where_ka": "კოჯორი, რბოლის სტარტი და ფინიში",
+      "text": "An onigiri stand at the race: chicken teriyaki, tuna with sriracha mayo, mushroom (vegetarian) and tofu daikon (vegan).",
+      "text_ka": "ონიგირის დახლი რბოლაზე: ქათამი ტერიაკით, თინუსი შრირაჩა მაიონეზით, სოკო (ვეგეტარიანული) და ტოფუ დაიკონით (ვეგანური).",
+      "url": "https://www.instagram.com/georgiantrails/p/DgfIf3CsFc1/"
+    },
+    {
+      "kind": "event",
+      "source": "post",
+      "id": "unity-georgian-club-2026-12-12",
+      "who": "Unity Bistro",
+      "shops": [
+        "unity-bistro"
+      ],
+      "date": "2026-12-12",
+      "time": "16:00",
+      "tag": "Speaking club",
+      "tag_ka": "სასაუბრო კლუბი",
+      "title": "Georgian speaking club",
+      "title_ka": "ქართულის სასაუბრო კლუბი",
+      "where": "70 Archil Tsagareli St",
+      "where_ka": "70 Archil Tsagareli St",
+      "text": "First meeting of a Georgian speaking club, with teacher Inna (she speaks Russian). Sign up by DM.",
+      "text_ka": "ქართულის სასაუბრო კლუბის პირველი შეხვედრა, მასწავლებელ ინასთან ერთად (რუსულად საუბრობს). რეგისტრაცია DM-ით.",
+      "url": "https://www.instagram.com/unity_bistro/p/DgcgO0doSMa/"
+    },
+    {
+      "kind": "event",
+      "source": "post",
+      "id": "corner-christmas-brunch-2026-12-13",
+      "who": "Corner Coffee",
+      "shops": [
+        "corner"
+      ],
+      "date": "2026-12-13",
+      "time": "14:00",
+      "tag": "Brunch",
+      "tag_ka": "ბრანჩი",
+      "title": "Christmas Content Brunch",
+      "title_ka": "Christmas Content Brunch",
+      "where": "9 Ilo Mosashvili St",
+      "where_ka": "9 Ilo Mosashvili St",
+      "text": "A Christmas brunch by @vvintique: appetizers, drinks and unlimited sparkling wine. Very limited spots; dress festive.",
+      "text_ka": "საშობაო ბრანჩი @vvintique-სგან: საუზმეულები, სასმელები და ულიმიტო ცქრიალა ღვინო. ადგილები ძალიან შეზღუდულია; ჩაიცვი სადღესასწაულოდ.",
+      "entry": "120 GEL",
+      "entry_ka": "120 ლარი",
+      "url": "https://www.instagram.com/corner.tbilisi/p/DgerfmSkbLE/"
+    },
+    {
+      "kind": "event",
+      "source": "post",
+      "id": "corner-harry-potter-2026-12",
+      "who": "Corner Coffee",
+      "shops": [
+        "corner"
+      ],
+      "date": "2026-12-02",
+      "days": [
+        2,
+        6
+      ],
+      "until": "2026-12-31",
+      "time": "",
+      "tag": "Movie night",
+      "tag_ka": "კინოს საღამო",
+      "title": "Harry Potter movie month",
+      "title_ka": "ჰარი პოტერის კინოთვე",
+      "where": "9 Ilo Mosashvili St",
+      "where_ka": "9 Ilo Mosashvili St",
+      "text": "Harry Potter films every Wednesday and Sunday in December, in Russian. 15 GEL with popcorn; register by DM.",
+      "text_ka": "ჰარი პოტერის ფილმები დეკემბერში ყოველ ოთხშაბათს და კვირას, რუსულად. 15 ლარი პოპკორნით; რეგისტრაცია DM-ით.",
+      "entry": "15 GEL",
+      "entry_ka": "15 ლარი",
+      "url": "https://www.instagram.com/corner.tbilisi/p/DgX0A06EQ_Y/"
+    },
+    {
       "id": "shavi-tiramisu-2026-12",
       "kind": "menu",
       "who": "Shavi Coffee Roasters",
@@ -86,7 +258,8 @@
       "where_ka": "ყველა ფილიალში",
       "text": "New tiramisu, at all Shavi locations.",
       "text_ka": "ახალი ტირამისუ, Shavi-ს ყველა ფილიალში.",
-      "source": "post"
+      "source": "post",
+      "url": "https://www.instagram.com/shavi.coffee/reel/DghsjBrOqUA/"
     },
     {
       "id": "okro-french-toast-2026-12",
@@ -131,6 +304,118 @@
       "text": "Sandwiches now at Chugureti too. Seasonal teas: spiced cherry, mango chili, ginger pear.",
       "text_ka": "სენდვიჩები ახლა ჩუღურეთშიც. სეზონური ჩაი: ალუბალი სანელებლებით, მანგო და ჩილი, ჯანჯაფილი და მსხალი.",
       "source": "post"
+    },
+    {
+      "kind": "menu",
+      "source": "post",
+      "seen": "2026-12-05",
+      "id": "hats-bonobo-2026-12",
+      "who": "Hats and Coffee",
+      "shops": [
+        "hats-and-coffee"
+      ],
+      "until": "2026-12-31",
+      "title": "Beans of the month: Bonobo Roasters",
+      "title_ka": "თვის მარცვალი: Bonobo Roasters",
+      "where": "All December",
+      "where_ka": "მთელი დეკემბერი",
+      "text": "Bonobo's Rwanda Nyamasheke is the house batch brew, free for every guest until 18:00 all December. Bonobo's Peru Gesha is on the bar too.",
+      "text_ka": "Bonobo-ს Rwanda Nyamasheke სახლის ბეჩ ბრუა, დეკემბერში ყველა სტუმრისთვის უფასო 18:00-მდე. ბარზეა Bonobo-ს Peru Gesha-ც.",
+      "url": "https://www.instagram.com/hatsandcoffeetbilisi/p/Dgeb3xWDXRz/"
+    },
+    {
+      "kind": "menu",
+      "source": "post",
+      "seen": "2026-12-05",
+      "id": "kartli-joys-christmas-2026-12",
+      "who": "Kartli Joys",
+      "shops": [
+        "kartli-joys-napareuli",
+        "kartli-joys-chavchavadze",
+        "kartli-joys-aghmashenebeli"
+      ],
+      "title": "Christmas breakfast menu",
+      "title_ka": "საშობაო საუზმის მენიუ",
+      "text": "Waffles with red caviar and salmon, draniki with red caviar, and eggs Benedict with red caviar.",
+      "text_ka": "ვაფლი წითელი ხიზილალით და ორაგულით, დრანიკი წითელი ხიზილალით და ბენედიქტის კვერცხი წითელი ხიზილალით.",
+      "url": "https://www.instagram.com/kartli.joys/p/DghuzaAAjXL/"
+    },
+    {
+      "kind": "menu",
+      "source": "post",
+      "seen": "2026-12-05",
+      "id": "karaqi-christmas-2026-12",
+      "who": "Karaqi Bakery",
+      "shops": [
+        "karaqi-zubalashvili"
+      ],
+      "title": "Christmas desserts",
+      "title_ka": "საშობაო დესერტები",
+      "text": "Canelé, a Christmas ornament dessert, snowman and reindeer macarons, 2 kg cakes and stollen. Pre-order by DM.",
+      "text_ka": "კანელე, სანაძვე სათამაშოს დესერტი, თოვლის ბაბუის და ირმის მაკარონები, 2 კგ ტორტები და შტოლენი. წინასწარი შეკვეთა DM-ით.",
+      "url": "https://www.instagram.com/karaqi.bakery.tbi/p/DgZ616YAoFx/"
+    },
+    {
+      "kind": "menu",
+      "source": "post",
+      "seen": "2026-12-05",
+      "id": "pulp-evening-2026-12",
+      "who": "Pulp",
+      "shops": [
+        "pulp-janashia"
+      ],
+      "title": "Evening wine and bites",
+      "title_ka": "საღამოს ღვინო და წასახემსებელი",
+      "where": "Fri–Sun from 16:00",
+      "where_ka": "პარ–კვი, 16:00-დან",
+      "text": "A new evening menu of wine and small bites, Friday to Sunday from 16:00.",
+      "text_ka": "ახალი საღამოს მენიუ, ღვინო და წასახემსებელი, პარასკევიდან კვირამდე 16:00-დან.",
+      "url": "https://www.instagram.com/pulp.tbilisi/p/Dge0m3LgNFc/"
+    },
+    {
+      "kind": "menu",
+      "source": "post",
+      "seen": "2026-12-05",
+      "id": "barr-winter-2026-12",
+      "who": "BARR",
+      "shops": [
+        "barr"
+      ],
+      "title": "Winter dishes",
+      "title_ka": "ზამთრის კერძები",
+      "text": "Tomato soup with grilled cheese and an English breakfast. Bagels are now on the menu for good, and on Wolt.",
+      "text_ka": "პომიდვრის სუპი შემწვარი ყველის სენდვიჩით და ინგლისური საუზმე. ბეიგლები ახლა მუდმივად მენიუშია, Wolt-ზეც.",
+      "url": "https://www.instagram.com/barr.tbs/p/DgcEr-jDezw/"
+    },
+    {
+      "kind": "menu",
+      "source": "post",
+      "seen": "2026-12-05",
+      "id": "ayanoma-brunch-lunch-2026-12",
+      "who": "Ayanoma",
+      "shops": [
+        "ayanoma"
+      ],
+      "title": "Brunch and Japanese lunch",
+      "title_ka": "ბრანჩი და იაპონური ლანჩი",
+      "text": "New brunch and lunch menus, with a Japanese lunch. Also gift boxes with tea, matcha and ceramics.",
+      "text_ka": "ახალი ბრანჩის და ლანჩის მენიუ, იაპონური ლანჩით. ასევე სასაჩუქრე ყუთები ჩაით, მაჩით და კერამიკით.",
+      "url": "https://www.instagram.com/ayanomacoffee/p/Dgaq019kVHd/"
+    },
+    {
+      "kind": "menu",
+      "source": "post",
+      "seen": "2026-12-05",
+      "id": "baba-tanzania-2026-12",
+      "who": "Baba Bakery",
+      "shops": [
+        "baba-bakery"
+      ],
+      "title": "New espresso: Tanzania",
+      "title_ka": "ახალი ესპრესო: ტანზანია",
+      "text": "A new espresso: Tanzania, roasted by Mamuli.",
+      "text_ka": "ახალი ესპრესო: ტანზანია, Mamuli-ს მოხალული.",
+      "url": "https://www.instagram.com/baba_bakery_tbilisi/p/Dgg505vCGd7/"
     }
   ]
 }
