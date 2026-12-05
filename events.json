@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -46,6 +46,26 @@
       "url": "https://www.instagram.com/ruerunclub_/p/Dgc6QY_tihU/",
       "entry": "5 GEL",
       "entry_ka": "5 ლარი"
+    },
+    {
+      "id": "haus-late-breakfast-2026-12-06",
+      "kind": "event",
+      "who": "HAUS by Roots",
+      "shops": [
+        "haus-by-roots"
+      ],
+      "date": "2026-12-06",
+      "time": "10:00–13:00",
+      "tag": "Breakfast",
+      "tag_ka": "საუზმე",
+      "title": "Late Sunday Breakfast",
+      "title_ka": "გვიანი კვირა საუზმე",
+      "where": "4 Vashlovani St",
+      "where_ka": "4 Vashlovani St",
+      "text": "A hotel-style breakfast, the morning after Saturday night: a sweet and savoury buffet at the bar, eggs and a drink to order, and chikhirtma soup.",
+      "text_ka": "სასტუმროს სტილის საუზმე შაბათი ღამის მერე: ტკბილი და მარილიანი შვედური მაგიდა ბართან, კვერცხი და სასმელი შეკვეთით, ჩიხირთმა.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/Dgemb21CHlF/"
     },
     {
       "id": "shavi-tiramisu-2026-12",

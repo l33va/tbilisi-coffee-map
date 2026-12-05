@@ -1210,7 +1210,7 @@ function renderFaves(){
            or until a newer menu update for any of the same shops replaces it)
      who: name shown in the feed (English, like shop names)
      shops: shop ids that get the red dot (every branch for brand-wide news)
-     date "YYYY-MM-DD", time "HH:MM" or "" · outside: true when not in Tbilisi
+     date "YYYY-MM-DD", time "HH:MM", "HH:MM–HH:MM" or "" · outside: true when not in Tbilisi
      type: "cupping" | "workshop" | "popup" (optional; drives the filter chips)
      title/title_ka, text/text_ka, where/where_ka, tag/tag_ka, entry/entry_ka (optional)
      source: "post" or "story" · url: the post (stories expire, so no url)
@@ -1261,9 +1261,10 @@ function evCalendar(id){
   const icsText = s => String(s || "").replace(/[\\;,]/g, m => "\\" + m).replace(/\n/g, "\\n");
   const [y, m, d] = e.date.split("-").map(Number);
   let start;
-  if(e.time){   // Tbilisi is UTC+4 all year
-    const [h, mi] = e.time.split(":").map(Number);
-    start = "DTSTART:" + new Date(Date.UTC(y, m - 1, d, h - 4, mi)).toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  const t = (e.time || "").match(/\d\d?:\d\d/g) || [];   // "HH:MM" or "HH:MM–HH:MM"
+  const utc = hm => { const [h, mi] = hm.split(":").map(Number); return new Date(Date.UTC(y, m - 1, d, h - 4, mi)).toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z"; };   // Tbilisi is UTC+4 all year
+  if(t.length){
+    start = "DTSTART:" + utc(t[0]) + (t[1] ? "\r\nDTEND:" + utc(t[1]) : "");
   } else start = "DTSTART;VALUE=DATE:" + e.date.replace(/-/g, "");
   const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Tbilisi Coffee Map//EN","BEGIN:VEVENT",
     "UID:" + e.id + "@tbilisicoffeemap.com",
