@@ -168,9 +168,10 @@
       "title_ka": "ონიგირი კოჯრის სამთო ტრეილ რბოლაზე",
       "where": "Kojori, race start and finish",
       "where_ka": "კოჯორი, რბოლის სტარტი და ფინიში",
-      "text": "An onigiri stand at the race: chicken teriyaki, tuna with sriracha mayo, mushroom (vegetarian) and tofu daikon (vegan).",
-      "text_ka": "ონიგირის დახლი რბოლაზე: ქათამი ტერიაკით, თინუსი შრირაჩა მაიონეზით, სოკო (ვეგეტარიანული) და ტოფუ დაიკონით (ვეგანური).",
-      "url": "https://www.instagram.com/georgiantrails/p/DgfIf3CsFc1/"
+      "text": "In Kojori, outside Tbilisi. An onigiri stand at the race: chicken teriyaki, tuna with sriracha mayo, mushroom (vegetarian) and tofu daikon (vegan).",
+      "text_ka": "კოჯორში, თბილისის გარეთ. ონიგირის დახლი რბოლაზე: ქათამი ტერიაკით, თინუსი შრირაჩა მაიონეზით, სოკო (ვეგეტარიანული) და ტოფუ დაიკონით (ვეგანური).",
+      "url": "https://www.instagram.com/georgiantrails/p/DgfIf3CsFc1/",
+      "outside": true
     },
     {
       "kind": "event",
