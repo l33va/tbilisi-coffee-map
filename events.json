@@ -111,6 +111,26 @@
       "url": "https://www.instagram.com/ayanomacoffee/p/DgfMADiiuPS/"
     },
     {
+      "id": "brewio-south-cupping-2026-12-06",
+      "kind": "event",
+      "who": "Brewio x Unfound",
+      "shops": [
+        "brewio-unfound"
+      ],
+      "date": "2026-12-06",
+      "time": "11:00–12:00",
+      "type": "cupping",
+      "tag": "Cupping",
+      "tag_ka": "ქაფინგი",
+      "title": "Big cupping with South Roastery",
+      "title_ka": "დიდი ქაფინგი South Roastery-სთან ერთად",
+      "where": "111 Davit Aghmashenebeli Ave (Unfound Door)",
+      "where_ka": "111 Davit Aghmashenebeli Ave (Unfound Door)",
+      "text": "17 lots from @south_roastery, tasted with the roastery's co-founder, before the Finnish Independence Day pop-up.",
+      "text_ka": "@south_roastery-ის 17 სხვადასხვა ლოტი, როსტერის თანადამფუძნებელთან ერთად, ფინეთის დამოუკიდებლობის დღის პოპ-აპამდე.",
+      "source": "story"
+    },
+    {
       "kind": "event",
       "source": "post",
       "id": "brewio-finland-2026-12-06",
