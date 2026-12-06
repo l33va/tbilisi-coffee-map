@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -437,6 +437,26 @@
       "text": "A new espresso: Tanzania, roasted by Mamuli.",
       "text_ka": "ახალი ესპრესო: ტანზანია, Mamuli-ს მოხალული.",
       "url": "https://www.instagram.com/baba_bakery_tbilisi/p/Dgg505vCGd7/"
+    },
+    {
+      "id": "cityhikers-finnish-coffee-2026-12-08",
+      "kind": "event",
+      "who": "CITYHIKERS Specialty Coffee",
+      "shops": [
+        "cityhikers"
+      ],
+      "date": "2026-12-08",
+      "time": "",
+      "tag": "Guest coffee",
+      "tag_ka": "სტუმარი ყავა",
+      "title": "Finnish coffee day",
+      "title_ka": "ფინური ყავის დღე",
+      "where": "Dedaena Park",
+      "where_ka": "დედაენის პარკი",
+      "text": "Coffee brought from Finland: Paulig and organic Kulta Katriina as batch brew, and a light-roast V60 blend (Guatemala La Bolsa and Colombia Wuchii) by Helsinki's Kaffa Roastery. Limited cups, so come early; the first 40 come with Finnish sweets.",
+      "text_ka": "ფინეთიდან ჩამოტანილი ყავა: Paulig და ორგანული Kulta Katriina ბეჩ ბრიუდ, და ჰელსინკის Kaffa Roastery-ის ღია მოხალვის V60 ბლენდი (გვატემალა La Bolsa და კოლუმბია Wuchii). ფინჯნები შეზღუდულია, ადრე მოდით; პირველ 40-ს ფინური ტკბილეული მოჰყვება.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DgnaS_-IG2Z/"
     }
   ]
 }
