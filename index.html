@@ -222,6 +222,7 @@ html[data-theme="light"] #map.osm .leaflet-tile-pane{filter:grayscale(1) contras
 
 /* ---------- List rows ---------- */
 .legend{font-size:11px;line-height:1.6;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);padding:10px 0 12px;border-top:1px solid var(--fg)}
+.legend:empty{padding:0 0 6px}
 .row{
   display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:start;
   padding:13px 0 12px;border-bottom:1px solid var(--line);cursor:pointer;
@@ -782,6 +783,7 @@ nav .nbadge[hidden]{display:none}
           <b style="color:var(--red);filter:blur(1.2px)" data-t="red">Red</b><span data-t="redd">Closing in 45 minutes or less</span>
           <b style="color:var(--gold)" data-t="gold">Gold</b><span data-t="goldd">Your favourite, on the map</span>
           <b class="gradtext" data-t="blue">Aqua</b><span data-t="blued">New in the last 14 days</span>
+          <b style="color:var(--brew)">E V B A C</b><span data-t="brewd">How a shop brews: espresso, V60, batch brew, AeroPress, Chemex</span>
         </div>
       </div>
       <div class="about-sec"><div class="lab" style="margin-top:0" data-t="privh">Privacy</div><p data-t="priv">We count visits anonymously with GoatCounter. No cookies, no accounts, nothing personal. Your favourites stay on your phone.</p></div>
@@ -874,7 +876,7 @@ const KA = {
   tagline:"თბილისის სპეშელთი ყავის რუკა ტელეფონისთვის",
   whath:"რას აკეთებს", what:"გაჩვენებს, რომელი სპეშელთი კაფეებია ახლა ღია, რომლებია შენთან ახლოს და როგორ ამზადებენ ყავას. ერთხელ გახსნის შემდეგ ინტერნეტის გარეშეც მუშაობს.",
   readh:"როგორ წავიკითხოთ", sharp:"მკვეთრი", sharpd:"ღიაა და ახლოსაა", blur:"ბუნდოვანი", blurd:"დაკეტილია ან შორსაა",
-  red:"წითელი", redd:"იკეტება 45 წუთში ან უფრო ადრე", gold:"ოქროსფერი", goldd:"შენი რჩეული, რუკაზე", blue:"ცისფერი", blued:"ახალი, ბოლო 14 დღეში",
+  brewd:"როგორ ამზადებს კაფე: ესპრესო, V60, ბეჩ ბრიუ, AeroPress, Chemex", red:"წითელი", redd:"იკეტება 45 წუთში ან უფრო ადრე", gold:"ოქროსფერი", goldd:"შენი რჩეული, რუკაზე", blue:"ცისფერი", blued:"ახალი, ბოლო 14 დღეში",
   privh:"კონფიდენციალურობა", priv:"ვიზიტებს ანონიმურად ვითვლით GoatCounter-ით. არანაირი cookie, ანგარიში ან პირადი მონაცემი. რჩეულები შენს ტელეფონში რჩება.",
   datah:"მონაცემები და კრედიტები", touchh:"დაგვიკავშირდი", touch:"შექმნილია თბილისში, ავტორი ლევან ბეზარაშვილი. მოგვწერე:",
   nlist:"სია", nfaves:"რჩეულები", ncontact:"კონტაქტი", nmap:"რუკა", nevents:"ივენთები", evtitle:"მალე",
@@ -1156,7 +1158,12 @@ function renderList(list){
   const now = tbilisiNow();
   const order = night ? tr("All closed · opening first", "ყველა დაკეტილია · ჯერ ადრე გამხსნელები") : tr("Open first, ", "ჯერ ღია, ") + (me ? tr("nearest", "უახლოესი") : tr("A–Z", "A–Z"));
   const pour = roasterSel ? tr(`${list.length} shop${list.length === 1 ? " pours" : "s pour"} <b style="color:var(--fg);font-weight:500">${esc(roasterSel)}</b> · `, `<b style="color:var(--fg);font-weight:500">${esc(roasterSel)}</b> — ${list.length} კაფე · `) : "";
-  el.innerHTML = `<div class="legend">${pour}${query ? tr(`${list.length} match${list.length===1?"":"es"} · `, `${list.length} შედეგი · `) : ""}${SHOPS.some(hasScore) ? `<button class="sortby" id="sortby" type="button">${sortBy === "score" ? tr("Best score first","ჯერ საუკეთესო ქულით") : order}</button>` : order}${prefsOn() ? tr(" · your preferences"," · შენი არჩევანით") : ""}${UPDATED ? tr(" · updated "," · განახლდა ") + esc(UPDATED) : ""}${SHOPS.some(isNew) ? ` · <span class="gradtext">${tr("Aqua = new","ცისფერი = ახალი")}</span>` : ""} · ${tr('Brew: <i class="bl">E</i> espresso · <i class="bl">V</i> V60 · <i class="bl">B</i> batch · <i class="bl">A</i> AeroPress · <i class="bl">C</i> Chemex','მომზადება: <i class="bl">E</i> ესპრესო · <i class="bl">V</i> V60 · <i class="bl">B</i> ბეჩ ბრიუ · <i class="bl">A</i> AeroPress · <i class="bl">C</i> Chemex')}</div>` +
+  const bits = [];   // only what changes the list right now; the colour and brew keys live in About
+  if(pour) bits.push(pour.replace(/ · $/, ""));
+  if(query) bits.push(tr(`${list.length} match${list.length===1?"":"es"}`, `${list.length} შედეგი`));
+  if(SHOPS.some(hasScore)) bits.push(`<button class="sortby" id="sortby" type="button">${sortBy === "score" ? tr("Best score first","ჯერ საუკეთესო ქულით") : order}</button>`);
+  if(prefsOn()) bits.push(tr("Your preferences are on","შენი არჩევანი ჩართულია"));
+  el.innerHTML = `<div class="legend">${bits.join(" · ")}</div>` +
   list.map((s,i) => `
     <article class="row ${s._f.cls}${isNew(s) ? " new" : ""}" data-id="${esc(s.id)}">
       <span class="ix">${String(i+1).padStart(2,"0")}</span>
