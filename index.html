@@ -116,9 +116,9 @@ header{
 body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 22px);z-index:999;pointer-events:none;background:linear-gradient(var(--bg) 45%,transparent)}
 .meta-row{
   display:flex;justify-content:space-between;align-items:center;gap:12px;
-  font-size:9px;line-height:1.4;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);
+  font-size:11px;line-height:1.4;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);
 }
-.brand{display:flex;align-items:center;gap:8px;font-size:9px;font-weight:400;color:var(--fg)}
+.brand{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:400;color:var(--fg)}
 .brand svg{width:26px;height:26px;color:var(--fg);flex:none}
 .meta-row .mid{text-align:center}
 .meta-row .count{text-align:right}
@@ -144,11 +144,11 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe
 .mglass .gc.out .fx{filter:none}
 .mglass .mbtn{position:fixed;margin:0;z-index:2}
 .mglass .gc{padding-top:64px}
-.mlab{margin-top:4px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.mlab{margin-top:4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 .mlinks{margin-top:10px;border-top:1px solid var(--g-line)}
 .mlinks button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:14px 0;border-bottom:1px solid var(--g-line);text-align:left}
 .mlinks b{display:block;font-family:var(--display);font-weight:400;font-size:27px;line-height:1;text-transform:uppercase}
-.mlinks small{display:block;margin-top:6px;font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.mlinks small{display:block;margin-top:6px;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
 .mlinks i{font-style:normal;font-size:20px}
 .mprefs{margin-top:8px;border-top:1px solid var(--g-line)}
 .mprefs .trow,.mprefs .sw{border-bottom-color:var(--g-line)}
@@ -177,7 +177,7 @@ html.calm *,html.calm *::before,html.calm *::after{animation-duration:0s !import
 .chips.start{--fl:0px}
 .chips.end{--fr:0px}
 .chip{
-  flex:0 0 auto;font-family:var(--mono);font-size:10px;font-weight:500;line-height:1;text-transform:uppercase;letter-spacing:.05em;
+  flex:0 0 auto;font-family:var(--mono);font-size:11px;font-weight:500;line-height:1;text-transform:uppercase;letter-spacing:.05em;
   padding:8px 12px;border:1px solid var(--hair);border-radius:999px;color:var(--fg);
 }
 .chip[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
@@ -210,37 +210,37 @@ html[data-theme="light"] #map.osm .leaflet-tile-pane{filter:grayscale(1) contras
 .slim.on{opacity:1;visibility:visible;transform:none;transition:opacity .2s ease,transform .2s ease}
 .slim b{font-family:var(--display);font-weight:400;font-size:30px;line-height:1;letter-spacing:-.04em;opacity:.6;filter:blur(1.6px)}
 .slim span{font-family:var(--display);font-size:17px;line-height:1;text-transform:uppercase}
-.slim small{margin-left:auto;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.slim small{margin-left:auto;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
 .hero svg{display:block;width:100%;height:auto}
 .hero-loc{
-  position:absolute;right:20px;top:16px;font-size:9px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;
+  position:absolute;right:20px;top:16px;font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;
   color:var(--fg);border-bottom:1px solid var(--hair);padding-bottom:2px;
 }
 .hero-loc.on{color:var(--dim);border-bottom-color:transparent}
 
 /* ---------- List rows ---------- */
-.legend{font-size:9px;line-height:1.6;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);padding:10px 0 12px;border-top:1px solid var(--fg)}
+.legend{font-size:11px;line-height:1.6;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);padding:10px 0 12px;border-top:1px solid var(--fg)}
 .row{
   display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:start;
   padding:13px 0 12px;border-bottom:1px solid var(--line);cursor:pointer;
 }
 .row:active{background:var(--row-active)}
-.row .ix{font-size:9px;color:var(--dim);padding-top:7px}
+.row .ix{font-size:11px;color:var(--dim);padding-top:7px}
 .nm,.dist{
   font-family:var(--display);text-transform:uppercase;
   filter:blur(var(--b,0px));opacity:var(--o,1);
 }
 .nm{font-size:21px;line-height:1.05}
 .dist{font-size:16px;line-height:1.2;padding-top:3px;white-space:nowrap}
-.row .meta{font-size:9px;line-height:1.5;margin-top:6px;text-transform:uppercase;letter-spacing:.04em;color:var(--dim)}
+.row .meta{font-size:11px;line-height:1.5;margin-top:6px;text-transform:uppercase;letter-spacing:.04em;color:var(--dim)}
 .row .note{font-size:12px;line-height:1.45;margin-top:7px;color:var(--note)}
 .row > div{min-width:0}
 #rows .row .note{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
-.tag{font-size:9px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;padding:3px 6px;border:1px solid var(--hair);color:var(--fg)}
+.tag{font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;padding:3px 6px;border:1px solid var(--hair);color:var(--fg)}
 .tag.own{background:var(--fg);border-color:var(--fg);color:var(--bg)}
 .links{display:flex;gap:14px;margin-top:10px;white-space:nowrap}
-.links a{font-size:9px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--fg);text-decoration:none;border-bottom:1px solid var(--hair);padding:4px 0 2px}
+.links a{font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--fg);text-decoration:none;border-bottom:1px solid var(--hair);padding:4px 0 2px}
 .links a:active{color:var(--red)}
 .row.shut .links{opacity:.55}
 .sortby{font:inherit;color:var(--fg);text-transform:uppercase;letter-spacing:.04em;border-bottom:1px solid var(--hair);padding:0 0 1px;margin-left:2px}
@@ -251,7 +251,7 @@ html[data-theme="light"] #map.osm .leaflet-tile-pane{filter:grayscale(1) contras
 .row.shut .bl{opacity:.6}
 /* new shops: aqua gradient name, tag, bar and wash */
 .gradtext{background:linear-gradient(90deg,var(--nb1),var(--nb2));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.newtag{display:inline;padding:2px 7px;margin-left:8px;vertical-align:4px;background:linear-gradient(90deg,var(--nb1),var(--nb2));color:var(--on-new);font-family:var(--mono);font-size:9px;font-weight:500;letter-spacing:.06em;line-height:1}
+.newtag{display:inline;padding:2px 7px;margin-left:8px;vertical-align:4px;background:linear-gradient(90deg,var(--nb1),var(--nb2));color:var(--on-new);font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;line-height:1}
 .row.new{position:relative;margin-inline:-20px;padding-inline:20px;background:linear-gradient(90deg,var(--nw1),var(--nw2) 55%,var(--nw3))}
 .row.new::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--nb2),var(--nb1))}
 .row.new .ix,.row.new .fav{color:var(--nb-ink)}
@@ -273,12 +273,14 @@ nav.hide{transform:translateY(calc(100% + 10px + var(--safe-b) + 24px))}
 nav:has(:focus-visible){transform:none}   /* keyboard focus keeps the pill in view; a tap does not */
 nav button{
   min-width:0;border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
-  font-family:var(--mono);font-size:9px;font-weight:500;letter-spacing:.08em;line-height:1;text-transform:uppercase;color:var(--nav-off);
+  font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;line-height:1;text-transform:uppercase;color:var(--nav-off);
   transition:background-color .2s ease,color .2s ease;
 }
 nav button svg{width:22px;height:22px;flex:none}
 nav button span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-nav button[aria-selected="true"]{color:var(--fg)}
+nav button[aria-current="page"]{color:var(--fg)}
+/* Georgian has no capitals, so the wide tracking only costs room: keep tab labels and the header legend on fewer lines */
+html[lang="ka"] nav button, html[lang="ka"] .meta-row{letter-spacing:0}
 nav button{position:relative;z-index:1}
 /* the lighter inner pill glides to the chosen tab with a small springy settle */
 nav .ind{position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 22px) / 4);border-radius:26px;z-index:0;pointer-events:none;
@@ -297,7 +299,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
   filter:blur(var(--b,0px));opacity:var(--o,1);
 }
 .pin.soon{background:var(--red)}
-.plab{position:absolute;left:22px;top:50%;transform:translateY(-50%);display:none;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--fg);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 2px var(--bg);pointer-events:none}
+.plab{position:absolute;left:22px;top:50%;transform:translateY(-50%);display:none;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--fg);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 2px var(--bg);pointer-events:none}
 .plab.soon{color:var(--red)}
 #map.labels .plab.hide{display:none}
 #map.labels .plab{display:block}
@@ -309,7 +311,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .leaflet-bar{border:1px solid var(--fg) !important;border-radius:0 !important;box-shadow:none !important}
 .leaflet-bar a,.leaflet-bar button{background:var(--bg) !important;color:var(--fg) !important;border-bottom:1px solid var(--line) !important;border-radius:0 !important}
 .leaflet-bar a:last-child,.leaflet-bar button:last-child{border-bottom:0 !important}
-.leaflet-control-attribution{background:var(--attr-bg) !important;color:var(--dim) !important;font-size:9px}
+.leaflet-control-attribution{background:var(--attr-bg) !important;color:var(--dim) !important;font-size:11px}
 .leaflet-control-attribution a{color:var(--dim) !important}
 .loc-btn{width:30px;height:30px;display:grid;place-items:center;cursor:pointer;border:0}
 .loc-btn svg{width:18px;height:18px}
@@ -329,11 +331,11 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .sheet.new .go{background:linear-gradient(90deg,var(--nb1),var(--nb2));color:var(--on-new)}
 .sheet .top .tl{display:flex;align-items:center;gap:8px}
 .sheet .top .tl .newtag{display:inline-flex;align-items:center;height:16px;padding:0 7px;margin-left:0;vertical-align:baseline}
-.sheet .top{padding-right:76px;display:flex;justify-content:space-between;gap:12px;font-size:9px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.sheet .top{padding-right:76px;display:flex;justify-content:space-between;gap:12px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
 .sheet .top .st{color:var(--fg)}
 .sheet.soon .top .st{color:var(--red)}
 .sheet h3{margin-top:12px;font-family:var(--display);font-weight:400;font-size:25px;line-height:1.02;text-transform:uppercase}
-.sheet .meta{margin-top:10px;font-size:10px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.sheet .meta{margin-top:10px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
 .sheet .note{margin-top:10px;font-size:12px;line-height:1.5;color:var(--note)}
 .sheet .tags{margin-top:12px}
 .sheet .go{
@@ -342,7 +344,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 }
 .sheet .more{display:flex;gap:8px;margin-top:8px}
 .sheet .more a{flex:1 1 auto;min-width:0}
-.sheet .more a:first-child:nth-last-child(n+4),.sheet .more a:first-child:nth-last-child(n+4)~a{font-size:10px;padding-left:2px;padding-right:2px}   /* four links still fit one line */
+.sheet .more a:first-child:nth-last-child(n+4),.sheet .more a:first-child:nth-last-child(n+4)~a{font-size:11px;padding-left:2px;padding-right:2px}   /* four links still fit one line */
 .sheet .more a{
   display:block;border:1px solid var(--fg);color:var(--fg);text-decoration:none;text-align:center;
   font-family:var(--display);font-size:12px;line-height:1;text-transform:uppercase;letter-spacing:.02em;padding:13px 4px;white-space:nowrap;
@@ -367,7 +369,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .lightbox[hidden]{display:none}
 .lightbox img{max-width:100%;max-height:100%;object-fit:contain}
 .lightbox .lx{position:absolute;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);width:40px;height:40px;color:var(--fg);font-size:28px;line-height:1}
-.lightbox .cap{position:absolute;left:20px;top:calc(env(safe-area-inset-top,0px) + 20px);font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.lightbox .cap{position:absolute;left:20px;top:calc(env(safe-area-inset-top,0px) + 20px);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
 
 /* ---------- Favourites ---------- */
 .side{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
@@ -378,18 +380,18 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .row.soon .fav{color:var(--red)}
 .row.shut .fav{color:var(--mute)}
 .sheet .sheet-fav{position:absolute;right:42px;top:6px}
-.foot{font-size:9px;line-height:1.6;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);padding:14px 0 0}
+.foot{font-size:11px;line-height:1.6;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);padding:14px 0 0}
 .fave-empty{padding:28px 0 0;border-top:1px solid var(--fg)}
 .fave-empty h2{font-family:var(--display);font-weight:400;font-size:32px;line-height:1;text-transform:uppercase}
 .fave-empty p{margin-top:16px;font-size:12px;line-height:1.6;color:var(--note)}
 .fave-empty .demo{margin-top:24px;border:1px solid var(--hair);padding:14px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center}
 .fave-empty .demo b{font-family:var(--display);font-weight:400;font-size:19px;line-height:1.05;text-transform:uppercase}
-.fave-empty .demo span{font-size:9px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.fave-empty .demo span{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
 .fave-empty .demo svg{width:24px;height:24px;color:var(--fg)}
 
 /* ---------- Contact ---------- */
 .seg{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:16px;border:1px solid var(--fg)}
-.seg button{padding:10px 4px;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;text-align:center}
+.seg button{padding:10px 4px;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;text-align:center}
 .seg button+button{border-left:1px solid var(--hair)}
 .seg button[aria-selected="true"]{background:var(--fg);color:var(--bg)}
 .panel{padding-top:20px}
@@ -410,7 +412,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .panel .h{font-family:var(--display);font-weight:400;font-size:30px;line-height:1;text-transform:uppercase}
 .panel .lead{margin-top:8px;font-size:11px;line-height:1.5;color:var(--dim)}
 .field{margin-top:12px}
-.field label,.lab{display:block;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.field label,.lab{display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
 .field input,.field textarea{
   display:block;width:100%;margin-top:5px;font:inherit;font-size:16px;color:var(--fg);background:transparent;
   border:1px solid var(--hair);border-radius:0;padding:9px 12px;outline:none;-webkit-appearance:none;appearance:none;
@@ -423,7 +425,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .share-btn{
   position:absolute;right:20px;top:14px;display:grid;place-items:center;width:34px;height:34px;padding:0;
   background:transparent;border:1px solid var(--hair);color:var(--fg);
-  font-size:9px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;
+  font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;
 }
 .share-btn svg{width:15px;height:15px}
 .share-btn:active,.share-btn:focus-visible{border-color:var(--fg)}
@@ -433,7 +435,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .prefs{margin-top:28px;border-top:1px solid var(--fg);padding-top:14px}
 .prefs-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .prefs-head h3{font-family:var(--display);font-weight:400;font-size:21px;line-height:1;text-transform:uppercase}
-.prefs-head span{font-size:9px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.prefs-head span{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
 .switches{margin-top:12px;border-top:1px solid var(--line)}
 .sw{display:flex;justify-content:space-between;align-items:center;width:100%;padding:12px 0;border-bottom:1px solid var(--line);font-size:11px;text-transform:uppercase;letter-spacing:.04em;text-align:left}
 .sw i{width:36px;height:20px;border:1px solid var(--hair);position:relative;flex:none}
@@ -442,7 +444,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .sw[aria-checked="true"] i::after{left:auto;right:2px;background:var(--bg)}
 .trow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .tseg{display:flex;border:1px solid var(--fg);flex:none}
-.tseg button{padding:7px 12px;font-size:10px;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
+.tseg button{padding:7px 12px;font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
 .tseg button+button{border-left:1px solid var(--hair)}
 .tseg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 .about-top{display:flex;gap:16px;align-items:center}
@@ -454,7 +456,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .about-sec a{color:var(--fg);border-bottom:1px solid var(--hair);text-decoration:none}
 .legend-grid{margin-top:8px;display:grid;grid-template-columns:max-content 1fr;gap:8px 12px;align-items:center}
 .legend-grid b{font-family:var(--display);font-weight:400;font-size:19px;min-width:84px;line-height:1.1;text-transform:uppercase}
-.legend-grid span{font-size:10px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.legend-grid span{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
 
 /* ---------- Frosted glass shop view (opens from Faves) ---------- */
 #fave-rows .row,#rows .row{transition:filter .42s ease,opacity .36s ease,transform .42s ease,background-color .11s ease}
@@ -512,7 +514,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 @media (prefers-reduced-motion:reduce){.gsmenu,.gsmenu button,.gsmenu.out{animation:none}.gshare,.gshare svg path:first-child{transition:none}}
 .gsmenu button+button{border-top:1px solid var(--g-line)}
 .gsmenu b{display:block;font-family:var(--display);font-weight:400;font-size:17px;line-height:1.1;text-transform:uppercase}
-.gsmenu span{display:block;margin-top:4px;font-size:10px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.gsmenu span{display:block;margin-top:4px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
 .gsmenu button:hover,.gsmenu button:focus-visible{background:var(--press);outline:none}
 .gm .newtag{margin:0 8px 0 0;vertical-align:1px}
 .gname.gnew{width:fit-content;background:linear-gradient(90deg,var(--nb1),var(--nb2));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
@@ -527,15 +529,15 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .gsaved[aria-pressed="true"] svg{color:var(--red)}
 .gsaved:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
 .gbig{display:block;margin-top:4px;font-family:var(--display);font-weight:400;font-size:54px;line-height:.95;text-transform:uppercase}
-.glab{display:block;margin-top:4px;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.glab{display:block;margin-top:4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 .gloc{margin-top:8px;font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--fg);border-bottom:1px solid var(--hair);padding:6px 0 3px;text-align:left}
 .gloc:focus-visible,.gtell:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
-.gph{margin-top:16px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
-.gtell{font-size:9px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--fg);border-bottom:1px solid var(--hair);padding-bottom:1px}
+.gph{margin-top:16px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.gtell{font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--fg);border-bottom:1px solid var(--hair);padding-bottom:1px}
 .gprices{margin-top:6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--g-line)}
 .gpc{padding:10px 12px}
 .gpc+.gpc{border-left:1px solid var(--g-line)}
-.gpc small{display:block;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.gpc small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 .gpc b{display:block;margin-top:4px;font-family:var(--display);font-weight:400;font-size:26px;line-height:1}
 .gpc b.na{color:var(--mute)}
 .gpc b.sm{font-size:21px}
@@ -561,10 +563,10 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .rlist{margin-top:18px;border-top:1px solid var(--g-line)}
 .rrow{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:46px;border-bottom:1px solid var(--g-line);text-align:left}
 .rrow b{font-family:var(--display);font-weight:400;font-size:19px;line-height:1.1;text-transform:uppercase}
-.rrow span{flex:none;font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.rrow span{flex:none;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
 .rrow span i{font-style:normal;color:var(--fg);margin-left:10px;font-size:14px}
 .rrow[aria-pressed="true"] b{text-decoration:underline;text-underline-offset:4px}
-.rone{margin-top:14px;font-size:10px;line-height:2;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.rone{margin-top:14px;font-size:11px;line-height:2;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
 .rone button{font:inherit;letter-spacing:inherit;text-transform:uppercase;color:var(--fg)}
 .chip[data-roaster]{display:flex;align-items:center;gap:6px}
 .chip[data-roaster] svg{width:9px;height:6px}
@@ -572,7 +574,7 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .row .beans b{color:var(--fg);font-weight:500}
 .ginf{display:flex;justify-content:space-between;align-items:center;gap:12px;height:40px;border-bottom:1px solid var(--g-line);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
 .glinks{display:flex;justify-content:space-between;gap:10px;margin-top:14px;white-space:nowrap}
-.glinks a,.glinks button{font-size:10px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--fg);text-decoration:none;border-bottom:1px solid var(--hair);padding:4px 0 2px}
+.glinks a,.glinks button{font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--fg);text-decoration:none;border-bottom:1px solid var(--hair);padding:4px 0 2px}
 .gdir{margin-top:16px;width:100%;height:52px;background:var(--red);color:var(--on-red);display:flex;align-items:center;justify-content:space-between;padding:0 18px;box-sizing:border-box;font-family:var(--display);font-size:19px;text-transform:uppercase;text-decoration:none;flex:none}
 .gback:focus-visible,.gdir:focus-visible,.glinks a:focus-visible,.glinks button:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){.glass.anim,.fx,#fave-rows .row,#rows .row{transition:none !important}}
@@ -580,14 +582,14 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 /* ---------- Events: what's coming up at the shops, from their Instagram ---------- */
 nav .nbadge{position:absolute;top:9px;left:50%;margin-left:7px;width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 0 2px var(--pill-in)}
 nav .nbadge[hidden]{display:none}
-.evgroup{border-top:1.5px solid var(--fg);padding:10px 0 2px;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.evgroup{border-top:1.5px solid var(--fg);padding:10px 0 2px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
 .evrow{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:start;padding:12px 0 13px;border-bottom:1px solid var(--line);cursor:pointer}
 .evrow:active{background:var(--row-active)}
 .evd{text-align:center;padding-top:1px}
-.evd small{display:block;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.evd small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 .evd b{display:block;font-family:var(--display);font-weight:400;font-size:21px;line-height:1.1}
 .evd.soon small{color:var(--red)}
-.evk{display:flex;flex-wrap:wrap;gap:3px 8px;font-size:9px;letter-spacing:.06em;line-height:1.4;text-transform:uppercase;color:var(--dim)}
+.evk{display:flex;flex-wrap:wrap;gap:3px 8px;font-size:11px;letter-spacing:.06em;line-height:1.4;text-transform:uppercase;color:var(--dim)}
 .evk .t{color:var(--red)}
 .evrow h2{margin-top:5px;font-family:var(--display);font-weight:400;font-size:21px;line-height:1.05;text-transform:uppercase}
 .evrow .evwhat{margin-top:6px;font-size:12px;line-height:1.45;color:var(--note)}
@@ -595,10 +597,10 @@ nav .nbadge[hidden]{display:none}
 /* the news block inside a shop card */
 .gev{margin-top:18px;border-top:1.5px solid var(--fg);border-bottom:1px solid var(--line);padding:12px 0 14px}
 .gev-i + .gev-i{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
-.gev-h{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.gev-h{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
 .gev-h > span{display:flex;align-items:center;gap:7px}
 .gev-h > span i{width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
-.gev-h button{color:var(--fg);border-bottom:1px solid var(--fg);padding-bottom:1px;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.gev-h button{color:var(--fg);border-bottom:1px solid var(--fg);padding-bottom:1px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
 .gev b,.gev .gev-t{display:block;margin-top:10px;font-family:var(--display);font-weight:400;font-size:22px;line-height:1.05;text-transform:uppercase;text-align:left;color:var(--fg)}
 /* the event page (same frosted glass as the shop card) */
 .ep-tag{margin-top:24px;display:flex;flex-wrap:wrap;gap:4px 8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--note)}
@@ -612,11 +614,11 @@ nav .nbadge[hidden]{display:none}
 .ep-row > :last-child{text-align:right}
 .ep-row a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--fg)}
 .ep-cal{display:inline-block;margin-top:16px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg);text-decoration:none;border-bottom:1px solid var(--fg);padding-bottom:2px}
-.gev small{display:block;margin-top:6px;font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.gev small{display:block;margin-top:6px;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
 .gev small em{font-style:normal;color:var(--red)}
 .gev p{margin-top:7px;font-size:12px;line-height:1.45;color:var(--note)}
 .gev .links{margin-top:11px}
-.sheet .sev{margin-top:10px;display:flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg)}
+.sheet .sev{margin-top:10px;display:flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg)}
 .sheet .sev i{width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
 
 .toast{
@@ -791,10 +793,10 @@ nav .nbadge[hidden]{display:none}
 
 <nav style="--ti:0" data-ti="0">
   <span class="ind" aria-hidden="true"></span>
-  <button id="tab-list" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6H20M4 12H20M4 18H14"/></svg><span data-t="nlist">List</span></button>
-  <button id="tab-faves" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.2-4.6-9.4-9.2A5.4 5.4 0 0 1 12 6.3a5.4 5.4 0 0 1 9.4 5.5C19.2 16.4 12 21 12 21z"/></svg><span data-t="nfaves">Faves</span></button>
-  <button id="tab-events" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M4 6H20V20H4ZM4 10H20M8 3V7M16 3V7"/></svg><span data-t="nevents">Events</span><i class="nbadge" id="ev-badge" hidden></i></button>
-  <button id="tab-map" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span data-t="nmap">Map</span></button>
+  <button id="tab-list" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6H20M4 12H20M4 18H14"/></svg><span data-t="nlist">List</span></button>
+  <button id="tab-faves"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.2-4.6-9.4-9.2A5.4 5.4 0 0 1 12 6.3a5.4 5.4 0 0 1 9.4 5.5C19.2 16.4 12 21 12 21z"/></svg><span data-t="nfaves">Faves</span></button>
+  <button id="tab-events"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M4 6H20V20H4ZM4 10H20M8 3V7M16 3V7"/></svg><span data-t="nevents">Events</span><i class="nbadge" id="ev-badge" hidden></i></button>
+  <button id="tab-map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span data-t="nmap">Map</span></button>
 </nav>
 <div class="glass" id="glass" role="dialog" aria-modal="true" aria-label="Shop details" data-ta="details"><div class="gc" id="gc"></div></div>
 <div class="glass" id="rglass" role="dialog" aria-modal="true" aria-label="Roasters"><div class="gc" id="rgc"></div></div>
@@ -1560,7 +1562,7 @@ function show(view){
   VIEWS.forEach(v => {
     const ve = document.getElementById(v); if(v !== view){ ve.style.opacity = ""; ve.style.willChange = ""; }
     ve.classList.toggle("active", v===view);
-    const t = document.getElementById("tab-"+v); if(t) t.setAttribute("aria-selected", v===view);
+    const t = document.getElementById("tab-"+v); if(t){ if(v===view) t.setAttribute("aria-current", "page"); else t.removeAttribute("aria-current"); }
   });
   updateHeader(); navEl.classList.remove("hide");
   if(view==="events"){   // opening the tab marks what's there as seen, so the tab's dot goes away
