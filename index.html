@@ -97,6 +97,16 @@ body{
 }
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
+/* ---------- Loading screen: just the logo, drifting between blur and focus ----------
+   Blurred = far, sharp = here. It breathes until the shop list is in,
+   then snaps sharp and fades away. */
+#boot{position:fixed;inset:0;z-index:2500;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--fg);transition:opacity .4s ease}
+#boot svg{width:96px;height:96px;overflow:visible;animation:bBreathe 1.6s ease-in-out infinite alternate}
+#boot.done svg{animation:none;filter:blur(0);opacity:1;transition:filter .3s ease,opacity .3s ease}
+#boot.out{opacity:0;pointer-events:none}
+@keyframes bBreathe{from{filter:blur(10px);opacity:.45}to{filter:blur(0);opacity:1}}
+@media (prefers-reduced-motion:reduce){#boot svg{animation:none}}
+
 /* ---------- Film grain over everything ---------- */
 .grain{position:fixed;inset:0;width:100%;height:100%;z-index:3000;pointer-events:none;mix-blend-mode:screen;opacity:.18}
 html[data-theme="light"] .grain{mix-blend-mode:multiply;opacity:.12}
@@ -672,6 +682,9 @@ nav .nbadge[hidden]{display:none}
     </filter>
   </defs>
 </svg>
+
+<!-- Loading screen (removed once the shop list is in) -->
+<div id="boot" role="status" aria-label="Loading"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#cup"/></svg></div>
 
 <header>
   <div class="meta-row">
@@ -2597,6 +2610,19 @@ applyStatic(); heroLoc();
 renderChips();
 fitHeader();
 
+// Loading screen: once the shop list is drawn, snap the logo sharp and fade out.
+// Shown at least 0.6 s from launch so it doesn't flicker; never longer than 8 s.
+function hideBoot(){
+  const b = document.getElementById("boot");
+  if(!b || b.classList.contains("done")) return;
+  const wait = Math.max(0, 600 - performance.now());
+  setTimeout(() => {
+    b.classList.add("done");
+    setTimeout(() => { b.classList.add("out"); setTimeout(() => b.remove(), 450); }, calm() ? 0 : 300);
+  }, wait);
+}
+setTimeout(hideBoot, 8000);
+
 // Load the shop list, then draw. Keep "open now" honest every minute.
 async function boot(){
   try{
@@ -2609,9 +2635,11 @@ async function boot(){
     if(!/^#shop\//.test(location.hash) && prefs.start !== "list") show(prefs.start);
     openFromLink();
     setInterval(render, 60000);
+    hideBoot();
   }catch(err){
     document.getElementById("rows").innerHTML =
       tr(`<div class="empty">Couldn't load the shop list.<br>Check your connection and reopen the app.</div>`, `<div class="empty">კაფეების სია ვერ ჩაიტვირთა.<br>შეამოწმე ინტერნეტი და გახსენი აპი თავიდან.</div>`);
+    hideBoot();
   }
 }
 boot();
