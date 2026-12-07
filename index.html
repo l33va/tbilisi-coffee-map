@@ -181,7 +181,9 @@ html.calm *,html.calm *::before,html.calm *::after{animation-duration:0s !import
   padding:8px 12px;border:1px solid var(--hair);border-radius:999px;color:var(--fg);
 }
 .chip[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
-.chip[data-k="new"]{border-color:transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(90deg,var(--nb1),var(--nb2)) border-box}
+/* aqua outline drawn on a masked ring, so the inside stays see-through like the other chips (a solid fill looked darker on the glass header) */
+.chip[data-k="new"]{position:relative;border-color:transparent}
+.chip[data-k="new"]::before{content:"";position:absolute;inset:-1px;padding:1px;border-radius:inherit;background:linear-gradient(90deg,var(--nb1),var(--nb2));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
 .chip[data-k="new"][aria-pressed="true"]{background:linear-gradient(90deg,var(--nb1),var(--nb2));color:var(--on-new)}
 
 /* ---------- Views ---------- */
