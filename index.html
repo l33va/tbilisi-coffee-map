@@ -22,8 +22,6 @@ function cmApplyTheme(choice){
   var m = document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute("content", light ? "#EBEBE7" : "#161616");
 }
 (function(){ var c = "auto"; try{ c = (JSON.parse(localStorage.getItem("cm-prefs")) || {}).theme || "auto"; }catch(e){} cmApplyTheme(c); })();
-/* language before first paint, so the loading screen speaks the right one */
-(function(){ try{ if(JSON.parse(localStorage.getItem("cm-lang")) === "ka") document.documentElement.lang = "ka"; }catch(e){} })();
 </script>
 <style>
 /* ============================================================
@@ -99,32 +97,15 @@ body{
 }
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
-/* ---------- Loading screen: the logo comes into focus ----------
-   Blurred = far, sharp = here. The cup sharpens, the pin drops on the rim
-   and pings until the shop list is in. Then the whole screen diffuses away. */
-#boot{position:fixed;inset:0;z-index:2500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:var(--bg);color:var(--fg);transition:opacity .45s ease,filter .45s ease}
-#boot.out{opacity:0;filter:blur(14px);pointer-events:none}
-#boot .bm{width:112px;height:112px;overflow:visible}
-#boot .cupb{animation:bFocus 1s cubic-bezier(.2,.7,.2,1) both}
-#boot .pinb{transform-origin:66px 28px;animation:bDrop .5s cubic-bezier(.3,1.6,.5,1) .75s both}
-#boot .ping{transform-origin:66px 28px;fill:none;stroke:var(--red);stroke-width:2;opacity:0;animation:bPing 1.6s ease-out 1.25s infinite}
-#boot .bw{font-family:var(--display);font-size:30px;line-height:.95;text-transform:uppercase;text-align:center;letter-spacing:-.01em;animation:bFocus 1s cubic-bezier(.2,.7,.2,1) .15s both}
-#boot .bs{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);animation:bFade .6s ease .9s both}
-#boot .bs::after{content:"";display:inline-block;width:1.6em;text-align:left;animation:bDots 1.2s steps(4) 1.2s infinite}
-html[lang="ka"] #boot .bw,html[lang="ka"] #boot .bs{letter-spacing:0}
-html[lang="ka"] #boot .bw{font-size:26px;line-height:1.1}
-#boot [lang="ka"]{display:none}
-html[lang="ka"] #boot [lang="ka"]{display:inline}
-html[lang="ka"] #boot [lang="en"]{display:none}
-@keyframes bFocus{from{opacity:0;filter:blur(16px);transform:scale(1.08)}60%{opacity:.85}to{opacity:1;filter:blur(0);transform:none}}
-@keyframes bDrop{from{opacity:0;transform:translateY(-34px) scale(.6)}to{opacity:1;transform:none}}
-@keyframes bPing{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
-@keyframes bFade{from{opacity:0}to{opacity:1}}
-@keyframes bDots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
-html.calm #boot *,html.calm #boot *::after{animation:none !important}
-html.calm #boot{transition:opacity .25s ease}
-html.calm #boot.out{filter:none}
-@media (prefers-reduced-motion:reduce){#boot *,#boot *::after{animation:none !important}#boot{transition:opacity .25s ease}#boot.out{filter:none}}
+/* ---------- Loading screen: just the logo, drifting between blur and focus ----------
+   Blurred = far, sharp = here. It breathes until the shop list is in,
+   then snaps sharp and fades away. */
+#boot{position:fixed;inset:0;z-index:2500;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--fg);transition:opacity .4s ease}
+#boot svg{width:96px;height:96px;overflow:visible;animation:bBreathe 1.6s ease-in-out infinite alternate}
+#boot.done svg{animation:none;filter:blur(0);opacity:1;transition:filter .3s ease,opacity .3s ease}
+#boot.out{opacity:0;pointer-events:none}
+@keyframes bBreathe{from{filter:blur(10px);opacity:.45}to{filter:blur(0);opacity:1}}
+@media (prefers-reduced-motion:reduce){#boot svg{animation:none}}
 
 /* ---------- Film grain over everything ---------- */
 .grain{position:fixed;inset:0;width:100%;height:100%;z-index:3000;pointer-events:none;mix-blend-mode:screen;opacity:.18}
@@ -702,20 +683,8 @@ nav .nbadge[hidden]{display:none}
   </defs>
 </svg>
 
-
 <!-- Loading screen (removed once the shop list is in) -->
-<div id="boot" role="status">
-  <svg class="bm" viewBox="0 0 100 100" aria-hidden="true">
-    <g class="cupb" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="44" cy="52" r="34"/>
-      <path d="M79 40 H88 Q95 40 95 47 V57 Q95 64 88 64 H79"/>
-    </g>
-    <circle class="ping" cx="66" cy="28" r="8"/>
-    <circle class="pinb" cx="66" cy="28" r="8" fill="var(--pin)" stroke="var(--bg)" stroke-width="3"/>
-  </svg>
-  <div class="bw"><span lang="en">Tbilisi<br>Coffee Map</span><span lang="ka">თბილისის<br>ყავის რუკა</span></div>
-  <div class="bs"><span lang="en">Finding what's open</span><span lang="ka">ვეძებთ ღია კაფეებს</span></div>
-</div>
+<div id="boot" role="status" aria-label="Loading"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#cup"/></svg></div>
 
 <header>
   <div class="meta-row">
@@ -2641,13 +2610,16 @@ applyStatic(); heroLoc();
 renderChips();
 fitHeader();
 
-// Loading screen: let the logo finish coming into focus (about 1.3 s from launch),
-// then diffuse it away once the shop list is drawn. Never longer than 8 s.
+// Loading screen: once the shop list is drawn, snap the logo sharp and fade out.
+// Shown at least 0.6 s from launch so it doesn't flicker; never longer than 8 s.
 function hideBoot(){
   const b = document.getElementById("boot");
-  if(!b || b.classList.contains("out")) return;
-  const wait = calm() ? 0 : Math.max(0, 1300 - performance.now());
-  setTimeout(() => { b.classList.add("out"); setTimeout(() => b.remove(), 500); }, wait);
+  if(!b || b.classList.contains("done")) return;
+  const wait = Math.max(0, 600 - performance.now());
+  setTimeout(() => {
+    b.classList.add("done");
+    setTimeout(() => { b.classList.add("out"); setTimeout(() => b.remove(), 450); }, calm() ? 0 : 300);
+  }, wait);
 }
 setTimeout(hideBoot, 8000);
 
