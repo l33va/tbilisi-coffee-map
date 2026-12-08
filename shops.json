@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "shops": [
     {
       "id": "shavi-original",
@@ -4632,6 +4632,36 @@
         "cappuccino": 12,
         "batch": 11
       }
+    },
+    {
+      "id": "chorikana",
+      "name": "Chorikana",
+      "area": "Saburtalo",
+      "address": "8 Edisher Magalashvili St",
+      "coords": [
+        41.7213326,
+        44.7414826
+      ],
+      "hours": [
+        "08:30-18:00",
+        "08:30-18:00",
+        "08:30-18:00",
+        "08:30-18:00",
+        "08:30-18:00",
+        "10:00-17:00",
+        "10:00-17:00"
+      ],
+      "roasts": true,
+      "beans": true,
+      "brew": [
+        "espresso",
+        "v60"
+      ],
+      "score": null,
+      "instagram": "chorikana.coffee",
+      "place_id": "ChIJCxcpMzMNREARw8TV8jveB9I",
+      "note": "Roastery café in Saburtalo that has roasted its own specialty coffee since 2014. V60 filter, beans to take home, sandwiches and lemonade.",
+      "note_ka": "სახალავი და კაფე საბურთალოზე, რომელიც საკუთარ სპეშელთი ყავას 2014 წლიდან ხალავს. V60 ფილტრი, მარცვალი სახლისთვის, სენდვიჩები და ლიმონათი."
     }
   ]
 }
