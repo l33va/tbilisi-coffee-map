@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "shops": [
     {
       "id": "shavi-original",
@@ -4621,6 +4621,10 @@
         {
           "src": "photos/haus-by-roots-3.webp",
           "alt": "Latte beside the breakfast and coffee menus"
+        },
+        {
+          "src": "photos/haus-by-roots-4.webp",
+          "alt": "Pastry counter with buns, cookies and cakes by the tall windows"
         }
       ],
       "prices": {
