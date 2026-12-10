@@ -1148,7 +1148,14 @@ function renderChips(){
 
 function renderHero(){
   const open = SHOPS.filter(s => status(s).open).length;
-  document.querySelectorAll("#hero-svg .n").forEach(t => t.textContent = SHOPS.length ? open : "");
+  // Archivo Black digits are all the same width (168 units each at 270px with -12 spacing).
+  // Two digits fit the 390-wide hero; from three on, shrink the number to the same width two digits take.
+  const digits = String(open).length, fs = Math.min(270, 336 * 270 / (digits * 168));
+  document.querySelectorAll("#hero-svg .n").forEach(t => {
+    t.textContent = SHOPS.length ? open : "";
+    t.setAttribute("font-size", fs.toFixed(1));
+    t.setAttribute("letter-spacing", (-12 * fs / 270).toFixed(2));
+  });
   const now = tbilisiNow();
   const first = night ? Math.min(...SHOPS.map(s => nextOpenIn(s, now))) : Infinity;
   document.getElementById("hero-of").textContent = !SHOPS.length ? "" : night && isFinite(first)
