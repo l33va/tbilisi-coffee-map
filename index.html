@@ -1149,12 +1149,15 @@ function renderChips(){
 function renderHero(){
   const open = SHOPS.filter(s => status(s).open).length;
   // Archivo Black digits are all the same width (168 units each at 270px with -12 spacing).
-  // Two digits fit the 390-wide hero; from three on, shrink the number to the same width two digits take.
-  const digits = String(open).length, fs = Math.min(270, 336 * 270 / (digits * 168));
+  // Two digits fit the 390-wide hero; from three on, shrink the number to the same width two digits take,
+  // then stretch it upwards from the baseline (y=236) so it stands as tall as two digits do.
+  const digits = String(open).length, fs = Math.min(270, 336 * 270 / (digits * 168)), tall = 270 / fs;
   document.querySelectorAll("#hero-svg .n").forEach(t => {
     t.textContent = SHOPS.length ? open : "";
     t.setAttribute("font-size", fs.toFixed(1));
     t.setAttribute("letter-spacing", (-12 * fs / 270).toFixed(2));
+    if(tall > 1) t.setAttribute("transform", `translate(0 236) scale(1 ${tall.toFixed(3)}) translate(0 -236)`);
+    else t.removeAttribute("transform");
   });
   const now = tbilisiNow();
   const first = night ? Math.min(...SHOPS.map(s => nextOpenIn(s, now))) : Infinity;
