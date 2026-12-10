@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-10",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -457,6 +457,26 @@
       "text_ka": "ფინეთიდან ჩამოტანილი ყავა: Paulig და ორგანული Kulta Katriina ბეჩ ბრიუდ, და ჰელსინკის Kaffa Roastery-ის ღია მოხალვის V60 ბლენდი (გვატემალა La Bolsa და კოლუმბია Wuchii). ფინჯნები შეზღუდულია, ადრე მოდით; პირველ 40-ს ფინური ტკბილეული მოჰყვება.",
       "source": "post",
       "url": "https://www.instagram.com/p/DgnaS_-IG2Z/"
+    },
+    {
+      "id": "ayanoma-dialogue-with-coffee-2026-12-16",
+      "kind": "event",
+      "who": "Ayanoma",
+      "shops": [
+        "ayanoma"
+      ],
+      "date": "2026-12-16",
+      "time": "14:00–16:00, 18:00–20:00",
+      "type": "workshop",
+      "tag": "Coffee workshop",
+      "tag_ka": "ყავის ვორქშოპი",
+      "title": "Dialogue with Coffee",
+      "title_ka": "დიალოგი ყავასთან",
+      "where": "16 Shota Rustaveli Ave",
+      "where_ka": "16 Shota Rustaveli Ave",
+      "text": "A coffee workshop with Akimasa Kawakubo of Ayanoma Coffee Roaster. Two sessions, same day; sign up by DM.",
+      "text_ka": "ყავის ვორქშოპი Ayanoma Coffee Roaster-ის აკიმასა კავაკუბოსთან ერთად. ორი სესია ერთსა და იმავე დღეს; რეგისტრაცია DM-ით.",
+      "source": "story"
     }
   ]
 }
