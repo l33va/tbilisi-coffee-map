@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "shops": [
     {
       "id": "shavi-original",
@@ -2562,6 +2562,22 @@
         {
           "src": "photos/arka-2.webp",
           "alt": "Iced matcha at a table under the coffee menu"
+        },
+        {
+          "src": "photos/arka-3.webp",
+          "alt": "Outdoor bench with cushions under wall heaters beside the shop window"
+        },
+        {
+          "src": "photos/arka-4.webp",
+          "alt": "Stacks of green Arka takeaway cups above rows of glasses"
+        },
+        {
+          "src": "photos/arka-5.webp",
+          "alt": "Round table and metal chairs under the letter-board drinks menu"
+        },
+        {
+          "src": "photos/arka-6.webp",
+          "alt": "Colourful cherry-shaped sweets on a wavy silver tray"
         }
       ]
     },
