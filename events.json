@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -477,6 +477,564 @@
       "text": "A coffee workshop with Akimasa Kawakubo of Ayanoma Coffee Roaster. Two sessions, same day; sign up by DM.",
       "text_ka": "ყავის ვორქშოპი Ayanoma Coffee Roaster-ის აკიმასა კავაკუბოსთან ერთად. ორი სესია ერთსა და იმავე დღეს; რეგისტრაცია DM-ით.",
       "source": "story"
+    },
+    {
+      "id": "corner-flowermail-2026-12-15",
+      "kind": "event",
+      "who": "Corner Coffee",
+      "shops": [
+        "corner"
+      ],
+      "date": "2026-12-15",
+      "time": "18:00",
+      "type": "workshop",
+      "tag": "Workshop",
+      "tag_ka": "ვორქშოპი",
+      "title": "Christmas floral arrangement",
+      "title_ka": "საშობაო ყვავილების კომპოზიცია",
+      "where": "9 Ilo Mosashvili St",
+      "where_ka": "9 Ilo Mosashvili St",
+      "text": "Make a Christmas table arrangement with Flowermail. Price not listed; ask Corner by DM.",
+      "text_ka": "საშობაო სუფრის კომპოზიცია Flowermail-თან ერთად. ფასი მითითებული არ არის; დაუკავშირდით Corner-ს DM-ით.",
+      "source": "post",
+      "url": "https://www.instagram.com/corner.tbilisi/p/Dg7LkuTEdYz/"
+    },
+    {
+      "id": "ayanoma-abramishvili-exhibition-2026-12",
+      "kind": "event",
+      "who": "Ayanoma",
+      "shops": [
+        "ayanoma"
+      ],
+      "date": "2026-12-15",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "until": "2027-01-14",
+      "time": "",
+      "tag": "Exhibition",
+      "tag_ka": "გამოფენა",
+      "title": "Merab Abramishvili exhibition",
+      "title_ka": "მერაბ აბრამიშვილის გამოფენა",
+      "where": "16 Shota Rustaveli Ave",
+      "where_ka": "16 Shota Rustaveli Ave",
+      "text": "Works by Georgian artist Merab Abramishvili on the walls at Ayanoma, 15 December to 14 January.",
+      "text_ka": "ქართველი მხატვრის, მერაბ აბრამიშვილის ნამუშევრები აიანომაში, 15 დეკემბრიდან 14 იანვრამდე.",
+      "source": "post",
+      "url": "https://www.instagram.com/ayanomacoffee/p/Dg8HSW1l_ml/"
+    },
+    {
+      "id": "shavi-v60-masterclass-2026-12-18",
+      "kind": "event",
+      "who": "Shavi Coffee Roasters",
+      "shops": [
+        "shavi-original"
+      ],
+      "date": "2026-12-18",
+      "time": "14:00",
+      "type": "workshop",
+      "tag": "Brewing class",
+      "tag_ka": "მოხარშვის მასტერკლასი",
+      "title": "V60 brewing masterclass",
+      "title_ka": "V60 მოხარშვის მასტერკლასი",
+      "where": "40 Mikheil Zandukeli St",
+      "where_ka": "40 Mikheil Zandukeli St",
+      "text": "Learn pour-over with a V60 ahead of Shavi's new Christmas Blend. Free, only 10 spots; book by DM.",
+      "text_ka": "ისწავლეთ V60-ით ყავის მოხარშვა Shavi-ს ახალი საშობაო ბლენდის გამოსვლამდე. უფასოა, მხოლოდ 10 ადგილი; ჩაწერა DM-ით.",
+      "entry": "Free",
+      "entry_ka": "უფასო",
+      "source": "post",
+      "url": "https://www.instagram.com/shavi.coffee/p/Dg-AOBLtdFq/"
+    },
+    {
+      "id": "corner-gingerbread-2026-12-19",
+      "kind": "event",
+      "who": "Corner Coffee",
+      "shops": [
+        "corner"
+      ],
+      "date": "2026-12-19",
+      "time": "13:00",
+      "type": "workshop",
+      "tag": "Workshop",
+      "tag_ka": "ვორქშოპი",
+      "title": "Gingerbread decorating",
+      "title_ka": "ჯანჯაფილის ორცხობილების მორთვა",
+      "where": "9 Ilo Mosashvili St",
+      "where_ka": "9 Ilo Mosashvili St",
+      "text": "A gingerbread decorating workshop at Corner. 60 GEL.",
+      "text_ka": "ჯანჯაფილის ორცხობილების მორთვის ვორქშოპი Corner-ში. 60 ლარი.",
+      "entry": "60 GEL",
+      "entry_ka": "60 ლარი",
+      "source": "post",
+      "url": "https://www.instagram.com/corner.tbilisi/p/Dg7LkuTEdYz/"
+    },
+    {
+      "id": "roots-kutateladze-farewell-2026-12-19",
+      "kind": "event",
+      "who": "Roots",
+      "shops": [
+        "roots-concept"
+      ],
+      "date": "2026-12-19",
+      "time": "",
+      "tag": "Farewell",
+      "tag_ka": "დამშვიდობება",
+      "title": "One last toast to Roots",
+      "title_ka": "ბოლო სადღეგრძელო Roots-ში",
+      "where": "7 Iovel Kutateladze St",
+      "where_ka": "7 Iovel Kutateladze St",
+      "text": "Roots is leaving its Kutateladze home after two years and invites everyone for a last get-together. Time not given yet.",
+      "text_ka": "Roots ორი წლის შემდეგ ტოვებს კუტატელაძის ქუჩის სივრცეს და ყველას ბოლო შეკრებაზე იწვევს. დრო ჯერ არ არის მითითებული.",
+      "source": "post",
+      "url": "https://www.instagram.com/roots.coffeeandmore/p/Dg1zGiCDeCO/"
+    },
+    {
+      "id": "creative-connections-christmas-2026-12-19",
+      "kind": "event",
+      "who": "Creative Connections Tbilisi",
+      "shops": [
+        "21pm"
+      ],
+      "date": "2026-12-19",
+      "time": "15:00–17:00",
+      "tag": "Kids",
+      "tag_ka": "ბავშვებისთვის",
+      "title": "Neighbourhood Christmas for kids",
+      "title_ka": "საშობაო დღესასწაული ბავშვებისთვის",
+      "where": "4-6 Sharshidze St, Vera",
+      "where_ka": "4-6 Sharshidze St, Vera",
+      "text": "Crafts, carols, hot cocoa and Santa with a gift for every child, with special offers from 21PM. 40 GEL (+30 per sibling); register ahead on Instagram.",
+      "text_ka": "ხელნაკეთობები, საშობაო სიმღერები, ცხელი კაკაო და თოვლის ბაბუა საჩუქრით ყველა ბავშვისთვის, 21PM-ის სპეციალური შეთავაზებებით. 40 ლარი (+30 ყოველ და-ძმაზე); წინასწარი რეგისტრაცია Instagram-ზე.",
+      "entry": "40 GEL",
+      "entry_ka": "40 ლარი",
+      "source": "post",
+      "url": "https://www.instagram.com/creativeconnections_tbilisi/p/DgphaqbCOUh/"
+    },
+    {
+      "id": "they-said-books-fair-2026-12-19",
+      "kind": "event",
+      "who": "They Said Books",
+      "shops": [
+        "they-said-books"
+      ],
+      "date": "2026-12-19",
+      "days": [
+        5,
+        6
+      ],
+      "until": "2026-12-20",
+      "time": "",
+      "type": "popup",
+      "tag": "Book fair",
+      "tag_ka": "წიგნების ბაზრობა",
+      "title": "Old and rare books fair, vol. 11",
+      "title_ka": "ძველი და იშვიათი წიგნების ბაზრობა, vol. 11",
+      "where": "10g Giorgi Akhvlediani St",
+      "where_ka": "10g Giorgi Akhvlediani St",
+      "text": "A mini fair of old and rare books, 19 and 20 December.",
+      "text_ka": "ძველი და იშვიათი წიგნების მინი ბაზრობა, 19 და 20 დეკემბერს.",
+      "source": "story"
+    },
+    {
+      "id": "salty-sunday-market-2026-12-20",
+      "kind": "event",
+      "who": "Salty Cafe",
+      "shops": [
+        "salty"
+      ],
+      "date": "2026-12-20",
+      "time": "11:00–18:00",
+      "type": "popup",
+      "tag": "Market",
+      "tag_ka": "ბაზრობა",
+      "title": "First Sunday market",
+      "title_ka": "პირველი საკვირაო ბაზრობა",
+      "where": "14 Platon Ioseliani St",
+      "where_ka": "14 Platon Ioseliani St",
+      "text": "Accessories, clothes, home goods and gifts made by local women, with a glass of sparkling wine from Salty.",
+      "text_ka": "ადგილობრივი გოგონების შექმნილი აქსესუარები, ტანსაცმელი, სახლის ნივთები და საჩუქრები, Salty-ს ცქრიალა ღვინით.",
+      "source": "post",
+      "url": "https://www.instagram.com/salty__cafe/p/Dg4muHdNsWn/"
+    },
+    {
+      "id": "corner-vision-board-2026-12-20",
+      "kind": "event",
+      "who": "Corner Coffee",
+      "shops": [
+        "corner"
+      ],
+      "date": "2026-12-20",
+      "time": "13:00",
+      "type": "workshop",
+      "tag": "Workshop",
+      "tag_ka": "ვორქშოპი",
+      "title": "Vision board workshop",
+      "title_ka": "ვიჟენ ბორდის ვორქშოპი",
+      "where": "9 Ilo Mosashvili St",
+      "where_ka": "9 Ilo Mosashvili St",
+      "text": "Make a vision board for the new year at Corner. 55 GEL.",
+      "text_ka": "შექმენით ახალი წლის ვიჟენ ბორდი Corner-ში. 55 ლარი.",
+      "entry": "55 GEL",
+      "entry_ka": "55 ლარი",
+      "source": "post",
+      "url": "https://www.instagram.com/corner.tbilisi/p/Dg7LkuTEdYz/"
+    },
+    {
+      "id": "corner-leather-album-2026-12-26",
+      "kind": "event",
+      "who": "Corner Coffee",
+      "shops": [
+        "corner"
+      ],
+      "date": "2026-12-26",
+      "time": "",
+      "type": "workshop",
+      "tag": "Workshop",
+      "tag_ka": "ვორქშოპი",
+      "title": "Leather journal workshop",
+      "title_ka": "ტყავის ბლოკნოტის ვორქშოპი",
+      "where": "9 Ilo Mosashvili St",
+      "where_ka": "9 Ilo Mosashvili St",
+      "text": "The Paint Club's leather journal workshop. 18 December sold out, so they added 26 December. 140 GEL, or 130 each with a friend; book by DM to @thepaint.club.",
+      "text_ka": "The Paint Club-ის ტყავის ბლოკნოტის ვორქშოპი. 18 დეკემბერი გაიყიდა, ამიტომ 26 დეკემბერიც დაამატეს. 140 ლარი, ან 130 თითოეულზე მეგობართან ერთად; ჩაწერა @thepaint.club-ის DM-ით.",
+      "entry": "140 GEL",
+      "entry_ka": "140 ლარი",
+      "source": "post",
+      "url": "https://www.instagram.com/thepaint.club/reel/DgvLj8JIKxH/"
+    },
+    {
+      "id": "chika-christmas-2026-12",
+      "kind": "menu",
+      "who": "Chika",
+      "shops": [
+        "chika-rustaveli",
+        "chika-laghidze"
+      ],
+      "seen": "2026-12-15",
+      "title": "Christmas specials",
+      "title_ka": "საახალწლო მენიუ",
+      "where": "Rustaveli and Laghidze",
+      "where_ka": "რუსთაველი და ლაღიძე",
+      "text": "From 15 December: caviar toast, Olivier with salmon or ham, cottage cheese pancakes with dulce de leche, and sparkling wine.",
+      "text_ka": "15 დეკემბრიდან: ტოსტი ხიზილალით, ოლივიე ორაგულით ან ლორით, მაჭკატები დულსე დე ლეჩეთი და ცქრიალა ღვინო.",
+      "source": "post",
+      "url": "https://www.instagram.com/chika.coffee/p/Dg90I4hlZ8x/"
+    },
+    {
+      "id": "minda-winter-2026-12",
+      "kind": "menu",
+      "who": "Minda",
+      "shops": [
+        "minda"
+      ],
+      "seen": "2026-12-15",
+      "title": "Winter drinks",
+      "title_ka": "ზამთრის სასმელები",
+      "where": "10 Aleksandr Pushkin St",
+      "where_ka": "10 Aleksandr Pushkin St",
+      "text": "New winter drinks, among them Tbilisi Loves You (filter coffee with berry-miso syrup and mandarin jelly) and a mandarin matcha.",
+      "text_ka": "ზამთრის ახალი სასმელები, მათ შორის Tbilisi Loves You (ფილტრ ყავა კენკრა-მისოს სიროფითა და მანდარინის ჟელეთი) და მანდარინის მატჩა.",
+      "source": "post",
+      "url": "https://www.instagram.com/minda.cafe/p/Dg9d0AqiMFl/"
+    },
+    {
+      "id": "karaqi-winter-2026-12",
+      "kind": "menu",
+      "who": "Karaqi Bakery",
+      "shops": [
+        "karaqi-zubalashvili"
+      ],
+      "seen": "2026-12-15",
+      "title": "Winter specials",
+      "title_ka": "ზამთრის სიახლეები",
+      "where": "29/7 Dzmebi Zubalashvilebi St",
+      "where_ka": "29/7 Dzmebi Zubalashvilebi St",
+      "text": "A winter drinks list: salted tangerine filter, raspberry cake mocha, buckwheat cheesecake latte and new teas.",
+      "text_ka": "ზამთრის სასმელები: მანდარინის ფილტრი მარილით, ჟოლოს ნამცხვრის მოკა, წიწიბურის ჩიზქეიქის ლატე და ახალი ჩაი.",
+      "source": "story"
+    },
+    {
+      "id": "okro-japanese-pastry-2026-12",
+      "kind": "menu",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "seen": "2026-12-15",
+      "title": "Japanese-inspired pastries",
+      "title_ka": "იაპონურით შთაგონებული ნამცხვრები",
+      "where": "12 Iakob Nikoladze St",
+      "where_ka": "12 Iakob Nikoladze St",
+      "text": "New castella with miso caramel and a hojicha bun, alongside an updated brunch menu and OKRO's own pét-nat.",
+      "text_ka": "ახალი კასტელა მისოს კარამელით და ჰოჯიჩას ფუნთუშა, განახლებულ ბრანჩის მენიუსთან და OKRO-ს საკუთარ პეტ-ნატთან ერთად.",
+      "source": "post",
+      "url": "https://www.instagram.com/okroroastery/reel/Dg63AAYo0Iv/"
+    },
+    {
+      "id": "baba-winter-2026-12",
+      "kind": "menu",
+      "who": "Baba Bakery",
+      "shops": [
+        "baba-bakery"
+      ],
+      "seen": "2026-12-15",
+      "title": "Winter menu",
+      "title_ka": "ზამთრის მენიუ",
+      "where": "4 Ivane Machabeli St",
+      "where_ka": "4 Ivane Machabeli St",
+      "text": "Gingerbread raf, sea buckthorn and orange tea, mulled wine, and Christmas stollen.",
+      "text_ka": "ჯანჯაფილის რაფი, ქაცვისა და ფორთოხლის ჩაი, ცხელი ღვინო და საშობაო შტოლენი.",
+      "source": "post",
+      "url": "https://www.instagram.com/baba_bakery_tbilisi/p/DgpFnaEFm6T/"
+    },
+    {
+      "id": "kartli-joys-gingerbread-2026-12",
+      "kind": "menu",
+      "who": "Kartli Joys",
+      "shops": [
+        "kartli-joys-napareuli",
+        "kartli-joys-chavchavadze",
+        "kartli-joys-aghmashenebeli"
+      ],
+      "seen": "2026-12-15",
+      "title": "Christmas drinks",
+      "title_ka": "საშობაო სასმელები",
+      "where": "All locations",
+      "where_ka": "ყველა ფილიალში",
+      "text": "Gingerbread latte, gingerbread hot cocoa and a caramel latte, next to the Christmas breakfasts with red caviar and salmon.",
+      "text_ka": "ჯანჯაფილის ლატე, ჯანჯაფილის ცხელი კაკაო და კარამელის ლატე, წითელი ხიზილალითა და ორაგულით საშობაო საუზმეებთან ერთად.",
+      "source": "post",
+      "url": "https://www.instagram.com/kartli.joys/p/Dgwl91cgnmb/"
+    },
+    {
+      "id": "unity-christmas-2026-12",
+      "kind": "menu",
+      "who": "Unity Bistro",
+      "shops": [
+        "unity-bistro"
+      ],
+      "seen": "2026-12-15",
+      "title": "Christmas specials",
+      "title_ka": "საშობაო მენიუ",
+      "where": "70 Archil Tsagareli St",
+      "where_ka": "70 Archil Tsagareli St",
+      "text": "Mulled wine and gingerbread cookies, plus New Year gift sets for 55, 100 or 155 GEL.",
+      "text_ka": "ცხელი ღვინო და ჯანჯაფილის ორცხობილები, ასევე საახალწლო საჩუქრების ნაკრებები 55, 100 ან 155 ლარად.",
+      "source": "post",
+      "url": "https://www.instagram.com/unity_bistro/reel/DgxP94sIIHp/"
+    },
+    {
+      "id": "asters-gluhwein-2026-12",
+      "kind": "menu",
+      "who": "Asters",
+      "shops": [
+        "asters"
+      ],
+      "seen": "2026-12-15",
+      "title": "Glühwein",
+      "title_ka": "გლიუვაინი",
+      "where": "4 Kote Marjanishvili St",
+      "where_ka": "4 Kote Marjanishvili St",
+      "text": "Glühwein is back for winter.",
+      "text_ka": "ზამთრისთვის გლიუვაინი დაბრუნდა.",
+      "source": "post",
+      "url": "https://www.instagram.com/asters_coffeeplace_tbilisi/p/DgzTw_AKzHH/"
+    },
+    {
+      "id": "coffee-line-pumpkin-2026-12",
+      "kind": "menu",
+      "who": "Coffee Line",
+      "shops": [
+        "coffee-line"
+      ],
+      "seen": "2026-12-15",
+      "title": "Winter specials",
+      "title_ka": "ზამთრის სიახლეები",
+      "where": "10 Konstantine Eristavi St",
+      "where_ka": "10 Konstantine Eristavi St",
+      "text": "Pumpkin dishes, pumpkin soup and other seasonal plates.",
+      "text_ka": "გოგრის კერძები, გოგრის წვნიანი და სხვა სეზონური კერძები.",
+      "source": "post",
+      "url": "https://www.instagram.com/coffee_line.ge/reel/Dg2GibEoyz4/"
+    },
+    {
+      "id": "ruby-yoyo-filter-2026-12",
+      "kind": "menu",
+      "who": "Ruby",
+      "shops": [
+        "ruby"
+      ],
+      "seen": "2026-12-15",
+      "title": "Guest filter coffees",
+      "title_ka": "სტუმარი ფილტრ ყავები",
+      "where": "5 Mitropane Laghidze St",
+      "where_ka": "5 Mitropane Laghidze St",
+      "text": "This week on filter: Kenya, Rwanda and Peru from Serbian roaster Yoyo Roasters.",
+      "text_ka": "ამ კვირას ფილტრზე: კენია, რუანდა და პერუ სერბული როსტერიდან Yoyo Roasters.",
+      "source": "post",
+      "url": "https://www.instagram.com/ruby_tbilisi/p/Dg9q6czxz_u/"
+    },
+    {
+      "id": "fika-lussekatter-2026-12",
+      "kind": "menu",
+      "who": "FIKA Swedish Cafe",
+      "shops": [
+        "fika"
+      ],
+      "seen": "2026-12-15",
+      "title": "Lussekatter",
+      "title_ka": "ლუსეკატერი",
+      "where": "4 Iovel Kutateladze St",
+      "where_ka": "4 Iovel Kutateladze St",
+      "text": "Swedish saffron buns for December, made with saffron brought from Sweden.",
+      "text_ka": "შვედური ზაფრანის ფუნთუშები დეკემბრისთვის, შვედეთიდან ჩამოტანილი ზაფრანით.",
+      "source": "post",
+      "url": "https://www.instagram.com/fika_swedish_cafe/p/Dg96ymEFfSB/"
+    },
+    {
+      "id": "coffee-lair-halva-raf-2026-12",
+      "kind": "menu",
+      "who": "Coffee Lair",
+      "shops": [
+        "coffee-lair"
+      ],
+      "seen": "2026-12-15",
+      "title": "Halva raf",
+      "title_ka": "ჰალვის რაფი",
+      "where": "14 Giorgi Chitaia St",
+      "where_ka": "14 Giorgi Chitaia St",
+      "text": "A raf made with real halva.",
+      "text_ka": "რაფი ნამდვილი ჰალვით.",
+      "source": "post",
+      "url": "https://www.instagram.com/coffee.lair/reel/Dg9wDkciAmn/"
+    },
+    {
+      "id": "bliss-stollen-2026-12",
+      "kind": "menu",
+      "who": "Bliss Tunes",
+      "shops": [
+        "bliss-tunes",
+        "bliss-corner"
+      ],
+      "seen": "2026-12-15",
+      "title": "Stollen",
+      "title_ka": "შტოლენი",
+      "where": "Both locations",
+      "where_ka": "ორივე ფილიალში",
+      "text": "Traditional German Christmas stollen, plus German-style breads and pastries.",
+      "text_ka": "ტრადიციული გერმანული საშობაო შტოლენი, ასევე გერმანული სტილის პური და ნამცხვრები.",
+      "source": "post",
+      "url": "https://www.instagram.com/blisstunes_/p/Dg0q3L0gYd3/"
+    },
+    {
+      "id": "nur-christmas-blend-2026-12",
+      "kind": "menu",
+      "who": "Nur",
+      "shops": [
+        "nur"
+      ],
+      "seen": "2026-12-15",
+      "title": "Christmas Blend",
+      "title_ka": "საშობაო ბლენდი",
+      "where": "7 Lado Kavsadze St",
+      "where_ka": "7 Lado Kavsadze St",
+      "text": "Nur's Christmas Blend is back, with Christmas gift bags and new biscotti.",
+      "text_ka": "Nur-ის საშობაო ბლენდი დაბრუნდა, საშობაო საჩუქრის ჩანთებით და ახალი ბისკოტით.",
+      "source": "post",
+      "url": "https://www.instagram.com/nur_coffeeshop/p/Dg21YUWonkd/"
+    },
+    {
+      "id": "slow-hot-chocolate-2026-12",
+      "kind": "menu",
+      "who": "Slow",
+      "shops": [
+        "slow-chugureti",
+        "slow-vake"
+      ],
+      "seen": "2026-12-15",
+      "title": "Marshmallow hot chocolate",
+      "title_ka": "ცხელი შოკოლადი მარშმელოუთი",
+      "where": "Slow",
+      "where_ka": "Slow",
+      "text": "Hot chocolate topped with toasted marshmallows.",
+      "text_ka": "ცხელი შოკოლადი შემწვარი მარშმელოუთი.",
+      "source": "post",
+      "url": "https://www.instagram.com/slow.tbilisi/p/Dg9ZVdkjarm/"
+    },
+    {
+      "id": "brio-winter-2026-12",
+      "kind": "menu",
+      "who": "brio",
+      "shops": [
+        "brio"
+      ],
+      "seen": "2026-12-15",
+      "title": "Strawberry matcha and hot chocolate",
+      "title_ka": "მარწყვის მატჩა და ცხელი შოკოლადი",
+      "where": "61 Gorgasali St",
+      "where_ka": "61 Gorgasali St",
+      "text": "A strawberry matcha latte and hot chocolate for the cold days.",
+      "text_ka": "მარწყვის მატჩა ლატე და ცხელი შოკოლადი ცივი დღეებისთვის.",
+      "source": "post",
+      "url": "https://www.instagram.com/brio.specialty.coffee/reel/Dg1pAN-Ab85/"
+    },
+    {
+      "id": "barr-sandough-2026-12",
+      "kind": "menu",
+      "who": "BARR",
+      "shops": [
+        "barr"
+      ],
+      "seen": "2026-12-15",
+      "title": "Sandough",
+      "title_ka": "Sandough",
+      "where": "64 Ilia Chavchavadze Ave",
+      "where_ka": "64 Ilia Chavchavadze Ave",
+      "text": "New Sandough: a sandwich in a soft dough bun.",
+      "text_ka": "ახალი Sandough: სენდვიჩი რბილ ცომში.",
+      "source": "post",
+      "url": "https://www.instagram.com/barr.tbs/reel/DgrpRRloRvb/"
+    },
+    {
+      "id": "chiti-free-filter-2026-12",
+      "kind": "menu",
+      "who": "Chiti",
+      "shops": [
+        "chiti-takaishvili",
+        "chiti-chavchavadze"
+      ],
+      "seen": "2026-12-15",
+      "title": "Free filter with breakfast",
+      "title_ka": "უფასო ფილტრი საუზმესთან",
+      "where": "Both locations",
+      "where_ka": "ორივე ფილიალში",
+      "text": "A free filter coffee with breakfast, Monday to Friday until 13:00.",
+      "text_ka": "უფასო ფილტრ ყავა საუზმესთან, ორშაბათიდან პარასკევამდე, 13:00-მდე.",
+      "source": "story"
+    },
+    {
+      "id": "sash-new-year-salads-2026-12",
+      "kind": "menu",
+      "who": "SASH. coffee & more",
+      "shops": [
+        "sash"
+      ],
+      "seen": "2026-12-15",
+      "title": "New Year salads to pre-order",
+      "title_ka": "საახალწლო სალათების წინასწარი შეკვეთა",
+      "where": "8 Bazaleti St",
+      "where_ka": "8 Bazaleti St",
+      "text": "Pre-order New Year salads by the kilo; pick up 27 to 31 December (until 14:00 on the 31st). 5% off from 3 kg, 10% from 5 kg.",
+      "text_ka": "საახალწლო სალათების წინასწარი შეკვეთა კილოგრამობით; გატანა 27-31 დეკემბერს (31-ში 14:00-მდე). 3 კგ-დან 5% ფასდაკლება, 5 კგ-დან 10%.",
+      "source": "post",
+      "url": "https://www.instagram.com/sash.coffee/p/Dguh1UVCCmU/"
     }
   ]
 }
