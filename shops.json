@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "shops": [
     {
       "id": "shavi-original",
@@ -305,7 +305,7 @@
     },
     {
       "id": "tsvari",
-      "name": "Tsvari Roasters",
+      "name": "Tsvari Roasters — Ninoshvili",
       "area": "Chugureti",
       "address": "64 Egnate Ninoshvili St",
       "coords": [
@@ -4679,6 +4679,36 @@
       "place_id": "ChIJCxcpMzMNREARw8TV8jveB9I",
       "note": "Roastery café in Saburtalo that has roasted its own specialty coffee since 2014. V60 filter, beans to take home, sandwiches and lemonade.",
       "note_ka": "სახალავი და კაფე საბურთალოზე, რომელიც საკუთარ სპეშელთი ყავას 2014 წლიდან ხალავს. V60 ფილტრი, მარცვალი სახლისთვის, სენდვიჩები და ლიმონათი."
+    },
+    {
+      "id": "tsvari-kiacheli",
+      "name": "Tsvari Roasters — Kiacheli",
+      "area": "Vera",
+      "address": "28 Leo Kiacheli St",
+      "coords": [
+        41.7072539,
+        44.7892267
+      ],
+      "hours": [
+        "08:00-21:00",
+        "08:00-21:00",
+        "08:00-21:00",
+        "08:00-21:00",
+        "08:00-21:00",
+        "08:00-21:00",
+        "08:00-21:00"
+      ],
+      "roasts": true,
+      "beans": false,
+      "brew": [
+        "espresso",
+        "v60"
+      ],
+      "score": null,
+      "instagram": "tsvari_coffee",
+      "place_id": "ChIJB1uNj_sNREARLAQxI3q1tNs",
+      "note": "Tsvari's second spot: a small hand-brew bar on Kiacheli Street with their own roasts.",
+      "note_ka": "Tsvari-ის მეორე ფილიალი: პატარა ჰენდ-ბრიუ ბარი კიაჩელის ქუჩაზე, საკუთარი მოხალული ყავით."
     }
   ]
 }
