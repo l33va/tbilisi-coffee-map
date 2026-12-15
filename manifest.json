@@ -3,6 +3,9 @@
   "name": "Tbilisi Coffee Map",
   "short_name": "Coffee Map",
   "description": "Specialty coffee shops in Tbilisi: what's open now, what's near you.",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["food", "travel", "lifestyle"],
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -14,5 +17,11 @@
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
     { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/open-now.webp", "sizes": "488x992", "type": "image/webp", "form_factor": "narrow", "label": "What's open right now" },
+    { "src": "screenshots/map.webp", "sizes": "488x992", "type": "image/webp", "form_factor": "narrow", "label": "Every shop on one map" },
+    { "src": "screenshots/shop.webp", "sizes": "488x992", "type": "image/webp", "form_factor": "narrow", "label": "A shop with prices, hours and photos" },
+    { "src": "screenshots/events.webp", "sizes": "488x992", "type": "image/webp", "form_factor": "narrow", "label": "Events and new menus from the shops" }
   ]
 }
