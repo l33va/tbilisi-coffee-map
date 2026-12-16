@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -685,6 +685,98 @@
       "entry_ka": "55 ლარი",
       "source": "post",
       "url": "https://www.instagram.com/corner.tbilisi/p/Dg7LkuTEdYz/"
+    },
+    {
+      "id": "tsvari-coffee-after-six-v60-2026-12-22",
+      "kind": "event",
+      "who": "Tsvari Roasters",
+      "shops": [
+        "tsvari-kiacheli"
+      ],
+      "date": "2026-12-22",
+      "time": "19:00–20:00",
+      "type": "workshop",
+      "tag": "Coffee workshop",
+      "tag_ka": "ყავის ვორქშოპი",
+      "title": "Coffee After Six: V60",
+      "title_ka": "Coffee After Six: V60",
+      "where": "28 Leo Kiacheli St",
+      "where_ka": "28 Leo Kiacheli St",
+      "text": "A free hands-on V60 workshop for beginners, part of a four-day series. 7 spots, no registration; held in Georgian.",
+      "text_ka": "უფასო პრაქტიკული ვორქშოპი დამწყებთათვის: V60. ოთხდღიანი სერიის ნაწილი. 7 ადგილი, რეგისტრაციის გარეშე; ქართულ ენაზე.",
+      "entry": "Free",
+      "entry_ka": "უფასო",
+      "source": "post",
+      "url": "https://www.instagram.com/tsvari_coffee/p/DhAaGNkhT2b/"
+    },
+    {
+      "id": "tsvari-coffee-after-six-aeropress-2026-12-23",
+      "kind": "event",
+      "who": "Tsvari Roasters",
+      "shops": [
+        "tsvari-kiacheli"
+      ],
+      "date": "2026-12-23",
+      "time": "19:00–20:00",
+      "type": "workshop",
+      "tag": "Coffee workshop",
+      "tag_ka": "ყავის ვორქშოპი",
+      "title": "Coffee After Six: AeroPress",
+      "title_ka": "Coffee After Six: AeroPress",
+      "where": "28 Leo Kiacheli St",
+      "where_ka": "28 Leo Kiacheli St",
+      "text": "A free hands-on AeroPress workshop for beginners, part of a four-day series. 7 spots, no registration; held in Georgian.",
+      "text_ka": "უფასო პრაქტიკული ვორქშოპი დამწყებთათვის: AeroPress. ოთხდღიანი სერიის ნაწილი. 7 ადგილი, რეგისტრაციის გარეშე; ქართულ ენაზე.",
+      "entry": "Free",
+      "entry_ka": "უფასო",
+      "source": "post",
+      "url": "https://www.instagram.com/tsvari_coffee/p/DhAaGNkhT2b/"
+    },
+    {
+      "id": "tsvari-coffee-after-six-espresso-2026-12-24",
+      "kind": "event",
+      "who": "Tsvari Roasters",
+      "shops": [
+        "tsvari-kiacheli"
+      ],
+      "date": "2026-12-24",
+      "time": "19:00–20:00",
+      "type": "workshop",
+      "tag": "Coffee workshop",
+      "tag_ka": "ყავის ვორქშოპი",
+      "title": "Coffee After Six: Espresso",
+      "title_ka": "Coffee After Six: ესპრესო",
+      "where": "28 Leo Kiacheli St",
+      "where_ka": "28 Leo Kiacheli St",
+      "text": "A free hands-on Espresso workshop for beginners, part of a four-day series. 7 spots, no registration; held in Georgian.",
+      "text_ka": "უფასო პრაქტიკული ვორქშოპი დამწყებთათვის: ესპრესო. ოთხდღიანი სერიის ნაწილი. 7 ადგილი, რეგისტრაციის გარეშე; ქართულ ენაზე.",
+      "entry": "Free",
+      "entry_ka": "უფასო",
+      "source": "post",
+      "url": "https://www.instagram.com/tsvari_coffee/p/DhAaGNkhT2b/"
+    },
+    {
+      "id": "tsvari-coffee-after-six-latte-art-2026-12-25",
+      "kind": "event",
+      "who": "Tsvari Roasters",
+      "shops": [
+        "tsvari-kiacheli"
+      ],
+      "date": "2026-12-25",
+      "time": "19:00–20:00",
+      "type": "workshop",
+      "tag": "Coffee workshop",
+      "tag_ka": "ყავის ვორქშოპი",
+      "title": "Coffee After Six: Latte Art",
+      "title_ka": "Coffee After Six: ლატე არტი",
+      "where": "28 Leo Kiacheli St",
+      "where_ka": "28 Leo Kiacheli St",
+      "text": "A free hands-on Latte Art workshop for beginners, part of a four-day series. 7 spots, no registration; held in Georgian.",
+      "text_ka": "უფასო პრაქტიკული ვორქშოპი დამწყებთათვის: ლატე არტი. ოთხდღიანი სერიის ნაწილი. 7 ადგილი, რეგისტრაციის გარეშე; ქართულ ენაზე.",
+      "entry": "Free",
+      "entry_ka": "უფასო",
+      "source": "post",
+      "url": "https://www.instagram.com/tsvari_coffee/p/DhAaGNkhT2b/"
     },
     {
       "id": "corner-leather-album-2026-12-26",
