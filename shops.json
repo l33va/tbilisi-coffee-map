@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "shops": [
     {
       "id": "shavi-original",
@@ -87,7 +87,7 @@
         "aeropress"
       ],
       "score": null,
-      "top": 70,
+      "top": 69,
       "instagram": "shavi.coffee",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/shavi-coffee-roasters-ninoshvili",
       "place_id": "ChIJW4QwnfcNREAR_a4D8iMld18",
@@ -268,7 +268,7 @@
         "chemex"
       ],
       "score": null,
-      "top": 73,
+      "top": 72,
       "instagram": "bnkr_coffee_georgia",
       "place_id": "ChIJAVbzDZcNREARWCWNGCy4oEI",
       "note": "Open till midnight, resident cats, signature coffee drinks with fruit.",
@@ -302,7 +302,7 @@
         "chemex"
       ],
       "score": null,
-      "top": 79,
+      "top": 78,
       "instagram": "bnkr_coffee_georgia",
       "place_id": "ChIJWWDAuCoNREAR76ry__TdU-I",
       "note": "Wide bean menu for pour-over. Small inside, nice terrace.",
@@ -619,7 +619,7 @@
         "batch"
       ],
       "score": null,
-      "top": 71,
+      "top": 70,
       "instagram": "coffeelabgeorgia",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/coffee-laboratory",
       "place_id": "ChIJqy7D7h5zREARAxxHn9uIe4c",
@@ -652,7 +652,7 @@
         "v60"
       ],
       "score": null,
-      "top": 66,
+      "top": 65,
       "instagram": "coffeelabgeorgia",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/coffee-lab-chavchavadze",
       "place_id": "ChIJmSFs-3lzREAR1O1edhpSsIw",
@@ -717,7 +717,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 55,
+      "top": 54,
       "instagram": "coffeelabgeorgia",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/coffee-lab-orbelianze",
       "place_id": "ChIJMcyQWjANREARdkG5PY1CUIw",
@@ -779,7 +779,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 60,
+      "top": 59,
       "instagram": "coffeelabgeorgia",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/coffee-lab-pop-up",
       "place_id": "ChIJ5evSnxJzREARZA0vkm_jsf0",
@@ -814,7 +814,7 @@
         "batch"
       ],
       "score": null,
-      "top": 78,
+      "top": 77,
       "instagram": "probarista.ge",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/probarista-coffee-shop",
       "photos": [
@@ -1048,7 +1048,7 @@
         "v60"
       ],
       "score": null,
-      "top": 92,
+      "top": 91,
       "instagram": "okroroastery",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/okro-roastery",
       "place_id": "ChIJ5QdNuqINREARN63aGjGuxaw",
@@ -1096,7 +1096,7 @@
         "batch"
       ],
       "score": null,
-      "top": 75,
+      "top": 74,
       "instagram": "roots.coffeeandmore",
       "place_id": "ChIJbfcWjkINREARsEgA0_qaQdQ",
       "note": "Bright, roomy space with a balcony and a big city view. Breakfast all day, open till midnight on weekends.",
@@ -1186,7 +1186,7 @@
         "batch"
       ],
       "score": null,
-      "top": 82,
+      "top": 81,
       "instagram": "chika.coffee",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/chika1",
       "place_id": "ChIJZYfRHccNREARiU6A62dG4yg",
@@ -1227,7 +1227,7 @@
         "batch"
       ],
       "score": null,
-      "top": 59,
+      "top": 58,
       "instagram": "chika.coffee",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/chika-laghidze",
       "place_id": "ChIJCZddbcANREARCJ3uFILTblc",
@@ -1268,7 +1268,7 @@
         "batch"
       ],
       "score": null,
-      "top": 86,
+      "top": 85,
       "instagram": "chika.coffee",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/chika-orbelianze",
       "place_id": "ChIJm12jC4wNREARfIZMIGVdphc",
@@ -1376,7 +1376,7 @@
         "batch"
       ],
       "score": null,
-      "top": 88,
+      "top": 87,
       "instagram": "pulp.tbilisi",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/pulp",
       "place_id": "ChIJf_Mu8P0NREARWWZEbxclDvM",
@@ -1439,7 +1439,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 96,
+      "top": 95,
       "instagram": "shukura.coffee",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/shukura-coffee",
       "place_id": "ChIJ57yQL_FzREARq2OXWvTVZR0",
@@ -1587,7 +1587,7 @@
         "batch"
       ],
       "score": null,
-      "top": 99,
+      "top": 98,
       "instagram": "slinkcafe",
       "place_id": "ChIJkwPRR88NREARTl5sC7HXdJM",
       "note": "Brunch spot in a glasshouse in the park, with a sunny gravel garden. Dog friendly. Closed Mondays.",
@@ -1647,7 +1647,7 @@
         ]
       },
       "score": null,
-      "top": 100,
+      "top": 99,
       "instagram": "barr.tbs",
       "place_id": "ChIJJ9MTxn9zREAR4-pdl_pL06E",
       "note": "All-steel bar on Chavchavadze pouring Berlin's Bonanza beans. Small and busy at peak times; good pastry and breakfasts.",
@@ -1714,7 +1714,7 @@
         "batch": 8
       },
       "score": null,
-      "top": 94,
+      "top": 93,
       "instagram": "brinks.cafe",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/brinks",
       "place_id": "ChIJ-4JB5IKLQ0ARl1NB9oBcEFo",
@@ -1778,7 +1778,7 @@
         "batch": 8
       },
       "score": null,
-      "top": 85,
+      "top": 84,
       "instagram": "nomomocafe",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/no-more-mondays",
       "place_id": "ChIJX9_iDTMNREARo0AmMRRrNnI",
@@ -1943,7 +1943,7 @@
         "batch": 10
       },
       "score": null,
-      "top": 83,
+      "top": 82,
       "instagram": "corner.tbilisi",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/corner-caffe",
       "place_id": "ChIJP758ujRzREAR-tpS2w9gkT4",
@@ -1995,7 +1995,7 @@
         "batch"
       ],
       "score": null,
-      "top": 56,
+      "top": 55,
       "instagram": "asters_coffeeplace_tbilisi",
       "place_id": "ChIJU4C7sU8NREARCrnyli_pqig",
       "note": "Cosy little spot near Marjanishvili metro with good pastries and a shelf of vintage tableware.",
@@ -2083,7 +2083,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 74,
+      "top": 73,
       "instagram": "chiti.cafe",
       "place_id": "ChIJIbVdAf9zREAR0Lg0SC861cc",
       "note": "Small café at the edge of Vake Park with a shady terrace and resident cats. Kid and pet friendly; good syrniki and draniki.",
@@ -2290,7 +2290,7 @@
         "batch": 9
       },
       "score": null,
-      "top": 76,
+      "top": 75,
       "instagram": "hatsandcoffeetbilisi",
       "place_id": "ChIJjfehnG4NREARK7NY0VOuYXA",
       "note": "Hat shop and coffee bar in one, in Chugureti. Guest beans from roasters like Kurasu and Standout, brewed as lever espresso, V60 or siphon.",
@@ -2454,7 +2454,7 @@
         "v60"
       ],
       "score": null,
-      "top": 72,
+      "top": 71,
       "instagram": "dailygrindtbilisi",
       "place_id": "ChIJV7h5rJMNREARI1uRtZM0wag",
       "note": "Friendly little coffee bar on the old town's main street, open from 7:30. V60 alongside espresso, and well-loved cheesecake.",
@@ -2545,7 +2545,7 @@
         "batch"
       ],
       "score": null,
-      "top": 58,
+      "top": 57,
       "instagram": "21pm.cafe",
       "place_id": "ChIJrVMVXbINREARVlXPCgt8VNc",
       "note": "Kitchen, coffee and bar in one on Melikishvili, open from breakfast till late. Calm room with plants, comfortable chairs and good music.",
@@ -2657,7 +2657,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 57,
+      "top": 56,
       "instagram": "anxiousandtired.coffeeshop",
       "place_id": "ChIJpy8IxAQNREARiugZxiwSFcM",
       "note": "Cosy little café in Chugureti with coffee, matcha drinks, teas and cake. Open 9:00–21:00 every day.",
@@ -2735,7 +2735,7 @@
         "aeropress"
       ],
       "score": null,
-      "top": 65,
+      "top": 64,
       "instagram": "the_little_coffeehouse",
       "place_id": "ChIJZQlgQWlzREARqi2n1Dp-hOg",
       "note": "Small neighbourhood specialty coffee house on Chavchavadze Avenue in Vake. Open late, till 23:00 every day.",
@@ -2874,7 +2874,7 @@
         "batch"
       ],
       "score": null,
-      "top": 77,
+      "top": 76,
       "instagram": "loombafoodlab",
       "place_id": "ChIJTZvslyPX3WgRkWcO0vAGeCk",
       "note": "Healthy breakfast café with specialty coffee, matcha and granola. Open from 8:00 every day.",
@@ -2977,7 +2977,7 @@
         ]
       },
       "score": null,
-      "top": 63,
+      "top": 62,
       "instagram": "coffeeplace_tbilisi",
       "place_id": "ChIJUYMkXeINREARzNK3sV12dhc",
       "note": "Cosy café in an old Sololaki building with vintage furniture, V60 and AeroPress, and plant-based milk only.",
@@ -3009,7 +3009,7 @@
         "batch"
       ],
       "score": null,
-      "top": 87,
+      "top": 86,
       "instagram": "minda.cafe",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/minda-cafe",
       "place_id": "ChIJ4ShiKH4NREAROUP0Auq5ChY",
@@ -3050,7 +3050,7 @@
         "batch"
       ],
       "score": null,
-      "top": 80,
+      "top": 79,
       "instagram": "coffee_line.ge",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/coffee-line",
       "place_id": "ChIJP--jA28NREARGcS4zV8mwMk",
@@ -3074,72 +3074,6 @@
           13
         ]
       }
-    },
-    {
-      "id": "eleven-window",
-      "name": "Eleven Window",
-      "area": "Mtatsminda",
-      "address": "6 Niaghvari St",
-      "coords": [
-        41.6952304,
-        44.7932364
-      ],
-      "hours": [
-        "10:00-20:00",
-        "10:00-20:00",
-        "10:00-20:00",
-        "10:00-20:00",
-        "10:00-20:00",
-        "10:00-20:00",
-        "10:00-20:00"
-      ],
-      "roasts": false,
-      "beans": false,
-      "brew": [
-        "espresso",
-        "v60",
-        "batch"
-      ],
-      "score": null,
-      "top": 54,
-      "instagram": "eleven.window",
-      "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/eleven-window",
-      "place_id": "ChIJDaPKbwANREARlIFIrBFrPDo",
-      "note": "Cosy, quiet café in Mtatsminda with sandwiches and good background music. Good for working.",
-      "note_ka": "მყუდრო, მშვიდი კაფე მთაწმინდაზე სენდვიჩებით და კარგი მუსიკით. კარგია სამუშაოდ.",
-      "pets": true,
-      "laptop": true,
-      "prices": {
-        "espresso": [
-          5,
-          7
-        ],
-        "cappuccino": [
-          10,
-          12
-        ],
-        "batch": [
-          8,
-          10
-        ]
-      },
-      "photos": [
-        {
-          "src": "photos/eleven-window-1.webp",
-          "alt": "Old stone facade with colourful chairs and small tables on the pavement"
-        },
-        {
-          "src": "photos/eleven-window-2.webp",
-          "alt": "Long wooden table in front of the bar, with brick and stone walls"
-        },
-        {
-          "src": "photos/eleven-window-3.webp",
-          "alt": "Two blue armchairs by an old wooden bookcase"
-        }
-      ],
-      "roaster": [
-        "Shavi"
-      ]
     },
     {
       "id": "grind",
@@ -3259,7 +3193,7 @@
         "batch"
       ],
       "score": null,
-      "top": 98,
+      "top": 97,
       "instagram": "theysaidbooks.coffeeshop",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/they-said-books",
       "place_id": "ChIJhXtdIrANREARPOnPAPsbhQE",
@@ -3350,7 +3284,7 @@
         "batch"
       ],
       "score": null,
-      "top": 90,
+      "top": 89,
       "instagram": "kartli.joys",
       "roaster": [
         "Shavi",
@@ -3399,7 +3333,7 @@
         "batch"
       ],
       "score": null,
-      "top": 97,
+      "top": 96,
       "instagram": "kartli.joys",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/kartli-joys-chugureti",
       "roaster": [
@@ -3542,7 +3476,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 81,
+      "top": 80,
       "instagram": "dodonut___",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/dodonut",
       "place_id": "ChIJ4diHUAANREARFlxswIHBO18",
@@ -3583,7 +3517,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 61,
+      "top": 60,
       "instagram": "chicos.tbilisi",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/chicos1",
       "place_id": "ChIJ0-beyH0NREAR2vG8ZBzGnao",
@@ -3645,7 +3579,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 93,
+      "top": 92,
       "instagram": "breakfastis_",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/breakfast-is",
       "place_id": "ChIJmwShh54NREARSkHPpV4uoJE",
@@ -3706,7 +3640,7 @@
         "batch"
       ],
       "score": null,
-      "top": 84,
+      "top": 83,
       "instagram": "hurma_cafe",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/hurma-cafe",
       "place_id": "ChIJ90gte9EMREAR6bP8CfzD5MU",
@@ -3774,7 +3708,7 @@
         "batch"
       ],
       "score": null,
-      "top": 67,
+      "top": 66,
       "instagram": "baho_georgia",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/bahotbilisi",
       "place_id": "ChIJ3bXdJ6NzREARf0HrA3i3Hqo",
@@ -3863,7 +3797,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 91,
+      "top": 90,
       "instagram": "daisycafe.ge",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/daisy-brunch-and-bakery",
       "hours": [
@@ -3901,7 +3835,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 68,
+      "top": 67,
       "instagram": "daisycafe.ge",
       "hours": [
         "09:00-21:00",
@@ -4051,7 +3985,7 @@
         "batch"
       ],
       "score": null,
-      "top": 89,
+      "top": 88,
       "instagram": "coffee.lair",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/coffee-lair",
       "place_id": "ChIJO5NT-x0NREARn152Om2lyVs",
@@ -4129,7 +4063,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 95,
+      "top": 94,
       "instagram": "auroracoffee.ge",
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/aurora-coffee",
       "hours": [
@@ -4569,7 +4503,7 @@
         "v60"
       ],
       "score": null,
-      "top": 69,
+      "top": 68,
       "instagram": "sakhli_coffee",
       "place_id": "ChIJeU5nMbwNREAR8XrixiNN_xw",
       "note": "Café up on Tabori hill with specialty coffee, cheese pancakes and desserts.",
@@ -4685,7 +4619,7 @@
         "espresso"
       ],
       "score": null,
-      "top": 64,
+      "top": 63,
       "instagram": "cafestories.ge",
       "place_id": "ChIJeQ3pcp8NREARRBuLgLeeTAQ",
       "note": "Brunch café on Chavchavadze Avenue with pancakes, salads and pastries. Open till 22:00.",
@@ -4773,7 +4707,7 @@
         "v60"
       ],
       "score": null,
-      "top": 62,
+      "top": 61,
       "instagram": "chorikana.coffee",
       "place_id": "ChIJCxcpMzMNREARw8TV8jveB9I",
       "note": "Roastery café in Saburtalo that has roasted its own specialty coffee since 2014. V60 filter, beans to take home, sandwiches and lemonade.",
