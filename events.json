@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -1127,6 +1127,26 @@
       "text_ka": "საახალწლო სალათების წინასწარი შეკვეთა კილოგრამობით; გატანა 27-31 დეკემბერს (31-ში 14:00-მდე). 3 კგ-დან 5% ფასდაკლება, 5 კგ-დან 10%.",
       "source": "post",
       "url": "https://www.instagram.com/sash.coffee/p/Dguh1UVCCmU/"
+    },
+    {
+      "id": "okro-coffee-omakase-2026-12-20",
+      "kind": "event",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "date": "2026-12-20",
+      "time": "12:00–17:00",
+      "type": "popup",
+      "tag": "Coffee omakase",
+      "tag_ka": "ყავის ომაკასე",
+      "title": "Coffee omakase",
+      "title_ka": "ყავის ომაკასე",
+      "where": "12 Iakob Nikoladze St",
+      "where_ka": "12 Iakob Nikoladze St",
+      "text": "A coffee omakase pop-up by Victoria (@victoriaeluria): you skip the menu and she picks the cups for you. Open pop-up, no booking or seat limit.",
+      "text_ka": "ყავის ომაკასე პოპ-აპი ვიქტორიასგან (@victoriaeluria): მენიუს ნაცვლად ის თავად შეგირჩევთ ფინჯნებს. ღია პოპ-აპი, ჯავშნისა და ადგილების ლიმიტის გარეშე.",
+      "source": "post"
     }
   ]
 }
