@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -1191,6 +1191,26 @@
       "text_ka": "პარასკევიდან, 18 დეკემბრიდან, ორი სახის დიდი პანქეიქი: ტკბილი მოცვის ჯემით და მარილიანი ბეკონითა და კვერცხის სკრემბლით.",
       "source": "post",
       "url": "https://www.instagram.com/reel/DhA_BNoRUOW/"
+    },
+    {
+      "id": "haus-christmas-dinner-2026-12-25",
+      "kind": "event",
+      "who": "HAUS by Roots",
+      "shops": [
+        "haus-by-roots"
+      ],
+      "date": "2026-12-25",
+      "time": "",
+      "tag": "Christmas dinner",
+      "tag_ka": "საშობაო ვახშამი",
+      "title": "Christmas dinner at Haus",
+      "title_ka": "საშობაო ვახშამი Haus-ში",
+      "where": "4 Vashlovani St",
+      "where_ka": "4 Vashlovani St",
+      "text": "A special Christmas menu inspired by Georgian home dishes, with live saxophone. Tables are limited; call or DM to book.",
+      "text_ka": "საშობაო მენიუ ქართული სახლის კერძებით შთაგონებული, ცოცხალი საქსოფონით. მაგიდები შეზღუდულია; დაჯავშნა ზარით ან DM-ით.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhGYIqeNTsq/"
     }
   ]
 }
