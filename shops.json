@@ -4733,7 +4733,7 @@
         "08:00-21:00"
       ],
       "roasts": true,
-      "beans": false,
+      "beans": true,
       "brew": [
         "espresso",
         "v60"
