@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -1211,6 +1211,415 @@
       "text_ka": "საშობაო მენიუ ქართული სახლის კერძებით შთაგონებული, ცოცხალი საქსოფონით. მაგიდები შეზღუდულია; დაჯავშნა ზარით ან DM-ით.",
       "source": "post",
       "url": "https://www.instagram.com/p/DhGYIqeNTsq/"
+    },
+    {
+      "id": "808-lutra-onigirazu-2026-12-19",
+      "kind": "event",
+      "who": "808",
+      "shops": [
+        "808"
+      ],
+      "date": "2026-12-19",
+      "time": "19:00",
+      "type": "popup",
+      "tag": "Pop-up",
+      "tag_ka": "პოპ-აპი",
+      "title": "808 × Lutra onigirazu night",
+      "title_ka": "808 × Lutra: ონიგირაზუს საღამო",
+      "where": "Lutra bar, 15 Aleksandre Dumas St",
+      "where_ka": "Lutra bar, 15 Aleksandre Dumas St",
+      "text": "808 takes over Lutra bar with three vegan onigirazu: crispy teriyaki tofu, miso tempeh, and seitan teriyaki.",
+      "text_ka": "808 Lutra ბარში სამი ვეგანური ონიგირაზუთი: ხრაშუნა ტერიაკი ტოფუ, მისოს ტემპე და სეიტანი ტერიაკით.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhDA3yXxasU/"
+    },
+    {
+      "id": "chicos-birthday-2026-12-19",
+      "kind": "event",
+      "who": "Chicos",
+      "shops": [
+        "chicos"
+      ],
+      "date": "2026-12-19",
+      "time": "",
+      "tag": "Birthday",
+      "tag_ka": "დაბადების დღე",
+      "title": "Chicos birthday",
+      "title_ka": "Chicos-ის დაბადების დღე",
+      "where": "11a Ilia Chavchavadze Ave",
+      "where_ka": "11a Ilia Chavchavadze Ave",
+      "text": "Chicos celebrates another year with a complimentary drink and a small gift for guests.",
+      "text_ka": "Chicos კიდევ ერთ წელს აღნიშნავს: სტუმრებს უფასო სასმელი და პატარა საჩუქარი ელოდებათ.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhD3d7JxeqQ/"
+    },
+    {
+      "id": "minda-3rd-birthday-2026-12-19",
+      "kind": "event",
+      "who": "Minda",
+      "shops": [
+        "minda"
+      ],
+      "date": "2026-12-19",
+      "days": [
+        5,
+        6
+      ],
+      "until": "2026-12-20",
+      "time": "",
+      "tag": "Birthday brunch",
+      "tag_ka": "დაბადების დღის ბრანჩი",
+      "title": "Minda turns 3",
+      "title_ka": "Minda 3 წლისაა",
+      "where": "10 Aleksandr Pushkin St",
+      "where_ka": "10 Aleksandr Pushkin St",
+      "text": "An anniversary brunch both days with four special muffins (23–27 GEL), a 12 GEL espresso set of two Rwandan coffees, a cappuccino and an espresso with a Minda lighter, and wine by the glass 1+1.",
+      "text_ka": "საიუბილეო ბრანჩი ორივე დღეს: ოთხი სპეციალური მაფინი (23–27 ლარი), 12-ლარიანი ესპრესოს სეტი (ორი რუანდული ყავა, კაპუჩინო და ესპრესო, Minda-ს სანთებელით) და ღვინო ჭიქით 1+1.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhGPHadCKSi/"
+    },
+    {
+      "id": "karaqi-flower-popup-2026-12-19",
+      "kind": "event",
+      "who": "Karaqi Bakery",
+      "shops": [
+        "karaqi-zubalashvili"
+      ],
+      "date": "2026-12-19",
+      "time": "",
+      "type": "popup",
+      "tag": "Flower pop-up",
+      "tag_ka": "ყვავილების პოპ-აპი",
+      "title": "Flower pop-up by Salut",
+      "title_ka": "ყვავილების პოპ-აპი Salut-ისგან",
+      "where": "29/7 Dzmebi Zubalashvilebi St",
+      "where_ka": "29/7 Dzmebi Zubalashvilebi St",
+      "text": "Salut flower studio sells winter bouquets and festive greenery at Karaqi today, until 20:00.",
+      "text_ka": "ყვავილების სტუდია Salut დღეს Karaqi-ში ზამთრის თაიგულებსა და სადღესასწაულო მწვანეს ყიდის, 20:00-მდე.",
+      "source": "story"
+    },
+    {
+      "id": "chika-wish-box-2026-12",
+      "kind": "event",
+      "who": "Chika",
+      "shops": [
+        "chika-rustaveli",
+        "chika-laghidze"
+      ],
+      "date": "2026-12-19",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "until": "2026-12-31",
+      "time": "",
+      "tag": "Wish box",
+      "tag_ka": "სურვილების ყუთი",
+      "title": "Wish for a stranger",
+      "title_ka": "სურვილი უცნობისთვის",
+      "where": "9 Merab Kostava St and 6 Mitropan Laghidze St",
+      "where_ka": "9 Merab Kostava St და 6 Mitropan Laghidze St",
+      "text": "Write a New Year's wish for someone you've never met and drop it in the box; Ch'ika passes them on on 31 December.",
+      "text_ka": "დაწერე საახალწლო სურვილი ადამიანისთვის, რომელსაც არასდროს შეხვედრიხარ, და ჩააგდე ყუთში; ჭიქა მათ 31 დეკემბერს გაავრცელებს.",
+      "source": "story"
+    },
+    {
+      "id": "ayanoma-abramishvili-evening-2026-12-20",
+      "kind": "event",
+      "who": "Ayanoma",
+      "shops": [
+        "ayanoma"
+      ],
+      "date": "2026-12-20",
+      "time": "18:00",
+      "tag": "Art evening",
+      "tag_ka": "ხელოვნების საღამო",
+      "title": "Merab Abramishvili evening",
+      "title_ka": "მერაბ აბრამიშვილის საღამო",
+      "where": "16 Shota Rustaveli Ave",
+      "where_ka": "16 Shota Rustaveli Ave",
+      "text": "An evening dedicated to Merab Abramishvili, among his works on show at Ayanoma.",
+      "text_ka": "მერაბ აბრამიშვილისადმი მიძღვნილი საღამო მისი ნამუშევრების გარემოცვაში, აიანომაში.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhGhYn6FKYC/"
+    },
+    {
+      "id": "corner-christmas-brunch-2026-12-26",
+      "kind": "event",
+      "who": "Corner Coffee",
+      "shops": [
+        "corner"
+      ],
+      "date": "2026-12-26",
+      "time": "16:00",
+      "tag": "Christmas brunch",
+      "tag_ka": "საშობაო ბრანჩი",
+      "title": "Christmas brunch with Vintique",
+      "title_ka": "საშობაო ბრანჩი Vintique-თან ერთად",
+      "where": "9 Ilo Mosashvili St",
+      "where_ka": "9 Ilo Mosashvili St",
+      "text": "A festive spread with caviar pancakes, herring under a fur coat, Olivier, tartlets, profiteroles and more, sparkling wine included. Moved from 14:00 to 16:00.",
+      "text_ka": "სადღესასწაულო სუფრა: ბლინები ხიზილალით, შუბა, ოლივიე, ტარტალეტები, პროფიტროლები და სხვა, ცქრიალა ღვინით. დრო 14:00-დან 16:00-ზე გადაიტანეს.",
+      "entry": "120 GEL",
+      "entry_ka": "120 ლარი",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhC2E9oxe6v/"
+    },
+    {
+      "id": "okro-fukushima-exhibition-2026-12-28",
+      "kind": "event",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "date": "2026-12-28",
+      "time": "",
+      "tag": "Exhibition",
+      "tag_ka": "გამოფენა",
+      "title": "Mie Fukushima exhibition opens",
+      "title_ka": "მიე ფუკუშიმას გამოფენის გახსნა",
+      "where": "12 Iakob Nikoladze St",
+      "where_ka": "12 Iakob Nikoladze St",
+      "text": "\"He is.\", new works in indigo dye, sumi ink and washi paper by Tbilisi-based Japanese artist Mie Fukushima, from 28 December.",
+      "text_ka": "„He is.“ — თბილისში მცხოვრები იაპონელი მხატვრის, მიე ფუკუშიმას ახალი ნამუშევრები ინდიგოთი, სუმის მელნითა და ვაშის ქაღალდზე, 28 დეკემბრიდან.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhCtLRJxiwO/"
+    },
+    {
+      "id": "okro-sushi-event-2027-01-10",
+      "kind": "event",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "date": "2027-01-10",
+      "time": "",
+      "tag": "Sushi event",
+      "tag_ka": "სუშის ღონისძიება",
+      "title": "Sushi event at the Fukushima exhibition",
+      "title_ka": "სუშის ღონისძიება ფუკუშიმას გამოფენაზე",
+      "where": "12 Iakob Nikoladze St",
+      "where_ka": "12 Iakob Nikoladze St",
+      "text": "A special sushi event alongside Mie Fukushima's exhibition, bringing Japanese art and food together.",
+      "text_ka": "სუშის განსაკუთრებული ღონისძიება მიე ფუკუშიმას გამოფენის ფარგლებში: იაპონური ხელოვნება და სამზარეულო ერთად.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhCtLRJxiwO/"
+    },
+    {
+      "id": "baba-christmas-trees-2026-12",
+      "kind": "menu",
+      "who": "Baba Bakery",
+      "shops": [
+        "baba-bakery"
+      ],
+      "seen": "2026-12-19",
+      "title": "Christmas tree pastries",
+      "title_ka": "საშობაო ნაძვის ხე-ნამცხვრები",
+      "where": "4 Ivane Machabeli St",
+      "where_ka": "4 Ivane Machabeli St",
+      "text": "Puff pastry Christmas trees in three fillings: raspberry and pine ganache, mandarin and chocolate, and quince, cardamom and caramel. The winter menu (gingerbread raf, mulled wine, stollen) is still on.",
+      "text_ka": "ფენოვანი ცომის საშობაო ნაძვის ხეები სამი შიგთავსით: ჟოლო და ფიჭვის განაში, მანდარინი და შოკოლადი, კომში, ჰელი და კარამელი. ზამთრის მენიუც (ჯანჯაფილის რაფი, ცხელი ღვინო, შტოლენი) ისევ არის.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhFRvJUiN7b/"
+    },
+    {
+      "id": "brio-salmon-croissant-2026-12",
+      "kind": "menu",
+      "who": "brio",
+      "shops": [
+        "brio"
+      ],
+      "seen": "2026-12-19",
+      "title": "Salmon croissant and bumble coffee",
+      "title_ka": "ორაგულის კრუასანი და ბამბლ ყავა",
+      "where": "61 Gorgasali St",
+      "where_ka": "61 Gorgasali St",
+      "text": "New smoked salmon croissant and a bumble coffee (espresso with fresh orange juice), alongside the strawberry matcha and hot chocolate.",
+      "text_ka": "ახალი შებოლილი ორაგულის კრუასანი და ბამბლ ყავა (ესპრესო ახალგამოწურული ფორთოხლის წვენით), მარწყვის მატჩასა და ცხელ შოკოლადთან ერთად.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhHyX6fANLJ/"
+    },
+    {
+      "id": "daisy-christmas-desserts-2026-12",
+      "kind": "menu",
+      "who": "Daisy",
+      "shops": [
+        "daisy-vake",
+        "daisy-saburtalo"
+      ],
+      "seen": "2026-12-19",
+      "title": "Christmas desserts",
+      "title_ka": "საშობაო დესერტები",
+      "where": "Vake and Saburtalo",
+      "where_ka": "ვაკე და საბურთალო",
+      "text": "Kartoshka cake with caramel and pecan, orange cake wrapped in white chocolate, and ginger caramel cheesecake.",
+      "text_ka": "კარტოშკა კარამელითა და პეკანით, ფორთოხლის ნამცხვარი თეთრ შოკოლადში და ჯანჯაფილ-კარამელის ჩიზქეიქი.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhF4tStjGk8/"
+    },
+    {
+      "id": "pulp-winter-pastries-2026-12",
+      "kind": "menu",
+      "who": "Pulp",
+      "shops": [
+        "pulp-janashia"
+      ],
+      "seen": "2026-12-19",
+      "title": "New danishes and Nutcracker drinks",
+      "title_ka": "ახალი დანიშები და „მაკნატუნას“ სასმელები",
+      "where": "22 Simon Janashia St",
+      "where_ka": "22 Simon Janashia St",
+      "text": "New danishes (tangerine frangipane, banana with tahini caramel, pumpkin with smoked chicken and feta), an amaretto latte (16 GEL) and hibiscus rosemary tea (14 GEL) that come with 10% off the 26 December Nutcracker piano concert, and holiday desserts to pre-order.",
+      "text_ka": "ახალი დანიშები (მანდარინი და ფრანჟიპანი, ბანანი ტახინის კარამელით, გოგრა შებოლილი ქათმითა და ფეტათი), ამარეტოს ლატე (16 ლარი) და ჰიბისკუსის და როზმარინის ჩაი (14 ლარი), რომლებსაც 26 დეკემბრის „მაკნატუნას“ ფორტეპიანოს კონცერტზე 10%-იანი ფასდაკლება მოჰყვება, და სადღესასწაულო დესერტები წინასწარი შეკვეთით.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhFnaH7oLG3/"
+    },
+    {
+      "id": "spot-winter-2026-12",
+      "kind": "menu",
+      "who": "SPOT by Chiti",
+      "shops": [
+        "spot-by-chiti"
+      ],
+      "seen": "2026-12-19",
+      "title": "Winter menu",
+      "title_ka": "ზამთრის მენიუ",
+      "where": "3 Vano Sarajishvili St",
+      "where_ka": "3 Vano Sarajishvili St",
+      "text": "Winter drinks and sweets, including a gingerbread latte and teddy bear cocoa.",
+      "text_ka": "ზამთრის სასმელები და ტკბილეული, მათ შორის ჯანჯაფილის ლატე და დათუნია-კაკაო.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhCqV5blbpS/"
+    },
+    {
+      "id": "chiti-new-year-2026-12",
+      "kind": "menu",
+      "who": "Chiti",
+      "shops": [
+        "chiti-takaishvili",
+        "chiti-chavchavadze"
+      ],
+      "seen": "2026-12-19",
+      "title": "New Year's menu",
+      "title_ka": "საახალწლო მენიუ",
+      "where": "Both locations",
+      "where_ka": "ორივე ფილიალში",
+      "text": "Olivier, dressed herring, toast with caviar, Chicken Kyiv, potato waffle with caviar and festive pancakes. Filter coffee is still free with breakfast on weekdays until 13:00.",
+      "text_ka": "ოლივიე, შუბა, ტოსტი ხიზილალით, კიევური კატლეტი, კარტოფილის ვაფლი ხიზილალით და სადღესასწაულო ბლინები. სამუშაო დღეებში 13:00-მდე საუზმესთან ფილტრ ყავა ისევ უფასოა.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhDUOIsjX55/"
+    },
+    {
+      "id": "chicos-christmas-2026-12",
+      "kind": "menu",
+      "who": "Chicos",
+      "shops": [
+        "chicos"
+      ],
+      "seen": "2026-12-19",
+      "title": "Christmas menu",
+      "title_ka": "საშობაო მენიუ",
+      "where": "11a Ilia Chavchavadze Ave",
+      "where_ka": "11a Ilia Chavchavadze Ave",
+      "text": "A Christmas menu by chef Eteri Dvalishvili, built on family recipes.",
+      "text_ka": "შეფ ეთერი დვალიშვილის საშობაო მენიუ, ოჯახური რეცეპტების მიხედვით.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhDGE4qRJV_/"
+    },
+    {
+      "id": "barr-hot-dog-2026-12",
+      "kind": "menu",
+      "who": "BARR",
+      "shops": [
+        "barr"
+      ],
+      "seen": "2026-12-19",
+      "title": "New hot dog",
+      "title_ka": "ახალი ჰოთ-დოგი",
+      "where": "64 Ilia Chavchavadze Ave",
+      "where_ka": "64 Ilia Chavchavadze Ave",
+      "text": "An upgraded hot dog with homemade turkey sausage, brioche bun, onion chips, fries and truffle mayo, next to the new Sandough.",
+      "text_ka": "განახლებული ჰოთ-დოგი სახლის ინდაურის სოსისით, ბრიოშის ფუნთუშით, ხახვის ჩიფსით, კარტოფილით და ტრიუფელის მაიონეზით, ახალ Sandough-თან ერთად.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhFR3ZIDR5R/"
+    },
+    {
+      "id": "cavis-nye-pies-2026-12",
+      "kind": "menu",
+      "who": "CAVIS coffee",
+      "shops": [
+        "cavis"
+      ],
+      "seen": "2026-12-19",
+      "until": "2026-12-31",
+      "title": "New Year's Eve pies",
+      "title_ka": "საახალწლო ღვეზლები",
+      "where": "4 Murman Lebanidze St",
+      "where_ka": "4 Murman Lebanidze St",
+      "text": "Whole pies to pre-order by DM for New Year's Eve, only 15 this year. Pick up on 31 December or arrange paid delivery.",
+      "text_ka": "მთლიანი ღვეზლები ახალი წლისთვის, წინასწარი შეკვეთით DM-ში; წელს მხოლოდ 15. გატანა 31 დეკემბერს ან ფასიანი მიტანა.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhA8GjAI6Uc/"
+    },
+    {
+      "id": "okro-cookie-boxes-2026-12",
+      "kind": "menu",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "seen": "2026-12-19",
+      "title": "Cookie gift boxes",
+      "title_ka": "ნამცხვრის სასაჩუქრე ყუთები",
+      "where": "12 Iakob Nikoladze St",
+      "where_ka": "12 Iakob Nikoladze St",
+      "text": "Five kinds of handmade cookies to mix into a gift box, alongside the miso caramel castella and hojicha bun.",
+      "text_ka": "ხელნაკეთი ნამცხვრის ხუთი სახეობა სასაჩუქრე ყუთისთვის, მისოს კარამელის კასტელასა და ჰოჯიჩას ფუნთუშასთან ერთად.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhFtF3HIrRM/"
+    },
+    {
+      "id": "shavi-christmas-blend-2026-12",
+      "kind": "menu",
+      "who": "Shavi Coffee Roasters",
+      "shops": [
+        "shavi-original",
+        "shavi-ninoshvili",
+        "shavi-garage",
+        "shavi-bagebi"
+      ],
+      "seen": "2026-12-19",
+      "title": "Christmas Blend",
+      "title_ka": "საშობაო ბლენდი",
+      "where": "All Shavi cafés",
+      "where_ka": "Shavi-ს ყველა კაფეში",
+      "text": "The Christmas Blend (cinnamon, candy and berries) is on the shelves, with a matching scented candle made with Chemi Suli in limited numbers.",
+      "text_ka": "საშობაო ბლენდი (დარიჩინი, კანფეტი და კენკრა) უკვე თაროებზეა, მასთან ერთად Chemi Suli-სთან შექმნილი სურნელოვანი სანთელი, შეზღუდული რაოდენობით.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhFcWHnAcV8/"
+    },
+    {
+      "id": "coffee-place-saturday-special-2026-12-19",
+      "kind": "menu",
+      "who": "Coffee Place",
+      "shops": [
+        "coffee-place"
+      ],
+      "seen": "2026-12-19",
+      "until": "2026-12-19",
+      "title": "Saturday special",
+      "title_ka": "შაბათის სპეციალური კერძი",
+      "where": "24 Galaktion Tabidze St",
+      "where_ka": "24 Galaktion Tabidze St",
+      "text": "Today only: a crispy potato basket with mushrooms, red wine, miso and rosemary cream sauce, vegan and gluten-free, 16 GEL.",
+      "text_ka": "მხოლოდ დღეს: ხრაშუნა კარტოფილის კალათა სოკოთი, წითელი ღვინით, მისოთი და როზმარინის ნაღების სოუსით, ვეგანური და უგლუტენო, 16 ლარი.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhC88PciHky/"
     }
   ]
 }
