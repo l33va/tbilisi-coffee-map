@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "shops": [
     {
       "id": "shavi-original",
@@ -4743,7 +4743,25 @@
       "instagram": "tsvari_coffee",
       "place_id": "ChIJB1uNj_sNREARLAQxI3q1tNs",
       "note": "Tsvari's second spot: a small hand-brew bar on Kiacheli Street with their own roasts.",
-      "note_ka": "Tsvari-ის მეორე ფილიალი: პატარა ჰენდ-ბრიუ ბარი კიაჩელის ქუჩაზე, საკუთარი მოხალული ყავით."
+      "note_ka": "Tsvari-ის მეორე ფილიალი: პატარა ჰენდ-ბრიუ ბარი კიაჩელის ქუჩაზე, საკუთარი მოხალული ყავით.",
+      "photos": [
+        {
+          "src": "photos/tsvari-kiacheli-1.webp",
+          "alt": "Tsvari's glass door on Kiacheli Street with the logo and Mon–Sun 8:00–21:00 hours, a pink bar inside"
+        },
+        {
+          "src": "photos/tsvari-kiacheli-2.webp",
+          "alt": "The pink bar with a white espresso machine under pendant and track lights"
+        },
+        {
+          "src": "photos/tsvari-kiacheli-3.webp",
+          "alt": "Lit plywood shelves of kettles, grinders, brewers and bags of beans from other roasters"
+        },
+        {
+          "src": "photos/tsvari-kiacheli-4.webp",
+          "alt": "A round wooden table with a cappuccino and a French press in a quiet corner"
+        }
+      ]
     }
   ]
 }
