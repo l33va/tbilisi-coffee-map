@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "shops": [
     {
       "id": "shavi-original",
@@ -1119,42 +1119,6 @@
           "alt": "Folding glass doors open onto Roots' balcony terrace with camping chairs and a city view"
         }
       ],
-      "pets": true,
-      "roaster": [
-        "Coffee LAB"
-      ]
-    },
-    {
-      "id": "roots-concept",
-      "name": "Roots Coffee and More — Concept Store",
-      "area": "Vake",
-      "address": "7 Iovel Kutateladze St",
-      "coords": [
-        41.7068912,
-        44.7754632
-      ],
-      "hours": [
-        "09:00-22:00",
-        "09:00-22:00",
-        "09:00-22:00",
-        "09:00-22:00",
-        "09:00-22:00",
-        "09:00-22:00",
-        "09:00-22:00"
-      ],
-      "roasts": false,
-      "beans": false,
-      "laptop": true,
-      "brew": [
-        "espresso",
-        "v60"
-      ],
-      "score": null,
-      "top": 16,
-      "instagram": "roots.coffeeandmore",
-      "place_id": "ChIJNZy9f2ENREARqROeI-ROlXk",
-      "note": "Café and shop with a tree growing inside and a quiet backyard. Good filter coffee and matcha.",
-      "note_ka": "კაფე და მაღაზია, შიგნით ხე იზრდება, უკან მშვიდი ეზოა. კარგი ფილტრი და მაჩა.",
       "pets": true,
       "roaster": [
         "Coffee LAB"
