@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -1639,6 +1639,91 @@
       "text": "Aut Loud's Brew & Bass night with DJ I Sac, moved from 19 December. Their story says \"next Saturday 25th\", so check the day before you go.",
       "text_ka": "Aut Loud-ის Brew & Bass საღამო DJ I Sac-თან ერთად, 19 დეკემბრიდან გადატანილი. მათ სთორიში წერია „მომავალი შაბათი, 25“, ამიტომ წასვლამდე დღე გადაამოწმე.",
       "source": "story"
+    },
+    {
+      "id": "okro-new-menu-2026-12-21",
+      "kind": "menu",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "seen": "2026-12-21",
+      "title": "New menu",
+      "title_ka": "ახალი მენიუ",
+      "where": "12 Iakob Nikoladze St",
+      "where_ka": "12 Iakob Nikoladze St",
+      "text": "A new menu of fresh dishes with Japanese-French flavours, plus freshly baked lavender and chocolate madeleines. The handmade cookie gift boxes are still on.",
+      "text_ka": "ახალი მენიუ იაპონურ-ფრანგული გემოებით და ახლად გამომცხვარი ლავანდისა და შოკოლადის მადლენები. ხელნაკეთი ნამცხვრის სასაჩუქრე ყუთებიც ისევ არის.",
+      "source": "story"
+    },
+    {
+      "id": "baba-rain-christmas-coffee-2026-12-21",
+      "kind": "menu",
+      "who": "Baba Bakery",
+      "shops": [
+        "baba-bakery"
+      ],
+      "seen": "2026-12-21",
+      "title": "Christmas coffee and tree croissants",
+      "title_ka": "საშობაო ყავა და ნაძვის ხე-კრუასანები",
+      "where": "4 Ivane Machabeli St",
+      "where_ka": "4 Ivane Machabeli St",
+      "text": "Christmas coffees from Rain Coffee Roasters, among them a Colombia and a New Year blend. The Christmas tree croissants come out every day at 14:00, and the winter menu (gingerbread raf, mulled wine, stollen) is still on.",
+      "text_ka": "საშობაო ყავა Rain Coffee Roasters-ისგან, მათ შორის კოლუმბია და საახალწლო ბლენდი. ნაძვის ხე-კრუასანები ყოველდღე 14:00-ზე ცხვება, ზამთრის მენიუც (ჯანჯაფილის რაფი, ცხელი ღვინო, შტოლენი) ისევ არის.",
+      "source": "story"
+    },
+    {
+      "id": "chika-stollen-2026-12-21",
+      "kind": "menu",
+      "who": "Chika",
+      "shops": [
+        "chika-rustaveli",
+        "chika-laghidze"
+      ],
+      "seen": "2026-12-21",
+      "title": "Christmas stollen",
+      "title_ka": "საშობაო შტოლენი",
+      "where": "Rustaveli and Laghidze",
+      "where_ka": "რუსთაველი და ლაღიძე",
+      "text": "Christmas stollen by the slice, next to the Christmas specials: caviar toast, Olivier with salmon or ham, and cottage cheese pancakes with dulce de leche.",
+      "text_ka": "საშობაო შტოლენი ნაჭრებად, საახალწლო მენიუსთან ერთად: ტოსტი ხიზილალით, ოლივიე ორაგულით ან ლორით და მაჭკატები დულსე დე ლეჩეთი.",
+      "source": "story"
+    },
+    {
+      "id": "pulp-new-year-2026-12-21",
+      "kind": "menu",
+      "who": "Pulp",
+      "shops": [
+        "pulp-janashia"
+      ],
+      "seen": "2026-12-21",
+      "title": "New Year gifts and pastries",
+      "title_ka": "საახალწლო საჩუქრები და ნამცხვრები",
+      "where": "22 Simon Janashia St",
+      "where_ka": "22 Simon Janashia St",
+      "text": "A new selection of gifts and pastries for the New Year, among them canelé, pastel de nata, choux with white chocolate and mango, burnt Basque cheesecake and the new danishes. Also a buckwheat bowl with pesto, egg, brown butter, capers, parmesan and walnuts. The amaretto latte and hibiscus rosemary tea are still on.",
+      "text_ka": "საახალწლო საჩუქრებისა და ნამცხვრების ახალი არჩევანი, მათ შორის კანელე, პაშტელ დე ნატა, შუ თეთრი შოკოლადით და მანგოთი, ბასკური ჩიზქეიქი და ახალი დანიშები. ასევე წიწიბურა პესტოთი, კვერცხით, შემწვარი კარაქით, კაპერსით, პარმეზანითა და ნიგვზით. ამარეტოს ლატე და ჰიბისკუსისა და როზმარინის ჩაი ისევ არის.",
+      "source": "story"
+    },
+    {
+      "id": "karaqi-new-year-party-2026-12-26",
+      "kind": "event",
+      "who": "Karaqi Bakery",
+      "shops": [
+        "karaqi-zubalashvili"
+      ],
+      "date": "2026-12-26",
+      "time": "15:00–21:00",
+      "tag": "New Year party",
+      "tag_ka": "საახალწლო წვეულება",
+      "title": "Naughty or Nice?",
+      "title_ka": "Naughty or Nice?",
+      "where": "29/7 Dzmebi Zubalashvilebi St",
+      "where_ka": "29/7 Dzmebi Zubalashvilebi St",
+      "text": "Karaqi's New Year party: DJ sets, festive specials, welcome drinks and gifts from Santa.",
+      "text_ka": "Karaqi-ს საახალწლო წვეულება: დიჯეი სეტები, სადღესასწაულო მენიუ, მისასალმებელი სასმელები და საჩუქრები თოვლის ბაბუისგან.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhNk-OAgRdW/"
     }
   ]
 }
