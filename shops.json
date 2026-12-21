@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "shops": [
     {
       "id": "shavi-original",
@@ -1469,7 +1469,7 @@
     {
       "id": "karaqi-zubalashvili",
       "name": "Karaqi Bakery",
-      "area": "Sololaki",
+      "area": "Mtatsminda",
       "address": "29/7 Dzmebi Zubalashvilebi St",
       "coords": [
         41.6993113,
