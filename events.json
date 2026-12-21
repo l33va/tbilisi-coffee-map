@@ -1724,6 +1724,66 @@
       "text_ka": "Karaqi-ს საახალწლო წვეულება: დიჯეი სეტები, სადღესასწაულო მენიუ, მისასალმებელი სასმელები და საჩუქრები თოვლის ბაბუისგან.",
       "source": "post",
       "url": "https://www.instagram.com/p/DhNk-OAgRdW/"
+    },
+    {
+      "id": "ruby-chvenebi-concert-2026-12-24",
+      "kind": "event",
+      "who": "Ruby",
+      "shops": [
+        "ruby"
+      ],
+      "date": "2026-12-24",
+      "time": "20:00",
+      "tag": "Christmas concert",
+      "tag_ka": "საშობაო კონცერტი",
+      "title": "Chvenebi at Ruby",
+      "title_ka": "Chvenebi Ruby-ში",
+      "where": "5 Mitropane Laghidze St",
+      "where_ka": "5 Mitropane Laghidze St",
+      "text": "A musical evening with Chvenebi, a Georgian folk and urban vocal quartet, with a special menu and wine. Book a table ahead by Instagram DM.",
+      "text_ka": "მუსიკალური საღამო ქართულ ფოლკ და ურბან ვოკალურ კვარტეტ Chvenebi-სთან ერთად, სპეციალური მენიუთი და ღვინით. მაგიდა წინასწარ დაჯავშნეთ Instagram-ის DM-ით.",
+      "source": "post",
+      "url": "https://www.instagram.com/ruby_tbilisi/p/DhNh-YyxJWs/"
+    },
+    {
+      "id": "slow-bechess-blitz-2026-12-22",
+      "kind": "event",
+      "who": "Slow — Vake",
+      "shops": [
+        "slow-vake"
+      ],
+      "date": "2026-12-22",
+      "time": "20:00",
+      "tag": "Chess night",
+      "tag_ka": "ჭადრაკის საღამო",
+      "title": "Blitz chess with BeChess",
+      "title_ka": "ბლიც-ჭადრაკი BeChess-თან ერთად",
+      "where": "17 Mtskheta St",
+      "where_ka": "17 Mtskheta St",
+      "text": "A blitz tournament (5+3, 7 rounds) for all levels, with prizes from partners. 20 GEL if you register by DM to @bechess_tbilisi before 19:00 on Tuesday, 30 GEL at the door.",
+      "text_ka": "ბლიც-ტურნირი (5+3, 7 ტური) ყველა დონისთვის, პრიზებით პარტნიორებისგან. 20 ლარი, თუ სამშაბათს 19:00-მდე დარეგისტრირდებით @bechess_tbilisi-ის DM-ით, 30 ლარი ადგილზე.",
+      "entry": "20–30 GEL",
+      "entry_ka": "20–30 ლარი",
+      "source": "post",
+      "url": "https://www.instagram.com/bechess_tbilisi/p/DhIqV7cMGL6/"
+    },
+    {
+      "id": "bnkr-winter-specials-2026-12",
+      "kind": "menu",
+      "who": "BNKR Specialty Roasters",
+      "shops": [
+        "bnkr-atoneli",
+        "bnkr-janashia"
+      ],
+      "seen": "2026-12-21",
+      "title": "Winter specials",
+      "title_ka": "ზამთრის სპეციალური მენიუ",
+      "where": "Atoneli and Janashia",
+      "where_ka": "ატონელი და ჯანაშია",
+      "text": "Mandarin V60, a Mandarin Bumble, coffee Glühwein (alcoholic or not) and Olivier salad. They also sell an 8-day advent calendar for the first days of January.",
+      "text_ka": "მანდარინის V60, მანდარინის ბამბლი, ყავის გლინტვეინი (ალკოჰოლით ან მის გარეშე) და ოლივიე. ასევე იყიდება 8-დღიანი ადვენტ-კალენდარი იანვრის პირველი დღეებისთვის.",
+      "source": "post",
+      "url": "https://www.instagram.com/bnkr_coffee_georgia/p/DhILWGnDXAf/"
     }
   ]
 }
