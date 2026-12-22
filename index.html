@@ -609,6 +609,41 @@ nav .nbadge[hidden]{display:none}
 .evrow h2{margin-top:5px;font-family:var(--display);font-weight:400;font-size:21px;line-height:1.05;text-transform:uppercase}
 .evrow .evwhat{margin-top:6px;font-size:12px;line-height:1.45;color:var(--note)}
 .evrow .links{margin-top:9px}
+/* list / calendar switch, and the calendar: sharp date = something on, blurred = nothing */
+.evview{position:absolute;right:20px;top:14px;display:flex;padding:3px;border:1px solid var(--hair);border-radius:999px}
+.evview button{width:44px;height:38px;display:flex;align-items:center;justify-content:center;border-radius:999px;color:var(--dim)}
+.evview button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.evview svg{width:20px;height:20px}
+.evview button:focus-visible,.cday:focus-visible,.cev:focus-visible,.crun:focus-visible,.cmenu:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.cwd,.cgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.cwd{border-top:1.5px solid var(--fg);padding-top:9px;font-size:11px;letter-spacing:.06em;text-align:center;text-transform:uppercase;color:var(--dim)}
+.cgrid{margin-top:4px;gap:2px}
+.cday{position:relative;height:50px;border-radius:14px}
+.cday small{position:absolute;left:0;right:0;top:2px;font-size:11px;line-height:1;text-transform:uppercase;color:var(--dim)}
+.cday b{position:absolute;left:0;right:0;top:13px;font-family:var(--display);font-weight:400;font-size:23px;line-height:1}
+.cday.none:not([aria-pressed="true"]) b{filter:blur(1.6px);opacity:.6}
+.cday:disabled{cursor:default}
+.cday.none:disabled b{opacity:.4}
+.cday.today b{color:var(--red)}
+.cday i{position:absolute;left:0;right:0;bottom:6px;display:flex;justify-content:center;gap:3px}
+.cday i u{width:5px;height:3px;background:currentColor}
+.cday[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.cday[aria-pressed="true"] small{color:var(--bg)}
+.cdh{margin-top:10px;display:flex;justify-content:space-between;border-top:1.5px solid var(--fg);padding:10px 0 2px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.cdh em{font-style:normal;color:var(--red)}
+.cev{width:100%;display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);text-align:left}
+.cev:active,.crun:active,.cmenu:active{background:var(--row-active)}
+.cev time{align-self:start;padding-top:3px;font-size:12px;line-height:1.3;color:var(--red)}
+.cev b{display:block;font-family:var(--display);font-weight:400;font-size:19px;line-height:1.05;text-transform:uppercase}
+.cev small{display:block;margin-top:5px;font-size:12px;line-height:1.45;color:var(--note)}
+.cev small em{font-style:normal;color:var(--red)}
+.cnone{padding:16px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.5;color:var(--dim)}
+.cevery{padding:16px 0 4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.crun{width:100%;min-height:44px;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.45;text-align:left;color:var(--note)}
+.crun b{font-weight:500;color:var(--fg)}
+.crun small{flex:none;font-size:12px;color:var(--dim)}
+.cmenu{margin-top:20px;width:100%;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:14px;border-top:1.5px solid var(--fg);border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.05em;text-align:left;text-transform:uppercase}
+.cmenu small{font-size:12px;color:var(--dim)}
 /* the news block inside a shop card */
 .gev{margin-top:18px;border-top:1.5px solid var(--fg);border-bottom:1px solid var(--line);padding:12px 0 14px}
 .gev-i + .gev-i{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
@@ -736,6 +771,10 @@ nav .nbadge[hidden]{display:none}
         <text x="18" y="212" font-family="'Archivo Black','Georgian Display',sans-serif" font-size="44" style="fill:var(--fg)" letter-spacing="-1" data-t="evtitle">COMING UP</text>
         <text id="ev-sub" x="20" y="234" font-family="'IBM Plex Mono','Georgian Text',monospace" font-size="10" letter-spacing="0.5" style="fill:var(--dim)"></text>
       </svg>
+      <div class="evview" id="ev-view" role="group" aria-label="View" data-ta="evview">
+        <button type="button" data-evview="list" aria-pressed="true" aria-label="List" data-ta="evlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6H20M4 12H20M4 18H14"/></svg></button>
+        <button type="button" data-evview="cal" aria-pressed="false" aria-label="Calendar" data-ta="evcal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6H20V20H4ZM4 10H20M8 3V7M16 3V7"/></svg></button>
+      </div>
     </div>
     <div id="ev-rows"></div>
   </section>
@@ -900,7 +939,7 @@ const KA = {
 };
 const KA_PH = {q:"მოძებნე კაფე, უბანი, ქუჩა", sname:"მაგ. Kokoro Coffee", sarea:"მაგ. ვაკე, ჭავჭავაძის გამზ.", swhy:"კარგი V60, დილით მშვიდია…",
   pname:"შენი კაფის სახელი", paddr:"ქუჩა, ნომერი, უბანი", phours:"ორშ–პარ 08–21, შაბ–კვ 09–20"};
-const KA_ARIA = {qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evfilters:"ივენთების ფილტრები", evaria:"რა ხდება კაფეებში მალე",
+const KA_ARIA = {qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evfilters:"ივენთების ფილტრები", evview:"ხედი", evlist:"სია", evcal:"კალენდარი", evaria:"რა ხდება კაფეებში მალე",
   share:"რჩეულების გაზიარება სურათად", logo:"ლოგო: ფინჯანი ზემოდან, წითელი ნიშნულით", details:"კაფის დეტალები", photo:"ფოტო", closephoto:"ფოტოს დახურვა"};
 const AREA_KA = {"Avlabari":"ავლაბარი","Bagebi":"ბაგები","Chugureti":"ჩუღურეთი","Dedaena Park":"დედაენის პარკი","Marjanishvili":"მარჯანიშვილი","Mtatsminda":"მთაწმინდა","Ortachala":"ორთაჭალა",
   "Old Tbilisi":"ძველი თბილისი","Rustaveli":"რუსთაველი","Saburtalo":"საბურთალო","Sololaki":"სოლოლაკი","Station Square":"სადგურის მოედანი","Vake":"ვაკე","Vera":"ვერა"};
@@ -1257,6 +1296,7 @@ function renderFaves(){
    Only add what a shop actually posted. Never guess dates, times or prices.
    ============================================================ */
 let EVENTS = [], EV_UPDATED = "", evFilter = "all", evQuery = "";
+let evView = store.get("cm-ev-view", "list") === "cal" ? "cal" : "list", evPick = "";   // the view, and the day picked in the calendar
 // a menu update stays one month from the day it was added ("seen")
 const menuEnd = seen => { const d = new Date(seen + "T00:00:00Z"), day = d.getUTCDate();
   d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() + 1);
@@ -1285,7 +1325,8 @@ function evNext(e, t){
   }
   return null;
 }
-const evById = id => evLive().find(x => x.id === id) || EVENTS.find(x => x.id === id);
+// on: the day it was opened from in the calendar, for events that repeat
+const evById = (id, on) => { const e = evLive().find(x => x.id === id) || EVENTS.find(x => x.id === id); return e && on ? {...e, date: on} : e; };
 const newsFor = id => evLive().filter(e => (e.shops || []).includes(id));
 const hasNews = id => EVENTS.length > 0 && newsFor(id).length > 0;
 const evL = (e, k) => lang === "ka" && e[k + "_ka"] ? e[k + "_ka"] : (e[k] || "");
@@ -1308,8 +1349,8 @@ function evLinks(e){
   return cal || ig ? `<div class="links">${cal}${ig}</div>` : "";
 }
 // a small .ics file, so the phone's own calendar app can save the event
-function evCalendar(id){
-  const e = evById(id); if(!e || !e.date) return;
+function evCalendar(id, on){
+  const e = evById(id, on); if(!e || !e.date) return;
   const icsText = s => String(s || "").replace(/[\\;,]/g, m => "\\" + m).replace(/\n/g, "\\n");
   const [y, m, d] = e.date.split("-").map(Number);
   let start;
@@ -1319,7 +1360,7 @@ function evCalendar(id){
     start = "DTSTART:" + utc(t[0]) + (t[1] ? "\r\nDTEND:" + utc(t[1]) : "");
   } else start = "DTSTART;VALUE=DATE:" + e.date.replace(/-/g, "");
   const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Tbilisi Coffee Map//EN","BEGIN:VEVENT",
-    "UID:" + e.id + "@tbilisicoffeemap.com",
+    "UID:" + e.id + (e.days ? "-" + e.date : "") + "@tbilisicoffeemap.com",
     "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z", start,
     "SUMMARY:" + icsText(evL(e, "title") + " · " + e.who),
     e.where ? "LOCATION:" + icsText(evL(e, "where")) : "",
@@ -1352,6 +1393,10 @@ function renderEvents(){
   document.getElementById("ev-sub").textContent = [
     menus.length ? tr(`PLUS ${menus.length} MENU UPDATE${menus.length === 1 ? "" : "S"}`, `და ${menus.length} მენიუს სიახლე`) : "",
     EV_UPDATED ? tr("CHECKED ", "შემოწმდა ") + fmtDay(EV_UPDATED).toUpperCase() : ""].filter(Boolean).join(" · ");
+  // the calendar leaves out the small line under the title, to save room (Georgian letters hang lower, so they keep a bit more)
+  document.getElementById("ev-hero").setAttribute("viewBox", evView === "cal" ? `0 0 390 ${lang === "ka" ? 230 : 220}` : "0 0 390 240");
+  document.getElementById("ev-sub").style.display = evView === "cal" ? "none" : "";
+  document.querySelectorAll("[data-evview]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.evview === evView)));
   const badge = document.getElementById("ev-badge");
   if(badge) badge.hidden = current === "events" || all.every(e => evSeen.has(e.id));
   const el = document.getElementById("ev-rows");
@@ -1361,25 +1406,68 @@ function renderEvents(){
   }
   // filter chips stay even when a type has nothing this week; the list then says so
   const TYPES = {cupping: tr("Cuppings","ქაფინგები"), workshop: tr("Workshops","ვორქშოპები"), popup: tr("Pop-ups","პოპ-აპები")};
+  const cal = evView === "cal";
+  if(cal && (evFilter === "event" || evFilter === "menu")) evFilter = "all";   // the calendar has no chips for these
   const chip = (k, label) => `<button class="chip" type="button" data-evf="${k}" aria-pressed="${evFilter === k}">${label}</button>`;
   const ec = document.getElementById("ev-chips"), x = ec.scrollLeft;
-  ec.innerHTML = chip("all", tr("All","ყველა")) + chip("event", tr("Events","ივენთები")) + chip("menu", tr("New on the menu","მენიუს სიახლეები")) + Object.entries(TYPES).map(([k, l]) => chip(k, l)).join("");
+  ec.innerHTML = chip("all", tr("All","ყველა")) + (cal ? "" : chip("event", tr("Events","ივენთები")) + chip("menu", tr("New on the menu","მენიუს სიახლეები"))) + Object.entries(TYPES).map(([k, l]) => chip(k, l)).join("");
   ec.scrollLeft = x; evChipsEnd();
   const q = norm(evQuery), hit = e => !q || norm([e.who, e.title, e.title_ka, e.text, e.text_ka, e.where, e.where_ka, e.tag, e.tag_ka].filter(Boolean).join(" ")).includes(q);
   const shown = (evFilter === "all" || evFilter === "event" ? evs : evFilter === "menu" ? [] : evs.filter(e => e.type === evFilter)).filter(hit);
   const menusShown = menus.filter(hit);
   const t = tbToday(), soon = shown.filter(e => dayDiff(e.date, t) <= 6), later = shown.filter(e => dayDiff(e.date, t) > 6);
-  const group = (title, list) => list.length ? `<div class="evgroup">${title}</div>` + list.map(evRow).join("") : "";
+  const group = (title, list, id) => list.length ? `<div class="evgroup"${id ? ` id="${id}"` : ""}>${title}</div>` + list.map(evRow).join("") : "";
   const none = q && !shown.length && !(evFilter === "all" || evFilter === "menu" ? menusShown.length : 0)
     ? `<div class="empty">${tr(`Nothing matches “${esc(evQuery)}”.<br>Try a shop's name.`, `„${esc(evQuery)}“ ვერ მოიძებნა.<br>სცადე კაფის სახელი.`)}</div>`
     : TYPES[evFilter] && !shown.length
     ? `<div class="empty">${tr(`No ${TYPES[evFilter].toLowerCase()} coming up right now.<br>When a shop posts one, it shows up here.`, `ახლა ${TYPES[evFilter]} არ იგეგმება.<br>როცა კაფე გამოაქვეყნებს, აქ გამოჩნდება.`)}</div>`
     : evFilter === "event" && !shown.length ? `<div class="empty">${tr("No dated events right now.","ახლა თარიღიანი ივენთები არ არის.")}</div>`
     : evFilter === "menu" && !menusShown.length ? `<div class="empty">${tr("No menu news right now.","ახლა მენიუს სიახლეები არ არის.")}</div>` : "";
+  const foot = `<p class="foot">${tr("From the shops' Instagram posts. Past events drop off on their own.","კაფეების ინსტაგრამ პოსტებიდან. გასული ივენთები თავისით ქრება.")} <button class="sortby" type="button" id="ev-tell">${tr("Missing one? Tell us →","რამე გამოგვრჩა? მოგვწერე →")}</button></p>`;
+  if(cal){
+    const onDay = document.activeElement && document.activeElement.closest("#ev-rows .cday");
+    el.innerHTML = calHtml(e => (evFilter === "all" || e.type === evFilter) && hit(e), evFilter === "all" ? menusShown.length : 0, none) + foot;
+    if(onDay){ const b = el.querySelector(`.cday[data-day="${evPick}"]`); if(b) b.focus({preventScroll:true}); }   // keep keyboard focus on the day
+    return;
+  }
   el.innerHTML = none +
     group(tr("This week","ამ კვირაში"), soon) + group(tr("Later","მოგვიანებით"), later) +
-    (evFilter === "all" || evFilter === "menu" ? group(tr("New on the menu","მენიუს სიახლეები"), menusShown) : "") +
-    `<p class="foot">${tr("From the shops' Instagram posts. Past events drop off on their own.","კაფეების ინსტაგრამ პოსტებიდან. გასული ივენთები თავისით ქრება.")} <button class="sortby" type="button" id="ev-tell">${tr("Missing one? Tell us →","რამე გამოგვრჩა? მოგვწერე →")}</button></p>`;
+    (evFilter === "all" || evFilter === "menu" ? group(tr("New on the menu","მენიუს სიახლეები"), menusShown, "ev-menus") : "") +
+    foot;
+}
+// every date an event is on, not only the next one
+const evOn = (e, d) => Array.isArray(e.days) ? d >= e.date && !(e.until && d > e.until) && e.days.includes((new Date(d + "T12:00:00Z").getUTCDay() + 6) % 7) : d === e.date;
+const addDays = (d, n) => { const x = new Date(d + "T12:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+/* The calendar: weeks from this Monday on (past weeks would only be empty), four or as many
+   as the last dated event needs, up to eight. Under it, the picked day's events. Events that
+   run every day get their own section, so they don't mark every date. */
+function calHtml(fits, menuCount, none){
+  const t = tbToday(), list = EVENTS.filter(e => e.kind !== "menu" && e.date && fits(e));
+  const every = e => Array.isArray(e.days) && e.days.length === 7;
+  const dated = list.filter(e => !every(e)).sort((a, b) => (a.time || "99").localeCompare(b.time || "99"));
+  const start = addDays(t, -((new Date(t + "T12:00:00Z").getUTCDay() + 6) % 7));
+  const last = dated.reduce((m, e) => { const n = evNext(e, t); return n && n.date > m ? n.date : m; }, t);
+  const weeks = Math.min(8, Math.max(4, Math.floor(dayDiff(last, start) / 7) + 1)), end = addDays(start, weeks * 7 - 1);
+  if(!evPick || evPick < t || evPick > end) evPick = t;
+  const cells = Array.from({length: weeks * 7}, (_, i) => {
+    const d = addDays(start, i), x = evDay(d), n = d < t ? 0 : dated.filter(e => evOn(e, d)).length;
+    return `<button type="button" class="cday${n ? "" : " none"}${d === t ? " today" : ""}" data-day="${d}" aria-pressed="${d === evPick}"${d < t ? " disabled" : ""} aria-label="${x.wd} ${x.n} ${x.mon}, ${tr(n === 1 ? "1 event" : n + " events", n + " ივენთი")}">${x.n === 1 ? `<small>${x.mon}</small>` : ""}<b>${x.n}</b>${n ? `<i>${"<u></u>".repeat(Math.min(n, 5))}</i>` : ""}</button>`;
+  }).join("");
+  const day = dated.filter(e => evOn(e, evPick)), runs = list.filter(e => every(e) && evOn(e, evPick)), p = evDay(evPick);
+  const at = e => `data-id="${esc(e.id)}" data-evid="${esc(e.id)}" data-on="${evPick}"`;
+  const rel = evRel({date: evPick});
+  return `<div class="cwd" aria-hidden="true">${DAYS.map((d, i) => `<span>${tr(d, DAY_KA[i])}</span>`).join("")}</div>
+    <div class="cgrid">${cells}</div>
+    <div class="cdh"><span>${p.wd} ${p.n} ${p.mon}</span>${rel ? `<em>${rel}</em>` : ""}</div>
+    ${day.map(e => `<button type="button" class="cev" ${at(e)}><time>${esc((e.time || "").split("–")[0]) || (e.url ? tr("See post","დრო პოსტში") : "–")}</time><span><b>${esc(e.who)}</b><small>${esc(evL(e, "title"))}${e.outside ? ` · <em>${esc(evTag(e))}</em>` : ""}</small></span><span aria-hidden="true">→</span></button>`).join("")}
+    ${day.length ? "" : none || `<div class="cnone">${evFilter !== "all" || evQuery ? tr("No matches on this day.","ამ დღეს ვერაფერი მოიძებნა.") : tr("Nothing posted for this day yet.","ამ დღეს ჯერ არაფერია.")}</div>`}
+    ${runs.length ? `<div class="cevery">${tr("Every day","ყოველდღე")}</div>` + runs.map(e => `<button type="button" class="crun" ${at(e)}><span><b>${esc(e.who)}</b> ${esc(evL(e, "title"))}</span>${e.until ? `<small>${tr("to " + fmtDay(e.until), fmtDay(e.until) + "-მდე")}</small>` : ""}</button>`).join("") : ""}
+    ${menuCount ? `<button type="button" class="cmenu" id="ev-tomenu"><span>${tr("New on the menu","მენიუს სიახლეები")} <small>· ${menuCount}</small></span><span aria-hidden="true">→</span></button>` : ""}`;
+}
+// jump: opened for one look (the menu line), so the saved choice stays
+function setEvView(v, jump){
+  evView = v; if(!jump){ store.set("cm-ev-view", v); countEvent("events-view/" + v, "Events view: " + v); }
+  renderEvents(); document.getElementById("events").scrollTo({top:0});
 }
 // the event chips scroll sideways and fade at the edge with more chips, like the list's filters
 function evChipsEnd(){
@@ -2070,14 +2158,17 @@ document.getElementById("ev-rows").addEventListener("click", e => {
     document.getElementById("s-why").value = tr("Event or menu news: ","ივენთი ან მენიუს სიახლე: "); return;
   }
   if(e.target.closest("a")) return;   // links act on their own
-  const c = e.target.closest(".evrow[data-evid]"); if(c) openEvent(c.dataset.evid);
+  const d = e.target.closest(".cday"); if(d){ evPick = d.dataset.day; renderEvents(); return; }
+  if(e.target.closest("#ev-tomenu")){ setEvView("list", true); const m = document.getElementById("ev-menus"); if(m) m.scrollIntoView({block:"start"}); return; }
+  const c = e.target.closest("[data-evid]"); if(c) openEvent(c.dataset.evid, c.dataset.on);
 });
+document.getElementById("ev-view").addEventListener("click", e => { const b = e.target.closest("[data-evview]"); if(b && b.dataset.evview !== evView) setEvView(b.dataset.evview); });
 document.getElementById("ev-chips").addEventListener("click", e => {
   const f = e.target.closest("[data-evf]"); if(!f) return;
   evFilter = f.dataset.evf; renderEvents(); document.getElementById("events").scrollTo({top:0});
 });
 document.getElementById("ev-chips").addEventListener("scroll", evChipsEnd, {passive:true});
-document.addEventListener("click", e => { const c = e.target.closest("[data-cal]"); if(c){ e.preventDefault(); evCalendar(c.dataset.cal); } });
+document.addEventListener("click", e => { const c = e.target.closest("[data-cal]"); if(c){ e.preventDefault(); evCalendar(c.dataset.cal, c.dataset.on); } });
 
 
 /* ============================================================
@@ -2104,7 +2195,7 @@ function markRows(id){
   ["#fave-rows", "#rows", "#ev-rows"].forEach(sel => {
     const box = document.querySelector(sel), on = !!id && sel === srcSel();
     box.classList.toggle("busy", on);
-    box.querySelectorAll(".row,.evrow").forEach(r => r.classList.toggle("pressed", on && r.dataset.id === id));
+    box.querySelectorAll(".row,.evrow,.cev,.crun").forEach(r => r.classList.toggle("pressed", on && r.dataset.id === id));
   });
 }
 const splitName = n => {
@@ -2248,7 +2339,7 @@ function evPageHtml(e, i, total){
       ${e.entry ? row(tr("Entry","შესვლა"), `<span>${esc(evL(e, "entry"))}</span>`) : ""}
       ${row(tr("Source","წყარო"), src)}
     </div>
-    ${menu ? "" : `<span class="fx s6"><a class="ep-cal" href="#" data-cal="${esc(e.id)}">${tr("Add to calendar +","კალენდარში დამატება +")}</a></span>`}
+    ${menu ? "" : `<span class="fx s6"><a class="ep-cal" href="#" data-cal="${esc(e.id)}" data-on="${esc(e.date)}">${tr("Add to calendar +","კალენდარში დამატება +")}</a></span>`}
     <div style="flex:1;min-height:16px"></div>
     ${dir ? `<span class="fx s7"><a class="gdir" href="${dir}" target="_blank" rel="noopener" data-ev="event-directions" data-shop="${esc(e.id)}"><span>${tr("Directions","მარშრუტი")}</span><svg width="22" height="16" viewBox="0 0 22 16" fill="none" aria-hidden="true"><path d="M13 1l7 7-7 7M20 8H1" stroke="currentColor" stroke-width="2"/></svg></a></span>` : ""}`;
 }
@@ -2260,9 +2351,9 @@ function fillEvent(e){
   const b = document.getElementById("gevshop"), sh = evShop(e);
   if(b && sh) b.onclick = () => swapGlass(() => fillCard(decorate(sh, tbilisiNow()), 0, 1, tr("Event","ივენთი"), () => swapGlass(() => fillEvent(e))));
 }
-function openEvent(evid){
+function openEvent(evid, on){
   if(glassPhase !== "closed") return;
-  const e = evById(evid); if(!e) return;
+  const e = evById(evid, on); if(!e) return;
   glassSrc = "events"; glassId = evid;
   glassTimers.forEach(clearTimeout); glassTimers = [];
   fillEvent(e);
