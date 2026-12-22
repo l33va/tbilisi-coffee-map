@@ -615,6 +615,8 @@ nav .nbadge[hidden]{display:none}
 .evview button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 .evview svg{width:20px;height:20px}
 .evview button:focus-visible,.cday:focus-visible,.cev:focus-visible,.crun:focus-visible,.cmenu:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.evmon{position:absolute;right:20px;bottom:calc(3.6% - 2px);font-size:12px;line-height:1;text-transform:uppercase;color:var(--dim)}   /* on the title's baseline */
+html[lang="ka"] .evmon{bottom:calc(7.8% - 2px)}
 .cwd,.cgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
 .cwd{border-top:1.5px solid var(--fg);padding-top:9px;font-size:11px;letter-spacing:.06em;text-align:center;text-transform:uppercase;color:var(--dim)}
 .cgrid{margin-top:4px;gap:2px}
@@ -771,6 +773,7 @@ nav .nbadge[hidden]{display:none}
         <text x="18" y="212" font-family="'Archivo Black','Georgian Display',sans-serif" font-size="44" style="fill:var(--fg)" letter-spacing="-1" data-t="evtitle">COMING UP</text>
         <text id="ev-sub" x="20" y="234" font-family="'IBM Plex Mono','Georgian Text',monospace" font-size="10" letter-spacing="0.5" style="fill:var(--dim)"></text>
       </svg>
+      <span class="evmon" id="ev-mon" hidden></span>
       <div class="evview" id="ev-view" role="group" aria-label="View" data-ta="evview">
         <button type="button" data-evview="list" aria-pressed="true" aria-label="List" data-ta="evlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6H20M4 12H20M4 18H14"/></svg></button>
         <button type="button" data-evview="cal" aria-pressed="false" aria-label="Calendar" data-ta="evcal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6H20V20H4ZM4 10H20M8 3V7M16 3V7"/></svg></button>
@@ -1396,6 +1399,7 @@ function renderEvents(){
   // the calendar leaves out the small line under the title, to save room (Georgian letters hang lower, so they keep a bit more)
   document.getElementById("ev-hero").setAttribute("viewBox", evView === "cal" ? `0 0 390 ${lang === "ka" ? 230 : 220}` : "0 0 390 240");
   document.getElementById("ev-sub").style.display = evView === "cal" ? "none" : "";
+  document.getElementById("ev-mon").hidden = evView !== "cal" || !all.length;
   document.querySelectorAll("[data-evview]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.evview === evView)));
   const badge = document.getElementById("ev-badge");
   if(badge) badge.hidden = current === "events" || all.every(e => evSeen.has(e.id));
@@ -1449,6 +1453,8 @@ function calHtml(fits, menuCount, none){
   const last = dated.reduce((m, e) => { const n = evNext(e, t); return n && n.date > m ? n.date : m; }, t);
   const weeks = Math.min(8, Math.max(4, Math.floor(dayDiff(last, start) / 7) + 1)), end = addDays(start, weeks * 7 - 1);
   if(!evPick || evPick < t || evPick > end) evPick = t;
+  const m1 = evDay(t).mon, m2 = evDay(end).mon;   // the months on show, from today on: "Dec–Jan"
+  document.getElementById("ev-mon").textContent = m1 === m2 ? m1 : m1 + "–" + m2;
   const cells = Array.from({length: weeks * 7}, (_, i) => {
     const d = addDays(start, i), x = evDay(d), n = d < t ? 0 : dated.filter(e => evOn(e, d)).length;
     return `<button type="button" class="cday${n ? "" : " none"}${d === t ? " today" : ""}" data-day="${d}" aria-pressed="${d === evPick}"${d < t ? " disabled" : ""} aria-label="${x.wd} ${x.n} ${x.mon}, ${tr(n === 1 ? "1 event" : n + " events", n + " ივენთი")}">${x.n === 1 ? `<small>${x.mon}</small>` : ""}<b>${x.n}</b>${n ? `<i>${"<u></u>".repeat(Math.min(n, 5))}</i>` : ""}</button>`;
