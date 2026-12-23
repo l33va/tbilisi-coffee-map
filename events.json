@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -1622,23 +1622,26 @@
       "url": "https://www.instagram.com/p/DhC88PciHky/"
     },
     {
-      "id": "aut-vera-brew-bass-2026-12-25",
+      "id": "aut-vera-christmas-night-2026-12-25",
       "kind": "event",
       "who": "Aut Vera",
       "shops": [
         "aut-vera"
       ],
       "date": "2026-12-25",
-      "time": "",
-      "tag": "DJ night",
-      "tag_ka": "DJ საღამო",
-      "title": "Brew & Bass with DJ I Sac",
-      "title_ka": "Brew & Bass — DJ I Sac",
+      "time": "18:00–21:00",
+      "tag": "Christmas night",
+      "tag_ka": "საშობაო საღამო",
+      "title": "Christmas night at AUT",
+      "title_ka": "საშობაო საღამო AUT-ში",
       "where": "32 Mikheil Zandukeli St",
       "where_ka": "32 Mikheil Zandukeli St",
-      "text": "Aut Loud's Brew & Bass night with DJ I Sac, moved from 19 December. Their story says \"next Saturday 25th\", so check the day before you go.",
-      "text_ka": "Aut Loud-ის Brew & Bass საღამო DJ I Sac-თან ერთად, 19 დეკემბრიდან გადატანილი. მათ სთორიში წერია „მომავალი შაბათი, 25“, ამიტომ წასვლამდე დღე გადაამოწმე.",
-      "source": "story"
+      "text": "A DJ, mulled wine and a table full of meze. DM them to hold a table.",
+      "text_ka": "დიჯეი, ცხელი ღვინო და მეზეებით სავსე სუფრა. მაგიდის დასაჯავშნად მისწერეთ DM-ით.",
+      "entry": "Free",
+      "entry_ka": "უფასო",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhQFU2OmxLo/"
     },
     {
       "id": "okro-new-menu-2026-12-21",
