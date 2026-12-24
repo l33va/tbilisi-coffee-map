@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -848,9 +848,10 @@
       "title_ka": "ზამთრის სიახლეები",
       "where": "29/7 Dzmebi Zubalashvilebi St",
       "where_ka": "29/7 Dzmebi Zubalashvilebi St",
-      "text": "A winter drinks list: salted tangerine filter, raspberry cake mocha, buckwheat cheesecake latte and new teas.",
-      "text_ka": "ზამთრის სასმელები: მანდარინის ფილტრი მარილით, ჟოლოს ნამცხვრის მოკა, წიწიბურის ჩიზქეიქის ლატე და ახალი ჩაი.",
-      "source": "story"
+      "text": "A winter drinks list: salted tangerine filter, raspberry cake mocha, tangerine calamansi lemonade, forest chamomile tea, a citrus cocktail and a buckwheat cheesecake latte.",
+      "text_ka": "ზამთრის სასმელები: მანდარინის ფილტრი მარილით, ჟოლოს ნამცხვრის მოკა, მანდარინისა და კალამანსის ლიმონათი, ტყის გვირილის ჩაი, ციტრუსის კოქტეილი და წიწიბურის ჩიზქეიქის ლატე.",
+      "source": "post",
+      "url": "https://www.instagram.com/karaqi.bakery.tbi/p/DhSYffzJccE/"
     },
     {
       "id": "okro-japanese-pastry-2026-12",
@@ -1852,6 +1853,237 @@
       "entry_ka": "უფასო",
       "source": "post",
       "url": "https://www.instagram.com/p/DhSAkv_HrLf/"
+    },
+    {
+      "id": "dopamine-christmas-market-2026-12-25",
+      "kind": "event",
+      "who": "DOPAMINE concept",
+      "shops": [
+        "dopamine-concept"
+      ],
+      "date": "2026-12-25",
+      "days": [
+        4,
+        5
+      ],
+      "until": "2026-12-26",
+      "time": "",
+      "tag": "Christmas market",
+      "tag_ka": "საშობაო მარკეტი",
+      "title": "Christmas Market",
+      "title_ka": "საშობაო მარკეტი",
+      "where": "10 Ilia and Nino Nakashidzeebi St",
+      "where_ka": "10 Ilia and Nino Nakashidzeebi St",
+      "text": "Local finds, Christmas treats, gingerbread and Glühwein, on Friday 25 and Saturday 26 December. Hours not given yet.",
+      "text_ka": "ადგილობრივი ნივთები, საშობაო ტკბილეული, ჯანჯაფილის ორცხობილები და ცხელი ღვინო, პარასკევს და შაბათს, 25 და 26 დეკემბერს. საათები ჯერ არ არის მითითებული.",
+      "source": "story"
+    },
+    {
+      "id": "cityhikers-winter-2026-12-24",
+      "kind": "menu",
+      "who": "CITYHIKERS Specialty Coffee",
+      "shops": [
+        "cityhikers"
+      ],
+      "seen": "2026-12-24",
+      "title": "Winter specials",
+      "title_ka": "ზამთრის სასმელები",
+      "where": "Dedaena Park",
+      "where_ka": "დედაენის პარკი",
+      "text": "Three seasonal drinks: gingerbread raf with oat milk and homemade gingerbread syrup, nutmeg mocha with homemade spiced chocolate syrup, and orange peel cacao with 70% dark chocolate and cinnamon.",
+      "text_ka": "სამი სეზონური სასმელი: ჯანჯაფილის რაფი შვრიის რძით და სახლის ჯანჯაფილის სიროფით, მოკა მუსკატის კაკლით და სახლის სანელებლიანი შოკოლადის სიროფით, და კაკაო ფორთოხლის ცედრით, 70%-იანი შავი შოკოლადით და დარიჩინით.",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhVH6ytpYAk/"
+    },
+    {
+      "id": "pulp-evening-christmas-2026-12-24",
+      "kind": "menu",
+      "who": "Pulp",
+      "shops": [
+        "pulp-janashia"
+      ],
+      "seen": "2026-12-24",
+      "title": "Christmas evening menu",
+      "title_ka": "საშობაო საღამოს მენიუ",
+      "where": "22 Simon Janashia St",
+      "where_ka": "22 Simon Janashia St",
+      "text": "A new wine and bites menu, Friday to Sunday from 16:00: smørrebrød with pickled herring, jerk chicken with mojo rojo, and charred broccoli with bagna cauda and hazelnuts. The pastries, among them pastel de nata, choux with white ganache and mango, and tangerine danishes, are still on.",
+      "text_ka": "ღვინისა და წასახემსებლის ახალი მენიუ, პარასკევიდან კვირამდე 16:00-დან: სმორებროდი დამარინებული ქაშაყით, ჯერკ ქათამი მოხო როხოს სოუსით და შემწვარი ბროკოლი ბანია კაუდათი და თხილით. ნამცხვრებიც ისევ არის, მათ შორის პაშტელ დე ნატა, შუ თეთრი განაშით და მანგოთი და მანდარინის დანიშები.",
+      "source": "post",
+      "url": "https://www.instagram.com/pulp.tbilisi/p/DhSNITmIETB/"
+    },
+    {
+      "id": "limona-stollen-mulled-wine-2026-12-24",
+      "kind": "menu",
+      "who": "Limona Bistro",
+      "shops": [
+        "limona"
+      ],
+      "seen": "2026-12-24",
+      "title": "Lemon curd stollen and mulled wine",
+      "title_ka": "ლიმნის შტოლენი და ცხელი ღვინო",
+      "where": "Zurab Zhvania Turn",
+      "where_ka": "Zurab Zhvania Turn",
+      "text": "A winter pair to order together: stollen with lemon curd and spiced mulled wine. Until 7 January.",
+      "text_ka": "ზამთრის წყვილი, რომელსაც ერთად უკვეთავთ: შტოლენი ლიმნის კურდით და სანელებლიანი ცხელი ღვინო. 7 იანვრის ჩათვლით.",
+      "source": "post",
+      "url": "https://www.instagram.com/limona_bistro/p/DhUzAP8iNo7/",
+      "until": "2027-01-07"
+    },
+    {
+      "id": "unity-christmas-2026-12-24",
+      "kind": "menu",
+      "who": "Unity Bistro",
+      "shops": [
+        "unity-bistro"
+      ],
+      "seen": "2026-12-24",
+      "title": "New Christmas specials",
+      "title_ka": "ახალი საშობაო მენიუ",
+      "where": "70 Archil Tsagareli St",
+      "where_ka": "70 Archil Tsagareli St",
+      "text": "Gingerbread latte, orange cocoa, eggnog, mulled wine, Christmas cookies and Christmas syrniki. The New Year gift sets for coffee lovers (55, 100 or 155 GEL) are still on.",
+      "text_ka": "ჯანჯაფილის ლატე, ფორთოხლის კაკაო, ეგნოგი, ცხელი ღვინო, საშობაო ორცხობილები და საშობაო სირნიკები. ყავის მოყვარულთა საახალწლო ნაკრებებიც (55, 100 ან 155 ლარი) ისევ არის.",
+      "source": "post",
+      "url": "https://www.instagram.com/unity_bistro/reel/DhP6yW9I2sr/"
+    },
+    {
+      "id": "coffee-line-duck-2026-12-24",
+      "kind": "menu",
+      "who": "Coffee Line",
+      "shops": [
+        "coffee-line"
+      ],
+      "seen": "2026-12-24",
+      "title": "Duck with caramelised pear",
+      "title_ka": "იხვი დაკარამელებული მსხლით",
+      "where": "10 Konstantine Eristavi St",
+      "where_ka": "10 Konstantine Eristavi St",
+      "text": "A festive special for a limited time: duck with sweet caramelised pear.",
+      "text_ka": "სადღესასწაულო კერძი შეზღუდული დროით: იხვი ტკბილი დაკარამელებული მსხლით.",
+      "source": "post",
+      "url": "https://www.instagram.com/coffee_line.ge/reel/DhPcidYMkol/"
+    },
+    {
+      "id": "fika-glogg-2026-12-24",
+      "kind": "menu",
+      "who": "FIKA Swedish Cafe",
+      "shops": [
+        "fika"
+      ],
+      "seen": "2026-12-24",
+      "title": "Glögg",
+      "title_ka": "გლოგი",
+      "where": "4 Iovel Kutateladze St",
+      "where_ka": "4 Iovel Kutateladze St",
+      "text": "Swedish mulled wine with orange, lemon, cinnamon, ginger, cloves and cardamom, served with raisins and almonds in the cup. The saffron buns (lussekatter) are still being baked.",
+      "text_ka": "შვედური ცხელი ღვინო ფორთოხლით, ლიმნით, დარიჩინით, ჯანჯაფილით, მიხაკით და კარდამონით; ჭიქაში ქიშმიშს და ნუშსაც უმატებენ. ზაფრანის ფუნთუშებს (ლუსეკატერს) ისევ აცხობენ.",
+      "source": "post",
+      "url": "https://www.instagram.com/fika_swedish_cafe/p/DhPkmdkjGLJ/"
+    },
+    {
+      "id": "loomba-desserts-2026-12-24",
+      "kind": "menu",
+      "who": "Food Lab by Loomba",
+      "shops": [
+        "loomba"
+      ],
+      "seen": "2026-12-24",
+      "title": "New desserts and sandwiches",
+      "title_ka": "ახალი დესერტები და სენდვიჩები",
+      "where": "10 Akaki Shanidze St",
+      "where_ka": "10 Akaki Shanidze St",
+      "text": "New small desserts, and freshly made sandwiches on sourdough or ciabatta.",
+      "text_ka": "ახალი პატარა დესერტები და ახლად მომზადებული სენდვიჩები საფუვრიან პურზე ან ჩაბატაზე.",
+      "source": "post",
+      "url": "https://www.instagram.com/loombafoodlab/p/DhU0ciwDQnq/"
+    },
+    {
+      "id": "day-off-holiday-2026-12-24",
+      "kind": "menu",
+      "who": "day off.",
+      "shops": [
+        "day-off"
+      ],
+      "seen": "2026-12-24",
+      "title": "Holiday drinks and croissant cereal",
+      "title_ka": "სადღესასწაულო სასმელები და მინი კრუასანები",
+      "where": "22 Irakli Abashidze St",
+      "where_ka": "22 Irakli Abashidze St",
+      "text": "Holiday drinks, and crunchy mini croissants served like cereal with day off.'s signature milk.",
+      "text_ka": "საშობაო სასმელები და ხრაშუნა მინი კრუასანები day off.-ის საფირმო რძით.",
+      "source": "post",
+      "url": "https://www.instagram.com/dayoff.geo/p/DhSHi94KIJv/"
+    },
+    {
+      "id": "chika-gingerbread-2026-12-24",
+      "kind": "menu",
+      "who": "Chika",
+      "shops": [
+        "chika-rustaveli",
+        "chika-laghidze",
+        "chika-orbeliani"
+      ],
+      "seen": "2026-12-24",
+      "title": "Gingerbread cookies",
+      "title_ka": "ჯანჯაფილის ორცხობილები",
+      "where": "All locations",
+      "where_ka": "ყველა ფილიალში",
+      "text": "Decorated gingerbread cookies at all three locations. Rustaveli and Laghidze also have the Christmas stollen and specials: caviar toast, Olivier with salmon or ham, and cottage cheese pancakes with dulce de leche.",
+      "text_ka": "მორთული ჯანჯაფილის ორცხობილები სამივე ფილიალში. რუსთაველსა და ლაღიძეზე ასევე არის საშობაო შტოლენი და საახალწლო მენიუ: ტოსტი ხიზილალით, ოლივიე ორაგულით ან ლორით და მაჭკატები დულსე დე ლეჩეთი.",
+      "source": "post",
+      "url": "https://www.instagram.com/chika.coffee/p/DhSbz1Mjg1c/"
+    },
+    {
+      "id": "baba-cocoa-2026-12-24",
+      "kind": "menu",
+      "who": "Baba Bakery",
+      "shops": [
+        "baba-bakery"
+      ],
+      "seen": "2026-12-24",
+      "title": "Cocoa Special",
+      "title_ka": "განსაკუთრებული კაკაო",
+      "where": "4 Ivane Machabeli St",
+      "where_ka": "4 Ivane Machabeli St",
+      "text": "Hot cocoa with whipped cream, toasted marshmallows, chocolate shavings and caramel. Stollen is back in stock, and the Christmas tree croissants and Rain Coffee Roasters Christmas coffees are still on.",
+      "text_ka": "ცხელი კაკაო ათქვეფილი ნაღებით, შებრაწული მარშმელოუთი, შოკოლადის ნათალით და კარამელით. შტოლენი ისევ იყიდება, ნაძვის ხე-კრუასანები და Rain Coffee Roasters-ის საშობაო ყავაც ისევ არის.",
+      "source": "post",
+      "url": "https://www.instagram.com/baba_bakery_tbilisi/p/DhPQOgIiLs9/"
+    },
+    {
+      "id": "ruby-gift-box-2026-12-24",
+      "kind": "menu",
+      "who": "Ruby",
+      "shops": [
+        "ruby"
+      ],
+      "seen": "2026-12-24",
+      "title": "Christmas gift box",
+      "title_ka": "საშობაო სასაჩუქრე ყუთი",
+      "where": "5 Mitropane Laghidze St",
+      "where_ka": "5 Mitropane Laghidze St",
+      "text": "Made by Ruby: ginger cookies, cherry and blueberry jam, Christmas tea, adjika, a card and a 15% off certificate for breakfast or lunch. Order and ask the price by DM. The big pancakes, sweet or savoury, are still on.",
+      "text_ka": "Ruby-ს მომზადებული: ჯანჯაფილის ორცხობილები, ალუბლის და მოცვის ჯემი, საშობაო ჩაი, აჯიკა, ბარათი და 15%-იანი ფასდაკლების სერტიფიკატი საუზმეზე ან ლანჩზე. შეკვეთა და ფასი DM-ით. დიდი პანქეიქები, ტკბილი ან მარილიანი, ისევ არის.",
+      "source": "post",
+      "url": "https://www.instagram.com/ruby_tbilisi/p/DhQd88IEUqm/"
+    },
+    {
+      "id": "arka-new-year-cake-2026-12-24",
+      "kind": "menu",
+      "who": "Arka Store",
+      "shops": [
+        "arka"
+      ],
+      "seen": "2026-12-24",
+      "title": "New Year's Eve cake",
+      "title_ka": "საახალწლო ტორტი",
+      "where": "4 Otar Taktakishvili St",
+      "where_ka": "4 Otar Taktakishvili St",
+      "text": "Arka is taking pre-orders for its New Year's Eve cake. Price not listed; ask by DM.",
+      "text_ka": "Arka საახალწლო ტორტზე წინასწარ შეკვეთებს იღებს. ფასი მითითებული არ არის; ჰკითხეთ DM-ით.",
+      "source": "story",
+      "until": "2026-12-31"
     }
   ]
 }
