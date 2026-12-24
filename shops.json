@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "shops": [
     {
       "id": "shavi-original",
@@ -1052,8 +1052,8 @@
       "instagram": "okroroastery",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/okro-roastery",
       "place_id": "ChIJ5QdNuqINREARN63aGjGuxaw",
-      "note": "Big, beautiful roastery-bakery. Weekly roasts, long-fermented bread, strong pastry case. No laptops.",
-      "note_ka": "დიდი, ლამაზი როუსტერი და საცხობი. ყოველკვირეული მოხალვა, ხანგრძლივი ფერმენტაციის პური, კარგი საცხობის ვიტრინა. ლეპტოპები არ შეიძლება.",
+      "note": "Big, beautiful bakery and coffee shop with its own roasted beans. Long-fermented bread, strong pastry case. No laptops.",
+      "note_ka": "დიდი, ლამაზი საცხობი და ყავის სახლი საკუთარი მოხალული ყავით. ხანგრძლივი ფერმენტაციის პური, კარგი საცხობის ვიტრინა. ლეპტოპები არ შეიძლება.",
       "photos": [
         {
           "src": "photos/okro-1.webp",
