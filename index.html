@@ -674,6 +674,29 @@ html[lang="ka"] .evmon{bottom:calc(7.8% - 2px)}
 .sheet .sev{margin-top:10px;display:flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg)}
 .sheet .sev i{width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
 
+/* ---------- Snow: until the end of January (html.snow is set by the script, which holds the end date) ----------
+   Drifts lie on some of the lines and grow while the app is open (--snow goes from 0 to 1). */
+:root{--flake:#FFFFFF;
+  --drift-a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='10'%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop offset='.25' stop-color='%23fff'/%3E%3Cstop offset='1' stop-color='%23B9C6D2'/%3E%3C/linearGradient%3E%3Cpath d='M0 10Q0.0 10.0 3.5 9.8Q7.0 9.5 10.6 9.0Q14.1 8.5 17.6 7.8Q21.1 7.0 24.6 5.8Q28.1 4.7 31.7 4.1Q35.2 3.5 38.7 2.8Q42.2 2.1 45.8 1.6Q49.3 1.1 52.8 1.5Q56.3 1.8 59.8 1.9Q63.3 2.0 66.8 1.6Q70.4 1.1 73.9 1.7Q77.4 2.3 80.9 2.3Q84.4 2.4 88.0 3.1Q91.5 3.8 95.0 3.6Q98.5 3.5 102.0 3.5Q105.6 3.4 109.1 3.8Q112.6 4.2 116.1 4.0Q119.6 3.7 123.2 3.9Q126.7 4.1 130.2 4.8Q133.7 5.5 137.2 5.8Q140.7 6.1 144.2 6.2Q147.8 6.4 151.3 6.7Q154.8 6.9 158.4 7.4Q161.9 7.9 165.4 8.4Q168.9 8.8 172.4 9.1Q175.9 9.4 179.4 9.6Q183.0 9.8 186.5 9.9L190 10' fill='url%28%23g%29'/%3E%3C/svg%3E");
+  --drift-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='7'%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop offset='.25' stop-color='%23fff'/%3E%3Cstop offset='1' stop-color='%23B9C6D2'/%3E%3C/linearGradient%3E%3Cpath d='M0 7Q0.0 7.0 3.6 6.8Q7.3 6.5 11.0 6.0Q14.7 5.6 18.4 5.0Q22.0 4.5 25.6 3.7Q29.3 2.9 33.0 2.4Q36.7 1.8 40.4 1.5Q44.0 1.1 47.6 1.2Q51.3 1.3 55.0 1.4Q58.7 1.5 62.4 1.9Q66.0 2.4 69.7 3.0Q73.3 3.7 77.0 4.3Q80.7 5.0 84.3 5.4Q88.0 5.8 91.7 6.1Q95.3 6.4 99.0 6.7Q102.7 6.9 106.3 7.0L110 7' fill='url%28%23g%29'/%3E%3C/svg%3E");
+  --drift-c:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='9'%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop offset='.25' stop-color='%23fff'/%3E%3Cstop offset='1' stop-color='%23B9C6D2'/%3E%3C/linearGradient%3E%3Cpath d='M0 9Q0.0 9.0 3.5 8.9Q7.1 8.8 10.7 8.6Q14.3 8.4 17.9 8.0Q21.4 7.6 25.0 7.0Q28.6 6.4 32.2 5.8Q35.7 5.3 39.3 5.0Q42.9 4.8 46.5 4.2Q50.0 3.7 53.5 3.9Q57.1 4.1 60.7 4.1Q64.3 4.1 67.8 3.8Q71.4 3.5 75.0 3.7Q78.6 3.9 82.2 3.6Q85.7 3.3 89.3 3.2Q92.9 3.2 96.5 2.8Q100.0 2.3 103.5 2.2Q107.1 2.2 110.7 1.6Q114.3 1.0 117.8 0.9Q121.4 0.8 125.0 0.8Q128.6 0.8 132.1 0.9Q135.7 0.9 139.3 1.2Q142.9 1.6 146.4 2.3Q150.0 3.0 153.6 3.0Q157.1 3.0 160.7 3.4Q164.3 3.7 167.9 4.0Q171.4 4.3 175.0 4.5Q178.6 4.7 182.1 4.3Q185.7 3.9 189.3 4.1Q192.9 4.3 196.4 4.3Q200.0 4.3 203.6 4.4Q207.1 4.5 210.7 4.9Q214.3 5.3 217.9 5.9Q221.4 6.5 225.0 7.2Q228.6 7.8 232.1 8.1Q235.7 8.4 239.3 8.6Q242.9 8.8 246.4 8.9L250 9' fill='url%28%23g%29'/%3E%3C/svg%3E")}
+html[data-theme="light"]{--flake:#8FA9BD;
+  --drift-a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='10'%3E%3Cpath d='M0 10Q0.0 10.0 3.5 9.8Q7.0 9.5 10.6 9.0Q14.1 8.5 17.6 7.8Q21.1 7.0 24.6 5.8Q28.1 4.7 31.7 4.1Q35.2 3.5 38.7 2.8Q42.2 2.1 45.8 1.6Q49.3 1.1 52.8 1.5Q56.3 1.8 59.8 1.9Q63.3 2.0 66.8 1.6Q70.4 1.1 73.9 1.7Q77.4 2.3 80.9 2.3Q84.4 2.4 88.0 3.1Q91.5 3.8 95.0 3.6Q98.5 3.5 102.0 3.5Q105.6 3.4 109.1 3.8Q112.6 4.2 116.1 4.0Q119.6 3.7 123.2 3.9Q126.7 4.1 130.2 4.8Q133.7 5.5 137.2 5.8Q140.7 6.1 144.2 6.2Q147.8 6.4 151.3 6.7Q154.8 6.9 158.4 7.4Q161.9 7.9 165.4 8.4Q168.9 8.8 172.4 9.1Q175.9 9.4 179.4 9.6Q183.0 9.8 186.5 9.9L190 10' fill='%23fff' stroke='%238FA6B8' stroke-width='1'/%3E%3C/svg%3E");
+  --drift-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='7'%3E%3Cpath d='M0 7Q0.0 7.0 3.6 6.8Q7.3 6.5 11.0 6.0Q14.7 5.6 18.4 5.0Q22.0 4.5 25.6 3.7Q29.3 2.9 33.0 2.4Q36.7 1.8 40.4 1.5Q44.0 1.1 47.6 1.2Q51.3 1.3 55.0 1.4Q58.7 1.5 62.4 1.9Q66.0 2.4 69.7 3.0Q73.3 3.7 77.0 4.3Q80.7 5.0 84.3 5.4Q88.0 5.8 91.7 6.1Q95.3 6.4 99.0 6.7Q102.7 6.9 106.3 7.0L110 7' fill='%23fff' stroke='%238FA6B8' stroke-width='1'/%3E%3C/svg%3E");
+  --drift-c:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='9'%3E%3Cpath d='M0 9Q0.0 9.0 3.5 8.9Q7.1 8.8 10.7 8.6Q14.3 8.4 17.9 8.0Q21.4 7.6 25.0 7.0Q28.6 6.4 32.2 5.8Q35.7 5.3 39.3 5.0Q42.9 4.8 46.5 4.2Q50.0 3.7 53.5 3.9Q57.1 4.1 60.7 4.1Q64.3 4.1 67.8 3.8Q71.4 3.5 75.0 3.7Q78.6 3.9 82.2 3.6Q85.7 3.3 89.3 3.2Q92.9 3.2 96.5 2.8Q100.0 2.3 103.5 2.2Q107.1 2.2 110.7 1.6Q114.3 1.0 117.8 0.9Q121.4 0.8 125.0 0.8Q128.6 0.8 132.1 0.9Q135.7 0.9 139.3 1.2Q142.9 1.6 146.4 2.3Q150.0 3.0 153.6 3.0Q157.1 3.0 160.7 3.4Q164.3 3.7 167.9 4.0Q171.4 4.3 175.0 4.5Q178.6 4.7 182.1 4.3Q185.7 3.9 189.3 4.1Q192.9 4.3 196.4 4.3Q200.0 4.3 203.6 4.4Q207.1 4.5 210.7 4.9Q214.3 5.3 217.9 5.9Q221.4 6.5 225.0 7.2Q228.6 7.8 232.1 8.1Q235.7 8.4 239.3 8.6Q242.9 8.8 246.4 8.9L250 9' fill='%23fff' stroke='%238FA6B8' stroke-width='1'/%3E%3C/svg%3E")}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:1500;pointer-events:none}   /* over the header and tabs, under the shop card */
+html.snow .row,html.snow .evrow,html.snow .evgroup,html.snow .cwd,html.snow .cdh{position:relative}
+html.snow .row::after,html.snow .evrow::after,html.snow .evgroup::before,html.snow .cwd::before,html.snow .cdh::before,html.snow nav::before,html.snow .search::before{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:10px;pointer-events:none;
+  background:var(--m);-webkit-mask:var(--wipe,none);mask:var(--wipe,none);transform:scaleY(var(--snow,0));transform-origin:bottom;transition:transform 2s linear}
+html.snow .row::after,html.snow .evrow::after{display:none}
+html.snow :is(.row,.evrow):nth-of-type(5n+1)::after{display:block;--m:var(--drift-a) 0 100% no-repeat,var(--drift-b) 82% 100% no-repeat}
+html.snow :is(.row,.evrow):nth-of-type(5n+3)::after{display:block;--m:var(--drift-c) 100% 100% no-repeat}
+html.snow :is(.row,.evrow):nth-of-type(5n+4)::after{display:block;--m:var(--drift-b) 22% 100% no-repeat}
+html.snow .evgroup::before,html.snow .cwd::before,html.snow .cdh::before{bottom:calc(100% + 1.5px);--m:var(--drift-b) 97% 100% no-repeat}   /* right side only: the count line ends on the left */
+html.snow nav::before{left:30px;right:30px;bottom:calc(100% - 1px);--m:var(--drift-c) 8% 100% no-repeat,var(--drift-b) 88% 100% no-repeat}
+html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(--drift-a) 92% 100% no-repeat}
+
 .toast{
   position:fixed;left:50%;bottom:calc(var(--nav) + var(--safe-b) + 14px);transform:translateX(-50%);
   background:var(--fg);color:var(--bg);font-family:var(--mono);font-size:11px;padding:8px 12px;
@@ -2588,7 +2611,7 @@ function prefClick(e){
   if(st){ prefs.start = st.dataset.startSet; store.set("cm-prefs", prefs); renderPrefs(); return; }
   const ls = e.target.closest("[data-lang-set]");
   if(ls){ if(ls.dataset.langSet !== lang) setLang(ls.dataset.langSet); return; }
-  if(e.target.closest("[data-calm]")){ prefs.calm = !calm(); store.set("cm-prefs", prefs); applyCalm(); renderPrefs(); return; }
+  if(e.target.closest("[data-calm]")){ prefs.calm = !calm(); store.set("cm-prefs", prefs); applyCalm(); snowSync(); renderPrefs(); return; }
   const chip = e.target.closest("[data-pbrew]");
   if(chip){
     const k = chip.dataset.pbrew;
@@ -2722,6 +2745,174 @@ if(window.ResizeObserver) new ResizeObserver(fitHeader).observe(document.querySe
 applyStatic(); heroLoc();
 renderChips();
 fitHeader();
+
+/* ============================================================
+   SNOW — falls until SNOW_END (Tbilisi date), then switches itself off.
+   "Reduce motion" stops the falling and leaves the snow lying still.
+   ============================================================ */
+const SNOW_END = "2027-01-31";   // last day with snow
+const snowRoot = document.documentElement;
+let snowCv = null, snowRaf = 0, snowLast = 0, snowScan = 0, snowDepth = .35, snowTint = "";
+let snowW = 0, snowH = 0, snowLines = [], snowTop = 0, snowArt = [], flakes = [];
+const newFlake = anywhere => {
+  const z = Math.random();   // 0 = far: small and slow, 1 = near: big, soft and fast
+  return {x:Math.random() * snowW, y:anywhere ? Math.random() * snowH : -10, z, r:1 + z * z * 2.6, v:20 + z * 34,
+    sway:Math.random() * 6.3, lands:Math.random() < .6, skip:Math.random(), rest:0};
+};
+function snowSize(){
+  if(!snowCv) return;
+  const d = Math.min(2, devicePixelRatio || 1);
+  snowW = innerWidth; snowH = innerHeight;
+  snowCv.width = snowW * d; snowCv.height = snowH * d;
+  snowCv.getContext("2d").setTransform(d, 0, 0, d, 0, 0);
+  const n = Math.round(Math.min(90, 26 + snowW / 22));
+  flakes = flakes.filter(f => !f.puff).slice(0, n); while(flakes.length < n) flakes.push(newFlake(true));
+  snowScan = 0;
+}
+// once a second: where the lines are now, and the flake colour for this theme
+function snowLook(){
+  const view = document.getElementById(current), nr = navEl.getBoundingClientRect();
+  snowTop = view.scrollTop;
+  snowLines = [...view.querySelectorAll(".row,.evrow,.cev")].map(e => e.getBoundingClientRect())
+    .filter(r => r.bottom > 0 && r.bottom < nr.top).map(r => ({y:r.bottom - 1, l:r.left, r:r.right, scrolls:true}));
+  if(nr.top < snowH) snowLines.push({y:nr.top, l:nr.left + 26, r:nr.right - 26});
+  const tint = getComputedStyle(snowRoot).getPropertyValue("--flake").trim();
+  if(tint === snowTint) return;
+  snowTint = tint;
+  snowArt = [0, .55, .85].map(soft => {   // near flakes are out of focus, like the rest of the app
+    const c = document.createElement("canvas"); c.width = c.height = 32;
+    const g = c.getContext("2d"), f = g.createRadialGradient(16, 16, 16 * (1 - soft) * .9, 16, 16, 16);
+    f.addColorStop(0, tint); f.addColorStop(1, tint + "00");
+    g.fillStyle = f; g.fillRect(0, 0, 32, 32); return c;
+  });
+}
+function snowFrame(t){
+  snowRaf = requestAnimationFrame(snowFrame);
+  if(t - snowLast < 30 || navEl.inert) return;   // 30 frames a second is plenty; rest while a card or the menu covers the app
+  const dt = Math.min(.1, (t - snowLast) / 1000), g = snowCv.getContext("2d"); snowLast = t;
+  if(t - snowScan > 1000 || !snowScan){ snowScan = t; snowLook(); }
+  const top = document.getElementById(current).scrollTop, off = snowTop - top;
+  g.clearRect(0, 0, snowW, snowH);
+  flakes = flakes.filter(f => !f.puff || (f.life -= dt) > 0);
+  flakes.forEach((f, i) => {
+    if(f.puff){ f.vy += 160 * dt; f.x += f.vx * dt; f.y += f.vy * dt; }   // brushed off a line
+    else if(f.rest > 0){   // lying on a line: move with the list, then melt
+      f.rest -= dt;
+      if(f.scrolls) f.y += f.at - top, f.at = top;
+      if(f.rest <= 0){ flakes[i] = newFlake(false); return; }
+    }else{
+      const was = f.y;
+      f.y += f.v * dt; f.sway += dt * (.6 + f.z * .5); f.x += Math.sin(f.sway) * 9 * dt;
+      const hit = f.lands && snowLines.find((l, k) => { const y = l.y + (l.scrolls ? off : 0) - f.r;
+        return was < y && f.y >= y && f.x > l.l && f.x < l.r && (!l.scrolls || (f.skip * 7 + k) % 3 < 1); });
+      if(hit){ f.y = hit.y + (hit.scrolls ? off : 0) - f.r * .8; f.rest = 4; f.scrolls = hit.scrolls; f.at = top; }
+      else if(f.y > snowH + 10){ flakes[i] = newFlake(false); return; }
+    }
+    const s = f.r * (f.z > .85 ? 1.7 : f.z > .55 ? 1.35 : 1);
+    g.globalAlpha = (.9 - f.z * .3) * (f.puff ? Math.min(1, f.life * 2.5) : f.rest > 0 ? Math.min(1, f.rest / 1.5) : 1);
+    g.drawImage(snowArt[f.z > .85 ? 2 : f.z > .55 ? 1 : 0], f.x - s, f.y - s, s * 2, s * 2);
+  });
+}
+function snowSync(){
+  const on = tbToday() <= SNOW_END, falls = on && !calm();
+  snowRoot.classList.toggle("snow", on);
+  if(on && !falls) snowDepth = 1;
+  snowRoot.style.setProperty("--snow", snowDepth);
+  cancelAnimationFrame(snowRaf); snowRaf = 0;
+  if(!falls){ if(snowCv){ snowCv.remove(); snowCv = null; } return; }
+  if(!snowCv){
+    snowCv = document.createElement("canvas"); snowCv.id = "snow"; snowCv.setAttribute("aria-hidden", "true");
+    document.body.appendChild(snowCv); snowSize();
+  }
+  snowRaf = requestAnimationFrame(snowFrame);
+}
+addEventListener("resize", snowSize);
+document.addEventListener("visibilitychange", () => { if(!document.hidden) snowSync(); });
+const snowGrow = setInterval(() => {   // the drifts reach full height after about half a minute
+  if(document.hidden) return;
+  snowDepth = Math.min(1, snowDepth + .05); snowRoot.style.setProperty("--snow", snowDepth.toFixed(2));
+  if(snowDepth >= 1) clearInterval(snowGrow);
+}, 2000);
+snowSync();
+
+/* Wipe the snow off a line: a sideways finger swipe, or the mouse passing over it.
+   Up-and-down swipes still just scroll. A cleaned line stays clean for a minute, then snows over again. */
+const WIPE_CLEAN = 60, WIPE_BACK = 30;   // seconds
+const DRIFT_W = {a:190, b:110, c:250};   // drift drawings, as placed by the CSS: [drawing, position 0–1]
+const DRIFT_ROW = {0:[["a",0],["b",.82]], 2:[["c",1]], 3:[["b",.22]]};
+const wipes = new Map();   // line key → {cuts:[[from,to]…], t}
+const wipeKey = el => {
+  if(el === navEl) return "nav";
+  if(el.classList.contains("search")) return "search";
+  const kin = [...el.parentNode.children].filter(k => k.className.split(" ")[0] === el.className.split(" ")[0]);
+  return el.parentNode.id + "/" + (el.dataset.id || el.className.split(" ")[0] + kin.indexOf(el));
+};
+// where snow lies on this element: its line's height on screen, left edge, and the stretches with snow
+function snowOn(el){
+  const r = el.getBoundingClientRect(), row = el.matches(".row,.evrow");
+  const pad = el === navEl ? 30 : el.classList.contains("search") ? 22 : 0, w = r.width - pad * 2;
+  const set = row ? DRIFT_ROW[[...el.parentNode.children].filter(k => k.tagName === el.tagName).indexOf(el) % 5] || []
+    : el === navEl ? [["c",.08],["b",.88]] : pad ? [["a",.92]] : [["b",.97]];
+  return {y:row ? r.bottom : r.top, x:r.left + pad, parts:set.map(([k, p]) => [(w - DRIFT_W[k]) * p, (w - DRIFT_W[k]) * p + DRIFT_W[k]])};
+}
+function wipePaint(el, w){
+  const a = Math.max(0, Math.min(1, ((performance.now() - w.t) / 1000 - WIPE_CLEAN) / WIPE_BACK)), gone = `rgba(0,0,0,${a.toFixed(2)})`;
+  el.style.setProperty("--wipe", "linear-gradient(90deg,#000 0," + w.cuts.map(([p, q]) => `#000 ${p}px,${gone} ${p + 8}px,${gone} ${q - 8}px,#000 ${q}px`).join(",") + ",#000 100%)");
+}
+const wipeLines = () => [document.querySelector(".search"), navEl, ...document.getElementById(current).querySelectorAll(".row,.evrow,.evgroup,.cwd,.cdh")];
+// lists are redrawn every minute: put the clean patches back, and let old ones snow over
+function wipeAll(){
+  if(!wipes.size) return;
+  wipes.forEach((w, k) => { if(performance.now() - w.t > (WIPE_CLEAN + WIPE_BACK) * 1000) wipes.delete(k); });
+  wipeLines().forEach(el => { const w = wipes.get(wipeKey(el)); if(w) wipePaint(el, w); else el.style.removeProperty("--wipe"); });
+}
+setInterval(wipeAll, 1000);
+["rows","fave-rows","ev-rows"].forEach(id => new MutationObserver(wipeAll).observe(document.getElementById(id), {childList:true}));
+
+function wipeAt(from, to, size, target){
+  if(!snowRoot.classList.contains("snow") || navEl.inert || document.querySelector(".row.lift")) return;
+  const bar = target && target.closest && target.closest("header,nav");
+  const x1 = Math.min(from.x, to.x) - size, x2 = Math.max(from.x, to.x) + size;
+  const y1 = Math.min(from.y, to.y) - size, y2 = Math.max(from.y, to.y) + size;
+  wipeLines().forEach(el => {
+    if(bar ? !(bar === el || bar.contains(el)) : el.classList.contains("search")) return;   // not the list behind the glass
+    const s = snowOn(el);
+    if(s.y < y1 || s.y - 9 > y2) return;
+    const hits = s.parts.map(([p, q]) => [Math.max(p, x1 - s.x), Math.min(q, x2 - s.x)]).filter(([p, q]) => q - p > 4);
+    if(!hits.length) return;
+    const k = wipeKey(el), w = wipes.get(k) || {cuts:[], t:0};
+    const fresh = hits.filter(([p, q]) => !w.cuts.some(([a, b]) => a <= p + 4 && b >= q - 4));
+    if(w.t && performance.now() - w.t > WIPE_CLEAN * 1000) w.cuts = [];   // it was snowing over again: start a new patch
+    w.t = performance.now();
+    w.cuts = [...w.cuts, [x1 - s.x, x2 - s.x]].sort((a, b) => a[0] - b[0]).reduce((out, c) => {   // join patches that touch
+      const last = out[out.length - 1];
+      if(last && c[0] <= last[1]) last[1] = Math.max(last[1], c[1]); else out.push([...c]);
+      return out;
+    }, []);
+    wipes.set(k, w); wipePaint(el, w);
+    if(!snowCv) return;
+    const dir = Math.sign(to.x - from.x);
+    fresh.forEach(([p, q]) => { for(let i = 0; i < Math.min(8, 2 + (q - p) / 10) && flakes.length < 240; i++) flakes.push({puff:true, life:.5 + Math.random() * .5,
+      x:s.x + p + Math.random() * (q - p), y:s.y - 2 - Math.random() * 5, z:Math.random() * .8, r:1 + Math.random() * 1.6, rest:0,
+      vx:dir * (20 + Math.random() * 70) + (Math.random() - .5) * 30, vy:-20 - Math.random() * 45}); });
+  });
+}
+let wipeTouch = null, wipeMouse = null;
+addEventListener("touchstart", e => { const t = e.touches[0]; wipeTouch = e.touches.length === 1 ? {x:t.clientX, y:t.clientY, on:null} : null; }, {passive:true});
+addEventListener("touchmove", e => {
+  if(!wipeTouch) return;
+  const t = e.touches[0], to = {x:t.clientX, y:t.clientY}, dx = Math.abs(to.x - wipeTouch.x), dy = Math.abs(to.y - wipeTouch.y);
+  if(wipeTouch.on === null){ if(dx + dy < 8) return; wipeTouch.on = dx > dy * 1.2; }   // sideways = wipe, up or down = scroll
+  if(!wipeTouch.on) return;
+  wipeAt(wipeTouch, to, 16, e.target); wipeTouch.x = to.x; wipeTouch.y = to.y;
+}, {passive:true});
+addEventListener("pointermove", e => {
+  if(e.pointerType !== "mouse") return;
+  const to = {x:e.clientX, y:e.clientY};
+  if(wipeMouse) wipeAt(wipeMouse, to, 9, e.target);
+  wipeMouse = to;
+}, {passive:true});
+document.addEventListener("mouseleave", () => { wipeMouse = null; });
 
 // Loading screen: once the shop list is drawn, snap the logo sharp and fade out.
 // Shown at least 0.6 s from launch so it doesn't flicker; never longer than 8 s.
