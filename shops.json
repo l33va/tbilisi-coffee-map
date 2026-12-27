@@ -1408,7 +1408,17 @@
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/shukura-coffee",
       "place_id": "ChIJ57yQL_FzREARq2OXWvTVZR0",
       "note": "All-day café with a big coffee menu, a full kitchen and a year-round terrace. Popular for working and long breakfasts.",
-      "note_ka": "მთელი დღის კაფე დიდი ყავის მენიუთი, სრული სამზარეულოთი და მთელი წლის ტერასით. პოპულარულია სამუშაოდ და ხანგრძლივი საუზმისთვის."
+      "note_ka": "მთელი დღის კაფე დიდი ყავის მენიუთი, სრული სამზარეულოთი და მთელი წლის ტერასით. პოპულარულია სამუშაოდ და ხანგრძლივი საუზმისთვის.",
+      "photos": [
+        {
+          "src": "photos/shukura-1.webp",
+          "alt": "Front window with the red neon Shukura sign"
+        },
+        {
+          "src": "photos/shukura-2.webp",
+          "alt": "Syrniki with berries and a cup of black coffee"
+        }
+      ]
     },
     {
       "id": "minimalist",
@@ -2214,7 +2224,21 @@
       "instagram": "coffee22.tbilisi",
       "place_id": "ChIJI82m9a4NREARq014nFAQn2U",
       "note": "Cosy café on busy Atoneli St, open till 22:00. V60 and iced drip, plus a full food menu from breakfast to dinner.",
-      "note_ka": "მყუდრო კაფე ხმაურიან ატონელის ქუჩაზე, ღიაა 22:00-მდე. V60 და ცივი დრიპი, ასევე სრული მენიუ საუზმიდან ვახშმამდე."
+      "note_ka": "მყუდრო კაფე ხმაურიან ატონელის ქუჩაზე, ღიაა 22:00-მდე. V60 და ცივი დრიპი, ასევე სრული მენიუ საუზმიდან ვახშმამდე.",
+      "photos": [
+        {
+          "src": "photos/coffee22-1.webp",
+          "alt": "Drink being poured at a green table outside"
+        },
+        {
+          "src": "photos/coffee22-2.webp",
+          "alt": "Coffee poured over orange juice on a wooden table outside"
+        },
+        {
+          "src": "photos/coffee22-3.webp",
+          "alt": "Takeaway cups and a box carried out of the door"
+        }
+      ]
     },
     {
       "id": "hats-and-coffee",
@@ -2482,7 +2506,17 @@
       "instagram": "pitna.coffee",
       "place_id": "ChIJPWKrOrQNREARAXajyh8J7rg",
       "note": "Small, cosy matcha and coffee house on Barnov St. Known for flavoured matcha lattes like lavender and strawberry; hand brew too. Few seats, good for a cup to go.",
-      "note_ka": "პატარა, მყუდრო მაჩისა და ყავის სახლი ბარნოვის ქუჩაზე. ცნობილია არომატიზებული მაჩა ლატეებით, მაგალითად ლავანდით და მარწყვით; აქვს ფილტრიც. ადგილი ცოტაა, კარგია წასაღებად."
+      "note_ka": "პატარა, მყუდრო მაჩისა და ყავის სახლი ბარნოვის ქუჩაზე. ცნობილია არომატიზებული მაჩა ლატეებით, მაგალითად ლავანდით და მარწყვით; აქვს ფილტრიც. ადგილი ცოტაა, კარგია წასაღებად.",
+      "photos": [
+        {
+          "src": "photos/pitna-1.webp",
+          "alt": "Green-panelled bar with two baristas"
+        },
+        {
+          "src": "photos/pitna-2.webp",
+          "alt": "Barista pouring a drink at the bar"
+        }
+      ]
     },
     {
       "id": "21pm",
@@ -2670,7 +2704,25 @@
       "instagram": "krab.coffee",
       "place_id": "ChIJ7QWeZDUNREARVP_3MxGojeY",
       "note": "Small specialty café on a quiet Sololaki side street, with breakfast and a few outdoor seats. Open 8:00–20:00 every day.",
-      "note_ka": "პატარა სპეშელთი კაფე სოლოლაკის მყუდრო ქუჩაზე, საუზმით და რამდენიმე გარე მაგიდით. ღიაა ყოველდღე 8:00–20:00."
+      "note_ka": "პატარა სპეშელთი კაფე სოლოლაკის მყუდრო ქუჩაზე, საუზმით და რამდენიმე გარე მაგიდით. ღიაა ყოველდღე 8:00–20:00.",
+      "photos": [
+        {
+          "src": "photos/krab-1.webp",
+          "alt": "White street sign with KRAB in Georgian"
+        },
+        {
+          "src": "photos/krab-2.webp",
+          "alt": "Barista handing over a cup at the bar"
+        },
+        {
+          "src": "photos/krab-3.webp",
+          "alt": "Barista pouring coffee in front of the shelves"
+        },
+        {
+          "src": "photos/krab-4.webp",
+          "alt": "Pancakes, croissant and waffles on a tiled table"
+        }
+      ]
     },
     {
       "id": "the-little",
@@ -2714,7 +2766,21 @@
           10,
           14
         ]
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/the-little-1.webp",
+          "alt": "Window seats and a wall of coffee bags"
+        },
+        {
+          "src": "photos/the-little-2.webp",
+          "alt": "Front window, with a person holding bags of coffee"
+        },
+        {
+          "src": "photos/the-little-3.webp",
+          "alt": "Front window with The Little sign"
+        }
+      ]
     },
     {
       "id": "slow-chugureti",
@@ -2906,7 +2972,21 @@
       "instagram": "dayoff.geo",
       "place_id": "ChIJ05kFXS8NREARer4jsab6FzU",
       "note": "Brunch café in Vake known for its signature -86 dirty coffee. Open till 22:00 every day.",
-      "note_ka": "საუზმის კაფე ვაკეში, ცნობილი თავისი -86 დერთი ყავით. ღიაა ყოველდღე 22:00-მდე."
+      "note_ka": "საუზმის კაფე ვაკეში, ცნობილი თავისი -86 დერთი ყავით. ღიაა ყოველდღე 22:00-მდე.",
+      "photos": [
+        {
+          "src": "photos/day-off-1.webp",
+          "alt": "Entrance with a giant paper cup and a garland"
+        },
+        {
+          "src": "photos/day-off-2.webp",
+          "alt": "Lit day off. sign outside"
+        },
+        {
+          "src": "photos/day-off-3.webp",
+          "alt": "Tray with a cappuccino and a slice of cake"
+        }
+      ]
     },
     {
       "id": "coffee-place",
@@ -2945,7 +3025,21 @@
       "instagram": "coffeeplace_tbilisi",
       "place_id": "ChIJUYMkXeINREARzNK3sV12dhc",
       "note": "Cosy café in an old Sololaki building with vintage furniture, V60 and AeroPress, and plant-based milk only.",
-      "note_ka": "მყუდრო კაფე სოლოლაკის ძველ შენობაში ვინტაჟური ავეჯით, V60-ით და AeroPress-ით. მხოლოდ მცენარეული რძე."
+      "note_ka": "მყუდრო კაფე სოლოლაკის ძველ შენობაში ვინტაჟური ავეჯით, V60-ით და AeroPress-ით. მხოლოდ მცენარეული რძე.",
+      "photos": [
+        {
+          "src": "photos/coffee-place-1.webp",
+          "alt": "Filter coffee poured into a cup"
+        },
+        {
+          "src": "photos/coffee-place-2.webp",
+          "alt": "Pies and scones in the display case"
+        },
+        {
+          "src": "photos/coffee-place-3.webp",
+          "alt": "V60 brewing on a scale"
+        }
+      ]
     },
     {
       "id": "minda",
@@ -3037,7 +3131,21 @@
           9,
           13
         ]
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/coffee-line-1.webp",
+          "alt": "Guests on the terrace under a big umbrella"
+        },
+        {
+          "src": "photos/coffee-line-2.webp",
+          "alt": "Courtyard table with guests and a green hedge"
+        },
+        {
+          "src": "photos/coffee-line-3.webp",
+          "alt": "Takeaway breakfast bowls on a green table"
+        }
+      ]
     },
     {
       "id": "grind",
@@ -3071,6 +3179,20 @@
       "laptop": true,
       "roaster": [
         "Coffee LAB"
+      ],
+      "photos": [
+        {
+          "src": "photos/grind-1.webp",
+          "alt": "Espresso running into a GRIND paper cup"
+        },
+        {
+          "src": "photos/grind-2.webp",
+          "alt": "Hand holding a GRIND takeaway cup"
+        },
+        {
+          "src": "photos/grind-3.webp",
+          "alt": "Person working over a tray of coffee"
+        }
       ]
     },
     {
@@ -3170,7 +3292,25 @@
         "espresso": 7,
         "cappuccino": 8,
         "batch": 8
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/they-said-books-1.webp",
+          "alt": "Blue and white tiled table with two posters above"
+        },
+        {
+          "src": "photos/they-said-books-2.webp",
+          "alt": "Green bench and chairs on the pavement"
+        },
+        {
+          "src": "photos/they-said-books-3.webp",
+          "alt": "Books and a green coffee cup on a tiled table"
+        },
+        {
+          "src": "photos/they-said-books-4.webp",
+          "alt": "Slice of cheesecake with three spoons"
+        }
+      ]
     },
     {
       "id": "kartli-joys-napareuli",
@@ -3414,7 +3554,21 @@
         ],
         "cappuccino": 10,
         "batch": 10
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/fika-1.webp",
+          "alt": "Dining room with a big red Dala horse on the wall"
+        },
+        {
+          "src": "photos/fika-2.webp",
+          "alt": "Team of four behind the blue bar"
+        },
+        {
+          "src": "photos/fika-3.webp",
+          "alt": "Saffron buns on a cake stand"
+        }
+      ]
     },
     {
       "id": "dodonut",
@@ -3614,7 +3768,21 @@
         "espresso": 7,
         "cappuccino": 11,
         "batch": 8
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/hurma-1.webp",
+          "alt": "Terrace seen through the plants"
+        },
+        {
+          "src": "photos/hurma-2.webp",
+          "alt": "Guests at tables by the window"
+        },
+        {
+          "src": "photos/hurma-3.webp",
+          "alt": "Meatballs with mash and peas on a metal table"
+        }
+      ]
     },
     {
       "id": "kanary",
@@ -3644,7 +3812,21 @@
       "instagram": "kanarycoffee",
       "place_id": "ChIJ1UT6q5xzREARQ_Fer2MIBlI",
       "note": "Small specialty coffee bar in Vake with a rotating choice of beans, decaf and seasonal pastries.",
-      "note_ka": "პატარა სპეშელთი ყავის ბარი ვაკეში, მარცვლის ცვალებადი არჩევანით, დეკაფით და სეზონური ნამცხვრებით."
+      "note_ka": "პატარა სპეშელთი ყავის ბარი ვაკეში, მარცვლის ცვალებადი არჩევანით, დეკაფით და სეზონური ნამცხვრებით.",
+      "photos": [
+        {
+          "src": "photos/kanary-1.webp",
+          "alt": "Yellow entrance with a person sweeping outside"
+        },
+        {
+          "src": "photos/kanary-2.webp",
+          "alt": "Person standing under the Kanary awning"
+        },
+        {
+          "src": "photos/kanary-3.webp",
+          "alt": "Red iced drink held up at the yellow door"
+        }
+      ]
     },
     {
       "id": "baho",
