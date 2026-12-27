@@ -4608,7 +4608,45 @@
       "instagram": "ayanomacoffee",
       "place_id": "ChIJg6VpFlINREARww3Zk_7rxmk",
       "note": "Japanese-run coffee shop on Rustaveli with two rooms, one light and one in the style of an old Tokyo kissaten.",
-      "note_ka": "იაპონელების მიერ მართული ყავის მაღაზია რუსთაველზე, ორი ოთახით: ერთი ნათელი, მეორე ძველი ტოკიოს კისატენის სტილში."
+      "note_ka": "იაპონელების მიერ მართული ყავის მაღაზია რუსთაველზე, ორი ოთახით: ერთი ნათელი, მეორე ძველი ტოკიოს კისატენის სტილში.",
+      "photos": [
+        {
+          "src": "photos/ayanoma-1.webp",
+          "alt": "Kissaten room with a stained-glass lamp and a long bar"
+        },
+        {
+          "src": "photos/ayanoma-2.webp",
+          "alt": "Barista brewing with a siphon at the bar"
+        },
+        {
+          "src": "photos/ayanoma-3.webp",
+          "alt": "Bright gallery room with a tall lit shelf"
+        },
+        {
+          "src": "photos/ayanoma-4.webp",
+          "alt": "Iced black coffee in a stemmed glass"
+        },
+        {
+          "src": "photos/ayanoma-5.webp",
+          "alt": "Guest with a laptop at the window counter"
+        },
+        {
+          "src": "photos/ayanoma-6.webp",
+          "alt": "Cheesecake and black coffee on a wooden table"
+        },
+        {
+          "src": "photos/ayanoma-7.webp",
+          "alt": "Red chairs and plants in the kissaten room"
+        },
+        {
+          "src": "photos/ayanoma-8.webp",
+          "alt": "Green tea poured into a flowered cup"
+        },
+        {
+          "src": "photos/ayanoma-9.webp",
+          "alt": "Green soda with ice next to a plant"
+        }
+      ]
     },
     {
       "id": "brio",
