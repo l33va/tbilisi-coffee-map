@@ -528,6 +528,8 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .gshare:active{transform:scale(.92)}
 .gshare{transition:transform .12s ease}
 @media (prefers-reduced-motion:reduce){.gsmenu,.gsmenu button,.gsmenu.out{animation:none}.gshare,.gshare svg path:first-child{transition:none}}
+@media (prefers-reduced-motion:reduce){.gstain.land{animation:none}}
+html.calm .gstain.land{animation:none}
 .gsmenu button+button{border-top:1px solid var(--g-line)}
 .gsmenu b{display:block;font-family:var(--display);font-weight:400;font-size:17px;line-height:1.1;text-transform:uppercase}
 .gsmenu span{display:block;margin-top:4px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
@@ -544,6 +546,38 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
 .gsaved svg{width:16px;height:16px;color:var(--fg);flex:none}
 .gsaved[aria-pressed="true"] svg{color:var(--red)}
 .gsaved:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+/* ---------- Been here: a coffee cup stain on every shop you've visited ---------- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.stain{display:block;overflow:visible;fill:currentColor;fill-rule:evenodd;stroke:currentColor;stroke-width:0;stroke-linejoin:round}
+.gmarks{position:relative;display:flex;flex-wrap:wrap;gap:0 24px}
+.gmarks .gsaved,.sheet .gbeen{white-space:nowrap}
+.gbeen svg.stain{width:18px;height:18px;stroke-width:7}
+.gbeen[aria-pressed="true"] svg{color:var(--fg)}
+.gbeen[aria-pressed="false"] svg{color:var(--dim)}
+.gstain{position:absolute;right:0;bottom:36px;width:158px;height:158px;color:var(--fg);opacity:.85;pointer-events:none}
+.gstain.land{animation:stainLand .42s cubic-bezier(.16,1,.3,1) both}
+@keyframes stainLand{from{opacity:0;transform:scale(1.35);filter:blur(10px)}to{opacity:.85;transform:none;filter:none}}
+.row .ix.been{position:relative;color:var(--fg)}
+.row.shut .ix.been{color:var(--mute)}.row.soon .ix.been{color:var(--red)}.row.new .ix.been{color:var(--nb-ink)}
+.ix.been .stain{position:absolute;left:-10px;top:-2px;width:34px;height:34px;stroke-width:3;pointer-events:none}
+.pstain{position:absolute;left:-9px;top:-9px;width:34px;height:34px;color:var(--fg);pointer-events:none}
+.pstain .stain{width:100%;height:100%;stroke-width:4}
+.pstain.shut{color:var(--shut)}
+.pstain ~ .plab{left:29px}
+.fseg{display:flex;gap:22px;padding:10px 0 0}
+.fseg button{min-height:40px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.fseg button span{display:block;padding-bottom:4px;border-bottom:2px solid transparent}
+.fseg button[aria-pressed="true"]{color:var(--fg)}
+.fseg button[aria-pressed="true"] span{border-color:var(--fg)}
+.fseg button:focus-visible,.bdot:focus-visible{outline:2px solid var(--fg);outline-offset:1px}
+.barea{padding:14px 0 10px;border-bottom:1px solid var(--line)}
+.barea h2{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-family:var(--display);font-weight:400;font-size:19px;line-height:1.1;text-transform:uppercase}
+.barea h2 span{flex:none;font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--dim)}
+.bdots{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));margin:6px -5px 0}
+.bdot{height:40px;display:grid;place-items:center;color:var(--fg)}
+.bdot svg{width:30px;height:30px}
+.bdot .stain{stroke-width:3}
+.bdot .todo{color:var(--hair)}
 .gbig{display:block;margin-top:4px;font-family:var(--display);font-weight:400;font-size:54px;line-height:.95;text-transform:uppercase}
 .glab{display:block;margin-top:4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 .gloc{margin-top:8px;font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--fg);border-bottom:1px solid var(--hair);padding:6px 0 3px;text-align:left}
@@ -779,11 +813,12 @@ html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(-
     <div id="rows"></div>
   </section>
   <section class="view" id="faves" aria-label="Favourites">
+    <div class="fseg" id="fave-seg" role="group" aria-label="Saved or been" data-ta="faveseg"></div>
     <div class="hero">
       <svg viewBox="0 0 390 210" role="img" aria-label="Saved shops" data-ta="favearia" id="fave-hero">
         <text class="fn" x="14" y="150" font-family="'Archivo Black','Georgian Display',sans-serif" font-size="190" style="fill:var(--fg)" opacity=".28" filter="url(#diffuse)" letter-spacing="-8"></text>
         <text class="fn" x="14" y="150" font-family="'Archivo Black','Georgian Display',sans-serif" font-size="190" style="fill:var(--fg)" opacity=".55" filter="url(#soft)" letter-spacing="-8"></text>
-        <text x="18" y="198" font-family="'Archivo Black','Georgian Display',sans-serif" font-size="46" style="fill:var(--fg)" letter-spacing="-1" data-t="favtitle">FAVOURITES</text>
+        <text x="18" y="198" font-family="'Archivo Black','Georgian Display',sans-serif" font-size="46" style="fill:var(--fg)" letter-spacing="-1" id="fave-title">FAVOURITES</text>
       </svg>
       <button class="share-btn" type="button" id="fave-share" aria-label="Share favourites as a picture" data-ta="share" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
     </div>
@@ -863,12 +898,13 @@ html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(-
           <b style="filter:blur(2.4px);opacity:.6" data-t="blur">Blurred</b><span data-t="blurd">Closed or far away</span>
           <b style="color:var(--red);filter:blur(1.2px)" data-t="red">Red</b><span data-t="redd">Closing in 45 minutes or less</span>
           <b style="color:var(--gold)" data-t="gold">Gold</b><span data-t="goldd">Your favourite, on the map</span>
+          <b data-t="stain">Cup stain</b><span data-t="staind">You've been there</span>
           <b class="gradtext" data-t="blue">Aqua</b><span data-t="blued">New in the last 14 days</span>
           <b style="color:var(--brew)">E V B A C</b><span data-t="brewd">How a shop brews: espresso, V60, batch brew, AeroPress, Chemex</span>
         </div>
       </div>
-      <div class="about-sec"><div class="lab" style="margin-top:0" data-t="privh">Privacy</div><p data-t="priv">We count visits anonymously with GoatCounter. No cookies, no accounts, nothing personal. Your favourites stay on your phone. <a href="privacy.html">Privacy policy</a></p></div>
-      <div class="about-sec"><div class="lab" style="margin-top:0" data-t="datah">Data and credits</div><p id="about-data"></p></div>
+      <div class="about-sec"><div class="lab" style="margin-top:0" data-t="privh">Privacy</div><p data-t="priv">We count visits anonymously with GoatCounter. No cookies, no accounts, nothing personal. Your favourites and the shops you've been to stay on your phone. <a href="privacy.html">Privacy policy</a></p></div>
+      <div class="about-sec"><div class="lab" style="margin-top:0" data-t="datah">Data and credits</div><p id="about-data"></p><p data-t="stainc" style="margin-top:8px">Cup stains by <a href="https://www.vector4free.com" target="_blank" rel="noopener">Vector4Free</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, slightly changed.</p></div>
       <div class="about-sec"><div class="lab" style="margin-top:0" data-t="touchh">Get in touch</div><p><span data-t="touch">Made in Tbilisi by Levan Bezarashvili. Write to</span><a id="about-mail" href="mailto:bezarashwili@gmail.com">bezarashwili@gmail.com</a></p></div>
     </div>
   </section>
@@ -909,6 +945,7 @@ html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(-
 <svg class="grain" aria-hidden="true"><rect width="100%" height="100%" filter="url(#grainf)"/></svg>
 
 <script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/stains/stains.js"></script>
 <script>
 /* ============================================================
    SHOP DATA lives in shops.json — edit that file, not this one.
@@ -932,6 +969,8 @@ const store = {
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
 const favs = new Set(store.get("cm-favs", []));
+const been = store.get("cm-been", {}) || {};   // shops you've been to: {id: "YYYY-MM-DD", the day it was marked}
+let faveView = store.get("cm-faves-view", "saved") === "been" ? "been" : "saved";
 const prefs = Object.assign({brew:[], hideClosed:false, laptop:false, early:false, theme:"auto"}, store.get("cm-prefs", {}));
 if(!["auto","light","dark"].includes(prefs.theme)) prefs.theme = "auto";
 if(window.matchMedia) matchMedia("(prefers-color-scheme: light)").addEventListener("change", () => { if(prefs.theme === "auto") cmApplyTheme("auto"); });
@@ -947,7 +986,7 @@ const tr = (en, ka) => lang === "ka" ? ka : en;
 const KA = {
   mshare:"აპის გაზიარება", mshared:"QR კოდი და ბმული მეგობრებისთვის", hshare:"გაუზიარე აპი", sharebtn:"ბმულის გაზიარება",
   sharep:"დაეხმარე მეგობრებს თბილისში კარგი ყავის პოვნაში. დაუმიზნონ კამერა კოდს, ან გაუგზავნე ბმული.",
-  brand:"თბილისის<br>ყავის რუკა", opennow:"ახლა ღიაა", favtitle:"რჩეულები",
+  brand:"თბილისის<br>ყავის რუკა", opennow:"ახლა ღიაა", 
   seg1:"შემოთავაზება", seg2:"კაფეებისთვის", seg3:"შესახებ",
   hsug:"შემოგვთავაზე კაფე", leadsug:"იცი ადგილი, რომელიც აქ არ არის, ან რამე არასწორადაა მითითებული? მოგვწერე.",
   shopname:"კაფის სახელი", areaaddr:"უბანი ან მისამართი", why:"რატომ უნდა დავამატოთ", sendsug:"გაგზავნა",
@@ -959,14 +998,16 @@ const KA = {
   whath:"რას აკეთებს", what:"გაჩვენებს, რომელი სპეშელთი კაფეებია ახლა ღია, რომლებია შენთან ახლოს და როგორ ამზადებენ ყავას. ერთხელ გახსნის შემდეგ ინტერნეტის გარეშეც მუშაობს.",
   readh:"როგორ წავიკითხოთ", sharp:"მკვეთრი", sharpd:"ღიაა და ახლოსაა", blur:"ბუნდოვანი", blurd:"დაკეტილია ან შორსაა",
   brewd:"როგორ ამზადებს კაფე: ესპრესო, V60, ბეჩ ბრიუ, AeroPress, Chemex", red:"წითელი", redd:"იკეტება 45 წუთში ან უფრო ადრე", gold:"ოქროსფერი", goldd:"შენი რჩეული, რუკაზე", blue:"ცისფერი", blued:"ახალი, ბოლო 14 დღეში",
-  privh:"კონფიდენციალურობა", priv:"ვიზიტებს ანონიმურად ვითვლით GoatCounter-ით. არანაირი cookie, ანგარიში ან პირადი მონაცემი. რჩეულები შენს ტელეფონში რჩება. <a href=\"privacy.html\">კონფიდენციალურობის პოლიტიკა</a>",
+  stain:"ლაქა", staind:"აქ უკვე ნამყოფი ხარ",
+  stainc:"ფინჯნის ლაქები: <a href=\"https://www.vector4free.com\" target=\"_blank\" rel=\"noopener\">Vector4Free</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, ოდნავ შეცვლილი.",
+  privh:"კონფიდენციალურობა", priv:"ვიზიტებს ანონიმურად ვითვლით GoatCounter-ით. არანაირი cookie, ანგარიში ან პირადი მონაცემი. რჩეულები და ნამყოფი ადგილები შენს ტელეფონში რჩება. <a href=\"privacy.html\">კონფიდენციალურობის პოლიტიკა</a>",
   datah:"მონაცემები და კრედიტები", touchh:"დაგვიკავშირდი", touch:"შექმნილია თბილისში, ავტორი ლევან ბეზარაშვილი. მოგვწერე:",
   nlist:"სია", nfaves:"რჩეულები", ncontact:"კონტაქტი", nmap:"რუკა", nevents:"ივენთები", evtitle:"მალე",
   menu:"მენიუ", msugd:"იცი კაფე, რომელიც ჯერ არ გვაქვს?", mshop:"კაფეებისთვის", mshopd:"დაამატე შენი კაფე რუკაზე", maboutd:"როგორ წავიკითხოთ რუკა · კრედიტები"
 };
 const KA_PH = {q:"მოძებნე კაფე, უბანი, ქუჩა", sname:"მაგ. Kokoro Coffee", sarea:"მაგ. ვაკე, ჭავჭავაძის გამზ.", swhy:"კარგი V60, დილით მშვიდია…",
   pname:"შენი კაფის სახელი", paddr:"ქუჩა, ნომერი, უბანი", phours:"ორშ–პარ 08–21, შაბ–კვ 09–20"};
-const KA_ARIA = {qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evfilters:"ივენთების ფილტრები", evview:"ხედი", evlist:"სია", evcal:"კალენდარი", evaria:"რა ხდება კაფეებში მალე",
+const KA_ARIA = {faveseg:"შენახული ან ნამყოფი", qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evfilters:"ივენთების ფილტრები", evview:"ხედი", evlist:"სია", evcal:"კალენდარი", evaria:"რა ხდება კაფეებში მალე",
   share:"რჩეულების გაზიარება სურათად", logo:"ლოგო: ფინჯანი ზემოდან, წითელი ნიშნულით", details:"კაფის დეტალები", photo:"ფოტო", closephoto:"ფოტოს დახურვა"};
 const AREA_KA = {"Avlabari":"ავლაბარი","Bagebi":"ბაგები","Chugureti":"ჩუღურეთი","Dedaena Park":"დედაენის პარკი","Marjanishvili":"მარჯანიშვილი","Mtatsminda":"მთაწმინდა","Ortachala":"ორთაჭალა",
   "Old Tbilisi":"ძველი თბილისი","Rustaveli":"რუსთაველი","Saburtalo":"საბურთალო","Sololaki":"სოლოლაკი","Station Square":"სადგურის მოედანი","Vake":"ვაკე","Vera":"ვერა"};
@@ -1260,7 +1301,7 @@ function renderList(list){
   el.innerHTML = `<div class="legend">${bits.join(" · ")}</div>` +
   list.map((s,i) => `
     <article class="row ${s._f.cls}${isNew(s) ? " new" : ""}" data-id="${esc(s.id)}">
-      <span class="ix">${String(i+1).padStart(2,"0")}</span>
+      ${ixHtml(s.id, i)}
       <div>
         <h2 class="nm" style="--b:${s._f.b}px;--o:${s._f.o}">${isNew(s) ? `<span class="nmt">${esc(s.name)}</span>${newTag()}` : esc(s.name)}</h2>
         <div class="meta">${metaLine(s, now)}</div>
@@ -1271,6 +1312,45 @@ function renderList(list){
     </article>`).join("");
 }
 
+/* ---------- Been here ----------
+   Each shop gets one stain from vendor/stains/stains.js, picked and turned by its id:
+   it looks random, but a shop always keeps the same stain. */
+const stainNo = id => { let n = 2166136261; for(const c of String(id)) n = Math.imul(n ^ c.charCodeAt(0), 16777619); n ^= n >>> 15; n = Math.imul(n, 2246822519); return (n ^ n >>> 13) >>> 0; };
+const stainSvg = (id, cls = "") => { const n = stainNo(id); return `<svg class="stain ${cls}" viewBox="0 0 200 200" aria-hidden="true"><path d="${STAINS[n % STAINS.length]}" transform="rotate(${(n >>> 8) % 24 * 15} 100 100)"/></svg>`; };
+const noStain = '<svg class="todo" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2.4 2.98" aria-hidden="true"><circle cx="16" cy="16" r="13.7"/></svg>';
+const ixHtml = (id, i) => { const n = String(i+1).padStart(2,"0"); return been[id] ? `<span class="ix been">${n}${stainSvg(id)}<span class="vh">${tr("Been here","აქ ვიყავი")}</span></span>` : `<span class="ix">${n}</span>`; };
+const beenDay = d => { const [y, m, day] = String(d).split("-").map(Number); if(!m || !day) return "";
+  const mon = tr(["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], ["იან","თებ","მარ","აპრ","მაი","ივნ","ივლ","აგვ","სექ","ოქტ","ნოე","დეკ"])[m-1];
+  return ` · ${day} ${mon}${String(y) === tbToday().slice(0,4) ? "" : " " + y}`; };
+const beenBtn = id => { const on = !!been[id]; return `<button class="gsaved gbeen" type="button" data-been="${esc(id)}" aria-pressed="${on}">${on ? stainSvg(id) : noStain}<span>${tr("Been here","აქ ვიყავი")}${on ? beenDay(been[id]) : ""}</span></button>`; };
+function toggleBeen(id){
+  if(been[id]) delete been[id]; else been[id] = tbToday();
+  store.set("cm-been", been);
+  render();
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-been]"); if(!b) return;
+  const id = b.dataset.been, box = b.closest(".gmarks");
+  toggleBeen(id);
+  if(box){   // the shop card: the stain lands on the page
+    const old = box.querySelector(".gstain"); if(old) old.remove();
+    b.outerHTML = beenBtn(id);
+    if(been[id]) box.insertAdjacentHTML("beforeend", stainSvg(id, "gstain land"));
+    box.querySelector("[data-been]").focus({preventScroll:true});
+  }else if(sel){ openSheet(sel, false); const n = document.querySelector("#sheet [data-been]"); if(n) n.focus({preventScroll:true}); }
+});
+// every shop by area, biggest area first
+const beenAreas = () => { const by = new Map(); SHOPS.forEach(s => by.set(s.area, [...(by.get(s.area) || []), s]));
+  return [...by].sort((a,b) => b[1].length - a[1].length || a[0].localeCompare(b[0])); };
+function renderBeen(n){
+  document.getElementById("fave-rows").innerHTML = `<div class="legend">${n
+      ? tr("Tap a circle to open the shop","დააჭირე წრეს კაფის გასახსნელად")
+      : tr("Open a shop and tap “Been here” to leave your first stain","გახსენი კაფე და დააჭირე „აქ ვიყავი“-ს, რომ პირველი ლაქა დატოვო")}</div>` +
+    beenAreas().map(([area, list]) => `<section class="barea"><h2>${esc(areaOf({area}))}<span>${list.filter(s => been[s.id]).length} / ${list.length}</span></h2>
+      <div class="bdots">${list.map(s => `<button class="bdot" type="button" data-id="${esc(s.id)}" title="${esc(s.name)}" aria-label="${esc(s.name)}${been[s.id] ? ", " + tr("been here","აქ ვიყავი") : ""}">${been[s.id] ? stainSvg(s.id) : noStain}</button>`).join("")}</div></section>`).join("") +
+    `<p class="foot">${tr("Kept on this phone only.","ინახება მხოლოდ ამ ტელეფონში.")}</p>`;
+}
+
 /* ---------- Favourites ---------- */
 const favBtn = (id, news) => { const on = favs.has(id); return `<button class="fav" type="button" data-fav="${esc(id)}" aria-pressed="${on}" aria-label="${on ? tr("Remove from favourites","რჩეულებიდან წაშლა") : tr("Add to favourites","რჩეულებში დამატება")}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart-${on ? "on" : "off"}"/></svg>${news ? '<i class="evdot" aria-hidden="true"></i>' : ""}</button>`; };
 const faveList = () => { const now = tbilisiNow(), list = SHOPS.filter(s => favs.has(s.id)).map(s => decorate(s, now));
@@ -1278,8 +1358,12 @@ const faveList = () => { const now = tbilisiNow(), list = SHOPS.filter(s => favs
   const pos = new Map([...favs].map((id, i) => [id, i])); return list.sort((a, b) => pos.get(a.id) - pos.get(b.id)); };
 function renderFaves(){
   const now = tbilisiNow();
-  const list = faveList();
-  document.querySelectorAll("#fave-hero .fn").forEach(t => t.textContent = String(list.length).padStart(2,"0"));
+  const list = faveList(), beenN = SHOPS.filter(s => been[s.id]).length, onBeen = faveView === "been";
+  document.getElementById("fave-seg").innerHTML = [["saved", tr("Saved","შენახული"), list.length], ["been", tr("Been","ნამყოფი"), `${beenN} / ${SHOPS.length}`]].map(([k, l, n]) =>
+    `<button type="button" data-faveview="${k}" aria-pressed="${k === faveView}"><span>${l} ${n}</span></button>`).join("");
+  document.getElementById("fave-title").textContent = onBeen ? tr("VISITED","ნამყოფი") : tr("FAVOURITES","რჩეულები");
+  document.querySelectorAll("#fave-hero .fn").forEach(t => t.textContent = String(onBeen ? beenN : list.length).padStart(2,"0"));
+  if(onBeen){ document.getElementById("fave-share").hidden = true; renderBeen(beenN); return; }
   const el = document.getElementById("fave-rows");
   document.getElementById("fave-share").hidden = !list.length;
   if(!list.length){
@@ -1296,7 +1380,7 @@ function renderFaves(){
       ? tr("Your order · hold a shop to move it · ","შენი რიგი · გადასატანად დააჭირე და გეჭიროს · ") + `<button class="sortby" type="button" id="fave-auto">${tr("Open first","ჯერ ღია")}</button>`
       : tr("Open first · hold a shop to move it · tap the heart to remove","ჯერ ღია · გადასატანად დააჭირე და გეჭიროს · წასაშლელად დააჭირე გულს")}</div>` + list.map((s,i) => `
     <article class="row ${s._f.cls}" data-id="${esc(s.id)}">
-      <span class="ix">${String(i+1).padStart(2,"0")}</span>
+      ${ixHtml(s.id, i)}
       <div>
         <h2 class="nm" style="--b:${s._f.b}px;--o:${s._f.o}">${esc(s.name)}</h2>
         <div class="meta">${metaLine(s, now)}${s._d != null ? " · " + fmtDist(s._d) : ""}</div>
@@ -1620,7 +1704,7 @@ function renderMap(list){
   list.forEach(s => {
     const f = s._f;
     const lab = s._st.open && f.b < 1 ? `<span class="plab${f.cls === "soon" ? " soon" : ""}">${esc(s.name)}${f.cls === "soon" ? " · " + tr(`${s._st.closesIn} min`, `${s._st.closesIn} წთ`) : ""}</span>` : "";
-    const icon = L.divIcon({className:"", html:`<div class="pin ${f.cls} ${isNew(s)?"new":""} ${favs.has(s.id)?"starred":""} ${s.id===sel?"sel":""}" style="--b:${f.b}px;--o:${f.o}"></div>${lab}`, iconSize:[16,16], iconAnchor:[8,8]});
+    const icon = L.divIcon({className:"", html:`<div class="pin ${f.cls} ${isNew(s)?"new":""} ${favs.has(s.id)?"starred":""} ${s.id===sel?"sel":""}" style="--b:${f.b}px;--o:${f.o}"></div>${been[s.id] ? `<div class="pstain ${f.cls}">${stainSvg(s.id)}</div>` : ""}${lab}`, iconSize:[16,16], iconAnchor:[8,8]});
     markers[s.id] = L.marker(s.coords, {icon, title:s.name, alt:s.name}).on("click", () => openSheet(s.id)).addTo(layer);
   });
   if(sel && !markers[sel]) closeSheet();
@@ -1658,6 +1742,7 @@ function openSheet(id, pan = true){
     <p class="note">${esc(noteOf(s))}</p>
     ${photosHtml(s)}
     ${tagsHtml(s)}
+    ${beenBtn(s.id)}
     <a class="go" href="https://www.google.com/maps/dir/?api=1&destination=${s.coords[0]},${s.coords[1]}" target="_blank" rel="noopener" data-ev="directions" data-shop="${s.id}">${tr("Directions →","მარშრუტი →")}</a>
     <div class="more"><a href="${googleUrl(s)}" target="_blank" rel="noopener" data-ev="google" data-shop="${s.id}" aria-label="${tr("Google reviews","Google შეფასებები")}">Google ↗</a>${igLink(s)}${deliveryHtml(s)}</div>`;
   document.getElementById("sheet-x").onclick = closeSheet;
@@ -2173,7 +2258,14 @@ async function shareFaves(){
 document.getElementById("fave-rows").addEventListener("click", e => {
   if(e.target.closest("#fave-auto")){ prefs.faveOrder = "open"; store.set("cm-prefs", prefs); renderFaves(); return; }
   if(e.target.closest(".fav") || e.target.closest("a")) return;
-  const c = e.target.closest(".row"); if(c) openGlass(c.dataset.id);
+  const c = e.target.closest(".row,.bdot"); if(c) openGlass(c.dataset.id);
+});
+document.getElementById("fave-seg").addEventListener("click", e => {
+  const b = e.target.closest("[data-faveview]"); if(!b || b.dataset.faveview === faveView) return;
+  faveView = b.dataset.faveview; store.set("cm-faves-view", faveView);
+  renderFaves();
+  document.getElementById("faves").scrollTo({top:0});
+  document.querySelector(`[data-faveview="${faveView}"]`).focus({preventScroll:true});
 });
 document.getElementById("rows").addEventListener("click", e => {
   if(e.target.closest("a") || e.target.closest(".fav")) return;   // links and hearts act on their own
@@ -2237,7 +2329,7 @@ function bindSave(id){
   const b = document.getElementById("gsave"); if(!b) return;
   b.onclick = () => { toggleFav(id); b.outerHTML = saveBtn(id); bindSave(id); document.getElementById("gsave").focus({preventScroll:true}); };
 }
-const saveBtn = id => { const on = favs.has(id); return `<button class="gsaved" id="gsave" type="button" aria-pressed="${on}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart-${on ? "on" : "off"}"/></svg><span>${on ? tr("Saved on this phone","შენახულია ამ ტელეფონში") : tr("Save to favourites","რჩეულებში შენახვა")}</span></button>`; };
+const saveBtn = id => { const on = favs.has(id); return `<button class="gsaved" id="gsave" type="button" aria-pressed="${on}" aria-label="${tr("Save to favourites","რჩეულებში შენახვა")}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart-${on ? "on" : "off"}"/></svg><span>${on ? tr("Saved","შენახულია") : tr("Save","შენახვა")}</span></button>`; };
 /* a price is a number (8) or two sizes ([5, 7], shown as 5/7) */
 const isPrice = v => typeof v === "number" || (Array.isArray(v) && v.length > 0 && v.every(x => typeof x === "number"));
 const fmtPrice = v => (Array.isArray(v) ? v : [v]).map(x => Number.isInteger(x) ? String(x) : x.toFixed(1)).join("/");
@@ -2283,7 +2375,7 @@ function glassHtml(s, i, total, back){
     ${newsHtml(s.id)}
     ${photoList(s).length ? `<div class="fx s4">${photosHtml(s)}</div>` : ""}
     <div style="flex:1;min-height:8px"></div>
-    <span class="fx s5">${saveBtn(s.id)}</span>
+    <div class="fx s5 gmarks">${saveBtn(s.id)}${beenBtn(s.id)}${been[s.id] ? stainSvg(s.id, "gstain") : ""}</div>
     <span class="fx s5" id="gdist">${distHtml(s)}</span>
     <div class="fx s6 gph"><span>${tr("Price · GEL","ფასი · ლარი")}</span>${missing ? `<button class="gtell" id="gtell" type="button">${tr("Know them? Tell us →","იცი ფასები? მოგვწერე →")}</button>` : ""}</div>
     <div class="fx s6 gprices">${priceCell(tr("Espresso","ესპრესო"), pr.espresso)}${priceCell(tr("Cappuccino","კაპუჩინო"), pr.cappuccino)}${priceCell(tr("Batch brew","ბეჩ ბრიუ"), pr.batch)}</div>
@@ -2308,7 +2400,7 @@ function tellUs(id){
 function openGlass(id, src = "faves"){
   if(glassPhase !== "closed") return;
   glassSrc = src;
-  let list = src === "list" ? visible() : src === "events" ? [] : faveList(), i = list.findIndex(x => x.id === id);
+  let list = src === "list" ? visible() : src === "events" ? [] : faveView === "been" ? beenAreas().flatMap(a => a[1]).map(s => decorate(s, tbilisiNow())) : faveList(), i = list.findIndex(x => x.id === id);
   if(i < 0 && (src === "list" || src === "events")){   // opened from a shared link but hidden by a filter: show it anyway
     const sh = SHOPS.find(x => x.id === id); if(!sh) return;
     list = [decorate(sh, tbilisiNow())]; i = 0;
