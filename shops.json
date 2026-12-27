@@ -3080,7 +3080,37 @@
           13
         ],
         "batch": 10
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/minda-1.webp",
+          "alt": "Glass door with the Minda sign and the street reflected in it"
+        },
+        {
+          "src": "photos/minda-2.webp",
+          "alt": "Guest at a table by the wooden front doors"
+        },
+        {
+          "src": "photos/minda-3.webp",
+          "alt": "Guest and barista at the bar"
+        },
+        {
+          "src": "photos/minda-4.webp",
+          "alt": "Breakfast plates and coffee on a wooden table"
+        },
+        {
+          "src": "photos/minda-5.webp",
+          "alt": "Syrniki with grapes and yoghurt"
+        },
+        {
+          "src": "photos/minda-6.webp",
+          "alt": "Eggs Benedict with sauce poured over"
+        },
+        {
+          "src": "photos/minda-7.webp",
+          "alt": "Barista pouring filter coffee into a cup"
+        }
+      ]
     },
     {
       "id": "coffee-line",
