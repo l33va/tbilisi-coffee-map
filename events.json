@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -2084,6 +2084,22 @@
       "text_ka": "Arka საახალწლო ტორტზე წინასწარ შეკვეთებს იღებს. ფასი მითითებული არ არის; ჰკითხეთ DM-ით.",
       "source": "story",
       "until": "2026-12-31"
+    },
+    {
+      "id": "sali-festive-2026-12-27",
+      "kind": "menu",
+      "who": "SALI Coffee & Breakfast",
+      "shops": [
+        "sali"
+      ],
+      "seen": "2026-12-27",
+      "title": "Festive menu",
+      "title_ka": "სადღესასწაულო მენიუ",
+      "where": "30 Anton Katalikosi St",
+      "where_ka": "30 Anton Katalikosi St",
+      "text": "For a limited time: gingerbread latte and toffee nut latte (16 GEL each), spiced apple punch and mulled wine (14 GEL each).",
+      "text_ka": "შეზღუდული დროით: ჯანჯაფილის ლატე და ტოფი-თხილის ლატე (თითო 16 ლარი), ვაშლის პუნში სანელებლებით და ცხელი ღვინო (თითო 14 ლარი).",
+      "source": "story"
     }
   ]
 }
