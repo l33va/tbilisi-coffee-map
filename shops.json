@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "shops": [
     {
       "id": "shavi-original",
@@ -4726,6 +4726,34 @@
           "alt": "A round wooden table with a cappuccino and a French press in a quiet corner"
         }
       ]
+    },
+    {
+      "id": "sali",
+      "added": "2026-12-27",
+      "name": "SALI Coffee & Breakfast",
+      "area": "Old Tbilisi",
+      "address": "30 Anton Katalikosi St",
+      "coords": [
+        41.6932823,
+        44.8055385
+      ],
+      "hours": [
+        "09:00-19:00",
+        "09:00-19:00",
+        "09:00-19:00",
+        "09:00-19:00",
+        "09:00-19:00",
+        "09:00-19:00",
+        "09:00-19:00"
+      ],
+      "brew": [
+        "espresso"
+      ],
+      "score": null,
+      "instagram": "salicoffee.tbilisi",
+      "place_id": "ChIJIV3UXzINREARPu9-0YoWYHQ",
+      "note": "Specialty coffee and breakfast café in the old town, with raf coffee, syrniki and pancakes. Filter coffee, decaf and plant milk too.",
+      "note_ka": "სპეშელთი ყავისა და საუზმის კაფე ძველ ქალაქში: რაფი, სირნიკები და ბლინები. აქვთ ფილტრის ყავა, დეკაფი და მცენარეული რძეც."
     }
   ]
 }
