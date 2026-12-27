@@ -4724,7 +4724,45 @@
       "place_id": "ChIJaw2aGAANREARxMY8EhKut6s",
       "note": "Small specialty coffee bar in Ortachala, with filter coffee and a long list of iced and matcha drinks.",
       "note_ka": "პატარა სპეშელთი ყავის ბარი ორთაჭალაში, ფილტრ ყავით და ცივი და მაჩას სასმელების დიდი არჩევანით.",
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "photos": [
+        {
+          "src": "photos/brio-1.webp",
+          "alt": "Two people on the bench outside the Brio window"
+        },
+        {
+          "src": "photos/brio-2.webp",
+          "alt": "Cappuccino with latte art and a pistachio croissant"
+        },
+        {
+          "src": "photos/brio-3.webp",
+          "alt": "Guest in the open doorway, with the counter and pastries behind the glass"
+        },
+        {
+          "src": "photos/brio-4.webp",
+          "alt": "Smoked salmon croissant on a tray under the Brio sign"
+        },
+        {
+          "src": "photos/brio-5.webp",
+          "alt": "Iced coffee on a table outside"
+        },
+        {
+          "src": "photos/brio-6.webp",
+          "alt": "Matcha latte, chocolate croissant and a sandwich on a wooden table"
+        },
+        {
+          "src": "photos/brio-7.webp",
+          "alt": "Two V60 brewers on scales"
+        },
+        {
+          "src": "photos/brio-8.webp",
+          "alt": "Small coffee on a tray beside a row of pastries"
+        },
+        {
+          "src": "photos/brio-9.webp",
+          "alt": "Coffee topped with whipped cream, a cake under a glass dome behind"
+        }
+      ]
     },
     {
       "id": "bliss-tunes",
