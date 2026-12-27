@@ -516,7 +516,7 @@
         5,
         6
       ],
-      "until": "2027-01-14",
+      "until": "2027-01-03",
       "time": "",
       "tag": "Exhibition",
       "tag_ka": "გამოფენა",
@@ -524,10 +524,10 @@
       "title_ka": "მერაბ აბრამიშვილის გამოფენა",
       "where": "16 Shota Rustaveli Ave",
       "where_ka": "16 Shota Rustaveli Ave",
-      "text": "Works by Georgian artist Merab Abramishvili on the walls at Ayanoma, 15 December to 14 January.",
-      "text_ka": "ქართველი მხატვრის, მერაბ აბრამიშვილის ნამუშევრები აიანომაში, 15 დეკემბრიდან 14 იანვრამდე.",
+      "text": "Works by Georgian artist Merab Abramishvili on the walls at Ayanoma, 15 December to 3 January.",
+      "text_ka": "ქართველი მხატვრის, მერაბ აბრამიშვილის ნამუშევრები აიანომაში, 15 დეკემბრიდან 3 იანვრის ჩათვლით.",
       "source": "post",
-      "url": "https://www.instagram.com/ayanomacoffee/p/Dg8HSW1l_ml/"
+      "url": "https://www.instagram.com/ayanomacoffee/p/DhXbnmuJKIj/"
     },
     {
       "id": "shavi-v60-masterclass-2026-12-18",
@@ -2099,6 +2099,313 @@
       "where_ka": "30 Anton Katalikosi St",
       "text": "For a limited time: gingerbread latte and toffee nut latte (16 GEL each), spiced apple punch and mulled wine (14 GEL each).",
       "text_ka": "შეზღუდული დროით: ჯანჯაფილის ლატე და ტოფი-თხილის ლატე (თითო 16 ლარი), ვაშლის პუნში სანელებლებით და ცხელი ღვინო (თითო 14 ლარი).",
+      "source": "story"
+    },
+    {
+      "id": "okro-new-year-sets-2026-12-31",
+      "kind": "event",
+      "who": "OKRO Coffee Roastery and Bakery",
+      "shops": [
+        "okro"
+      ],
+      "date": "2026-12-31",
+      "days": [
+        3,
+        4
+      ],
+      "until": "2027-01-01",
+      "time": "",
+      "tag": "New Year",
+      "tag_ka": "ახალი წელი",
+      "entry": "80 / 150 GEL",
+      "entry_ka": "80 / 150 ლარი",
+      "title": "New Year's menu at OKRO",
+      "title_ka": "საახალწლო მენიუ OKRO-ში",
+      "where": "12 Iakob Nikoladze St",
+      "where_ka": "12 Iakob Nikoladze St",
+      "text": "Two festive sets by OKRO's chef, on 31 December and 1 January only: a small set for 80 GEL and a full set for 150 GEL, sparkling wine included with each.",
+      "text_ka": "OKRO-ს შეფის ორი სადღესასწაულო სეტი, მხოლოდ 31 დეკემბერს და 1 იანვარს: მცირე 80 ლარად და სრული 150 ლარად, ორივეს ცქრიალა ღვინო მოჰყვება.",
+      "source": "post",
+      "url": "https://www.instagram.com/okroroastery/p/DhaUCJciASd/"
+    },
+    {
+      "id": "minda-new-year-2026-12-27",
+      "kind": "menu",
+      "who": "Minda",
+      "shops": [
+        "minda"
+      ],
+      "seen": "2026-12-27",
+      "title": "New Year's menu",
+      "title_ka": "საახალწლო მენიუ",
+      "where": "10 Aleksandr Pushkin St",
+      "where_ka": "10 Aleksandr Pushkin St",
+      "text": "Caviar toast (32 GEL), Olivier muffins with ham, shrimp or red caviar (25–30), a smoked cheese sandwich (30), mulled wine (16, or 14 alcohol-free), Irish coffee with blackcurrant (20) and Christmas cocoa (16). The winter drinks, among them Tbilisi Loves You and the mandarin matcha, are still on.",
+      "text_ka": "ტოსტი ხიზილალით (32 ლარი), ოლივიეს მაფინები ლორით, კრევეტით ან წითელი ხიზილალით (25–30), სენდვიჩი შებოლილი ყველით (30), ცხელი ღვინო (16, უალკოჰოლო 14), ირლანდიური ყავა შავი მოცხარით (20) და საშობაო კაკაო (16). ზამთრის სასმელებიც ისევ არის, მათ შორის Tbilisi Loves You და მანდარინის მატჩა.",
+      "source": "post",
+      "url": "https://www.instagram.com/minda.cafe/p/DhVRYYPpAKp/"
+    },
+    {
+      "id": "slow-gluhwein-panettone-2026-12-27",
+      "kind": "menu",
+      "who": "Slow",
+      "shops": [
+        "slow-chugureti",
+        "slow-vake"
+      ],
+      "seen": "2026-12-27",
+      "title": "Glühwein and panettone",
+      "title_ka": "ცხელი ღვინო და პანეტონე",
+      "where": "Both locations",
+      "where_ka": "ორივე ფილიალში",
+      "text": "New Glühwein with orange, honey and winter spices, 17 GEL. Also a Christmas panettone with raisins, in limited numbers: pre-order by DM for 30 or 31 December.",
+      "text_ka": "ახალი ცხელი ღვინო ფორთოხლით, თაფლით და ზამთრის სანელებლებით, 17 ლარი. ასევე საშობაო პანეტონე ქიშმიშით, შეზღუდული რაოდენობით: წინასწარი შეკვეთა DM-ით, 30 ან 31 დეკემბრისთვის.",
+      "source": "post",
+      "url": "https://www.instagram.com/slow.tbilisi/p/DhcxC78Hk7-/"
+    },
+    {
+      "id": "no-more-mondays-gluhwein-2026-12-27",
+      "kind": "menu",
+      "who": "No More Mondays",
+      "shops": [
+        "no-more-mondays"
+      ],
+      "seen": "2026-12-27",
+      "title": "Glühwein",
+      "title_ka": "ცხელი ღვინო",
+      "where": "21 Merab Kostava St (1 Vashlovani St)",
+      "where_ka": "21 Merab Kostava St (1 Vashlovani St)",
+      "text": "Mulled wine with spices and plenty of orange peel, from 13 GEL a mug.",
+      "text_ka": "ცხელი ღვინო სანელებლებით და ბევრი ფორთოხლის ცედრით, ჭიქა 13 ლარიდან.",
+      "source": "post",
+      "url": "https://www.instagram.com/nomomocafe/reel/DhX0rF8KmIV/"
+    },
+    {
+      "id": "808-staff-bowls-2026-12-27",
+      "kind": "menu",
+      "who": "808",
+      "shops": [
+        "808"
+      ],
+      "seen": "2026-12-27",
+      "title": "Staff bowls",
+      "title_ka": "გუნდის ბოულები",
+      "where": "23 Merab Kostava St",
+      "where_ka": "23 Merab Kostava St",
+      "text": "The team's own daily lunch is now on the menu, in three bowls: salmon and shrimp, chicken teriyaki, or fully vegan.",
+      "text_ka": "გუნდის ყოველდღიური ლანჩი ახლა მენიუშია, სამი ბოული: ორაგული და კრევეტი, ქათამი ტერიაკი ან სრულად ვეგანური.",
+      "source": "post",
+      "url": "https://www.instagram.com/808.eightoeight/p/DhcV6t7jQgs/"
+    },
+    {
+      "id": "baba-chocolate-box-2026-12-27",
+      "kind": "menu",
+      "who": "Baba Bakery",
+      "shops": [
+        "baba-bakery"
+      ],
+      "seen": "2026-12-27",
+      "title": "Chocolate box and Spanish beans",
+      "title_ka": "შოკოლადის ყუთი და ესპანური ყავა",
+      "where": "4 Ivane Machabeli St",
+      "where_ka": "4 Ivane Machabeli St",
+      "text": "A Tbilisi and Christmas themed box of bonbons, with fillings such as pine ganache, salted caramel and black currant. Also new beans from Spanish roasters, sold by the bag. The Cocoa Special, stollen and Christmas tree croissants were also added this month.",
+      "text_ka": "თბილისისა და შობის თემაზე შექმნილი ბონბონების ყუთი, მათ შორის ფიჭვის განაშით, მარილიანი კარამელით და შავი მოცხარით. ასევე ახალი ყავა ესპანელი როსტერებისგან, შეკვრებით. ამ თვეში დაემატა განსაკუთრებული კაკაო, შტოლენი და ნაძვის ხე-კრუასანებიც.",
+      "source": "post",
+      "url": "https://www.instagram.com/baba_bakery_tbilisi/reel/DhcPAWdTW21/"
+    },
+    {
+      "id": "sash-new-year-salads-2026-12-27",
+      "kind": "menu",
+      "who": "SASH. coffee & more",
+      "shops": [
+        "sash"
+      ],
+      "seen": "2026-12-27",
+      "until": "2026-12-31",
+      "title": "New Year salads with a mini mug",
+      "title_ka": "საახალწლო სალათები მინი ფინჯნით",
+      "where": "8 Bazaleti St",
+      "where_ka": "8 Bazaleti St",
+      "text": "New Year salad orders are open, and each comes with a handmade mini mug for your tree by @ma.ceramic.studio. DM \"salad\" for the menu and prices. Pick up until 31 December, 14:00.",
+      "text_ka": "საახალწლო სალათების შეკვეთა ღიაა და თითოეულს ნაძვის ხისთვის ხელნაკეთი მინი ფინჯანი მოჰყვება @ma.ceramic.studio-სგან. მენიუსა და ფასებისთვის მისწერეთ DM-ით „salad“. გატანა 31 დეკემბრის 14:00-მდე.",
+      "source": "post",
+      "url": "https://www.instagram.com/sash.coffee/reel/Dhae1jDIYbt/"
+    },
+    {
+      "id": "coffee-line-salad-set-2026-12-27",
+      "kind": "menu",
+      "who": "Coffee Line",
+      "shops": [
+        "coffee-line"
+      ],
+      "seen": "2026-12-27",
+      "title": "New Year salad set",
+      "title_ka": "საახალწლო სალათების სეტი",
+      "where": "10 Konstantine Eristavi St",
+      "where_ka": "10 Konstantine Eristavi St",
+      "text": "A set of classic New Year salads. The duck with caramelised pear was also added this week, for a limited time.",
+      "text_ka": "კლასიკური საახალწლო სალათების სეტი. ამ კვირაში დაემატა იხვიც დაკარამელებული მსხლით, შეზღუდული დროით.",
+      "source": "post",
+      "url": "https://www.instagram.com/coffee_line.ge/reel/DhXiWq3swNk/"
+    },
+    {
+      "id": "bliss-pretzel-2026-12-27",
+      "kind": "menu",
+      "who": "Bliss",
+      "shops": [
+        "bliss-tunes",
+        "bliss-corner"
+      ],
+      "seen": "2026-12-27",
+      "title": "German pretzels",
+      "title_ka": "გერმანული ბრეცელი",
+      "where": "8 Mitropan Laghidze St",
+      "where_ka": "8 Mitropan Laghidze St",
+      "text": "Pretzels made to a German recipe, with salt brought from Germany. The Danube Wave and Bee Sting cakes are at both Bliss Tunes and Bliss Corner. Christmas stollen was added earlier this month.",
+      "text_ka": "ბრეცელი გერმანული რეცეპტით და გერმანიიდან ჩამოტანილი მარილით. ნამცხვრები „დუნაის ტალღა“ და „ფუტკრის ნაკბენი“ Bliss Tunes-შიც არის და Bliss Corner-შიც. საშობაო შტოლენი ამ თვის დასაწყისში დაემატა.",
+      "source": "post",
+      "url": "https://www.instagram.com/blisstunes_/p/DhafBHhpY78/"
+    },
+    {
+      "id": "cafe-stories-chicken-2026-12-27",
+      "kind": "menu",
+      "who": "Cafe Stories",
+      "shops": [
+        "cafe-stories"
+      ],
+      "seen": "2026-12-27",
+      "title": "Chicken in garlic cream sauce",
+      "title_ka": "ქათამი ნივრიან ნაღების სოუსში",
+      "where": "14/16 Ilia Chavchavadze Ave",
+      "where_ka": "14/16 Ilia Chavchavadze Ave",
+      "text": "A new dish: chicken fillet in a garlic cream sauce.",
+      "text_ka": "ახალი კერძი: ქათმის ფილე ნივრიან ნაღების სოუსში.",
+      "source": "post",
+      "url": "https://www.instagram.com/cafestories.ge/p/DhX2LASDWpe/"
+    },
+    {
+      "id": "industrial-free-coffee-2026-12-27",
+      "kind": "menu",
+      "who": "Industrial Specialty Coffee",
+      "shops": [
+        "industrial"
+      ],
+      "seen": "2026-12-27",
+      "title": "Free coffee with breakfast",
+      "title_ka": "უფასო ყავა საუზმესთან",
+      "where": "27/29 Ilia Chavchavadze Ave",
+      "where_ka": "27/29 Ilia Chavchavadze Ave",
+      "text": "Order any breakfast and get a small Americano or cappuccino free.",
+      "text_ka": "ნებისმიერ საუზმესთან პატარა ამერიკანო ან კაპუჩინო უფასოა.",
+      "source": "post",
+      "url": "https://www.instagram.com/industrialcoffee.ge/reel/DhZ5zbnACuJ/"
+    },
+    {
+      "id": "shavi-drip-bags-2026-12-27",
+      "kind": "menu",
+      "who": "Shavi Coffee Roasters",
+      "shops": [
+        "shavi-original",
+        "shavi-ninoshvili",
+        "shavi-garage",
+        "shavi-bagebi"
+      ],
+      "seen": "2026-12-27",
+      "title": "Drip bags",
+      "title_ka": "დრიპ-პაკეტები",
+      "where": "All Shavi cafés",
+      "where_ka": "Shavi-ს ყველა კაფეში",
+      "text": "Drip bags are now sold at all Shavi locations. New on filter: a washed Ethiopia Yirgacheffe Chelbesa. The Christmas Blend came out earlier this month.",
+      "text_ka": "დრიპ-პაკეტები უკვე იყიდება Shavi-ს ყველა ფილიალში. ახალი ფილტრ ყავა: გარეცხილი Ethiopia Yirgacheffe Chelbesa. საშობაო ბლენდი ამ თვის დასაწყისში გამოვიდა.",
+      "source": "post",
+      "url": "https://www.instagram.com/shavi.coffee/reel/DhX7jMGAotA/"
+    },
+    {
+      "id": "barr-holiday-cups-2026-12-27",
+      "kind": "menu",
+      "who": "BARR",
+      "shops": [
+        "barr"
+      ],
+      "seen": "2026-12-27",
+      "until": "2027-01-31",
+      "title": "Holiday cups for charity",
+      "title_ka": "სადღესასწაულო ჭიქები ქველმოქმედებისთვის",
+      "where": "64 Ilia Chavchavadze Ave",
+      "where_ka": "64 Ilia Chavchavadze Ave",
+      "text": "Limited-edition holiday cups. Until 31 January, 1 GEL from every large drink goes to First Step Georgia, which supports children with disabilities and their families. The hot dog and Sandough were also new this month.",
+      "text_ka": "სადღესასწაულო ჭიქების შეზღუდული სერია. 31 იანვრამდე ყოველი დიდი სასმელიდან 1 ლარი გადაეცემა First Step Georgia-ს, რომელიც შშმ ბავშვებს და მათ ოჯახებს ეხმარება. ამ თვის სიახლეებია ჰოთ-დოგი და Sandough-ც.",
+      "source": "post",
+      "url": "https://www.instagram.com/barr.tbs/p/DhXxqTjDU6t/"
+    },
+    {
+      "id": "baho-advent-calendar-2026-12-27",
+      "kind": "menu",
+      "who": "Baho",
+      "shops": [
+        "baho",
+        "baho-tamarashvili"
+      ],
+      "seen": "2026-12-27",
+      "title": "Advent calendar gifts",
+      "title_ka": "ადვენტ კალენდრის საჩუქრები",
+      "where": "Both locations",
+      "where_ka": "ორივე ფილიალში",
+      "text": "Follow Baho on Instagram, pick a paper from the advent calendar before you order, and the prize on it is applied to your purchase.",
+      "text_ka": "გამოიწერეთ Baho Instagram-ზე, შეკვეთამდე აიღეთ ფურცელი ადვენტ კალენდრიდან და მასზე დაწერილ პრიზს თქვენს შენაძენზე გაითვალისწინებენ.",
+      "source": "post",
+      "url": "https://www.instagram.com/baho_georgia/reel/DhZ1OUKNfVl/"
+    },
+    {
+      "id": "minimalist-caviar-brioche-2026-12-27",
+      "kind": "menu",
+      "who": "Minimalist",
+      "shops": [
+        "minimalist"
+      ],
+      "seen": "2026-12-27",
+      "title": "Caviar brioche",
+      "title_ka": "ბრიოში ხიზილალით",
+      "where": "110 Zakaria Paliashvili St",
+      "where_ka": "110 Zakaria Paliashvili St",
+      "text": "Brioche with cream cheese and caviar.",
+      "text_ka": "ბრიოში კრემ-ყველით და ხიზილალით.",
+      "source": "post",
+      "url": "https://www.instagram.com/minimalist.tbilisi/reel/DhYKb3zu3tq/"
+    },
+    {
+      "id": "chiti-new-year-drinks-2026-12-27",
+      "kind": "menu",
+      "who": "Chiti",
+      "shops": [
+        "chiti-takaishvili",
+        "chiti-chavchavadze"
+      ],
+      "seen": "2026-12-27",
+      "title": "New Year's drinks",
+      "title_ka": "საახალწლო სასმელები",
+      "where": "Both locations",
+      "where_ka": "ორივე ფილიალში",
+      "text": "Teddybear cocoa, apple-pear charlotte tea, gingerbread latte, cocoa with Baileys and an Earl Grey matcha. The New Year's food menu, with Olivier, dressed herring and caviar toast, is still on.",
+      "text_ka": "დათუნია-კაკაო, ვაშლისა და მსხლის შარლოტის ჩაი, ჯანჯაფილის ლატე, კაკაო Baileys-ით და ერლ გრეის მატჩა. საახალწლო კერძებიც ისევ არის: ოლივიე, შუბა და ტოსტი ხიზილალით.",
+      "source": "post",
+      "url": "https://www.instagram.com/chiti.cafe/p/Dhc-wAKirVa/"
+    },
+    {
+      "id": "abyssinia-ideali-2026-12-27",
+      "kind": "menu",
+      "who": "Abyssinia",
+      "shops": [
+        "abyssinia"
+      ],
+      "seen": "2026-12-27",
+      "title": "Ideali cake with Georgian tea",
+      "title_ka": "იდეალი ქართული ჩაით",
+      "where": "5 Besiki Square",
+      "where_ka": "5 Besiki Square",
+      "text": "Ideali cake, a New Year tradition in the owners' family, served with Georgian tea and homemade jam for 20.50 GEL.",
+      "text_ka": "ტორტი იდეალი, მფლობელების ოჯახის საახალწლო ტრადიცია, ქართული ჩაით და სახლის მურაბით, 20.50 ლარი.",
       "source": "story"
     }
   ]
