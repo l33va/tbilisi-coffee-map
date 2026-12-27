@@ -571,9 +571,10 @@ html.calm .gstain.land{animation:none}
 .pstain ~ .plab{left:29px}
 .fseg{display:flex;gap:22px;padding:10px 0 0}
 .fseg button{min-height:40px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
-.fseg button span{display:block;padding-bottom:4px;border-bottom:2px solid transparent}
+#faves{overflow-x:hidden}
+.fseg button span{display:block;position:relative;padding-bottom:6px}
 .fseg button[aria-pressed="true"]{color:var(--fg)}
-.fseg button[aria-pressed="true"] span{border-color:var(--fg)}
+.fseg button[aria-pressed="true"] span::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--fg);transform-origin:0 0}
 .fseg button:focus-visible,.bdot:focus-visible{outline:2px solid var(--fg);outline-offset:1px}
 .barea{padding:14px 0 10px;border-bottom:1px solid var(--line)}
 .barea h2{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-family:var(--display);font-weight:400;font-size:19px;line-height:1.1;text-transform:uppercase}
@@ -1361,11 +1362,14 @@ const favBtn = (id, news) => { const on = favs.has(id); return `<button class="f
 const faveList = () => { const now = tbilisiNow(), list = SHOPS.filter(s => favs.has(s.id)).map(s => decorate(s, now));
   if(prefs.faveOrder !== "mine") return list.sort(rank);
   const pos = new Map([...favs].map((id, i) => [id, i])); return list.sort((a, b) => pos.get(a.id) - pos.get(b.id)); };
-function renderFaves(){
+let faveSeg = "";
+function renderFaves(viewOnly){
   const now = tbilisiNow();
   const list = faveList(), beenN = SHOPS.filter(s => been[s.id]).length, onBeen = faveView === "been";
-  document.getElementById("fave-seg").innerHTML = [["saved", tr("Saved","შენახული"), list.length], ["been", tr("Been","ნამყოფი"), `${beenN} / ${SHOPS.length}`]].map(([k, l, n]) =>
+  const seg = [["saved", tr("Saved","შენახული"), list.length], ["been", tr("Been","ნამყოფი"), `${beenN} / ${SHOPS.length}`]].map(([k, l, n]) =>
     `<button type="button" data-faveview="${k}" aria-pressed="${k === faveView}"><span>${l} ${n}</span></button>`).join("");
+  if(seg !== faveSeg) document.getElementById("fave-seg").innerHTML = faveSeg = seg;   // left alone when unchanged, so its line can finish gliding
+  if(viewOnly) return;
   document.getElementById("fave-title").textContent = onBeen ? tr("VISITED","ნამყოფი") : tr("FAVOURITES","რჩეულები");
   document.querySelectorAll("#fave-hero .fn").forEach(t => t.textContent = String(onBeen ? beenN : list.length).padStart(2,"0"));
   if(onBeen){ document.getElementById("fave-share").hidden = true; renderBeen(beenN); return; }
@@ -1783,6 +1787,18 @@ const navEl = document.querySelector("nav");
     if(Math.abs(d) > 6) last = y; }, {passive:true}); });
 const TAB_ORDER = ["list","faves","events","map"];
 let showRun = 0;   // the latest tab switch wins if taps come quickly
+// Draw the new page invisibly as its own layer for two frames, then slide it in.
+// Starting the slide on the same frame as the page appears made iPhone Safari stutter.
+function slideIn(el, dir, latest, timing = {duration:280, easing:"cubic-bezier(.2,.8,.2,1)"}){
+  if(!el.animate) return;
+  el.style.willChange = "transform, opacity"; el.style.opacity = "0";
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    if(!latest()){ el.style.opacity = ""; el.style.willChange = ""; return; }
+    const a = el.animate([{opacity:0, transform:`translate3d(${dir*24}px,0,0)`},{opacity:1, transform:"translate3d(0,0,0)"}], timing);
+    el.style.opacity = "";
+    a.onfinish = a.oncancel = () => { if(latest()) el.style.willChange = ""; };
+  }));
+}
 function show(view){
   const from = TAB_ORDER.indexOf(current), to = TAB_ORDER.indexOf(view), changed = view !== current;
   current = view;
@@ -1791,18 +1807,7 @@ function show(view){
     const tab = document.getElementById("tab-"+view);
     if(tab){ tab.classList.remove("pop"); void tab.offsetWidth; tab.classList.add("pop"); }
     const el = document.getElementById(view), dir = (from < 0 || to < 0) ? 0 : Math.sign(to - from);
-    // Draw the new page invisibly as its own layer for two frames, then slide it in.
-    // Starting the slide on the same frame as the page appears made iPhone Safari stutter.
-    if(el && el.animate){
-      const run = ++showRun;
-      el.style.willChange = "transform, opacity"; el.style.opacity = "0";
-      requestAnimationFrame(() => requestAnimationFrame(() => {
-        if(run !== showRun){ el.style.opacity = ""; el.style.willChange = ""; return; }
-        const a = el.animate([{opacity:0, transform:`translate3d(${dir*24}px,0,0)`},{opacity:1, transform:"translate3d(0,0,0)"}], {duration:280, easing:"cubic-bezier(.2,.8,.2,1)"});
-        el.style.opacity = "";
-        a.onfinish = a.oncancel = () => { if(run === showRun) el.style.willChange = ""; };
-      }));
-    }
+    if(el){ const run = ++showRun; slideIn(el, dir, () => run === showRun); }
   }
   VIEWS.forEach(v => {
     const ve = document.getElementById(v); if(v !== view){ ve.style.opacity = ""; ve.style.willChange = ""; }
@@ -2265,12 +2270,26 @@ document.getElementById("fave-rows").addEventListener("click", e => {
   if(e.target.closest(".fav") || e.target.closest("a")) return;
   const c = e.target.closest(".row,.bdot"); if(c) openGlass(c.dataset.id);
 });
+let faveRun = 0;
 document.getElementById("fave-seg").addEventListener("click", e => {
   const b = e.target.closest("[data-faveview]"); if(!b || b.dataset.faveview === faveView) return;
+  const was = document.querySelector('#fave-seg [aria-pressed="true"] span').getBoundingClientRect();
   faveView = b.dataset.faveview; store.set("cm-faves-view", faveView);
-  renderFaves();
-  document.getElementById("faves").scrollTo({top:0});
-  document.querySelector(`[data-faveview="${faveView}"]`).focus({preventScroll:true});
+  const page = document.getElementById("faves"), still = calm() || !page.animate;
+  renderFaves(!still);
+  const on = document.querySelector(`[data-faveview="${faveView}"]`), line = on.firstElementChild;
+  on.focus({preventScroll:true});
+  if(still){ page.scrollTo({top:0}); return; }
+  // like the tabs, but softer: the line glides across, the old page fades out, then the new one slides in from that side
+  const run = ++faveRun, now = line.getBoundingClientRect(), dir = faveView === "been" ? 1 : -1;
+  const soft = {duration:520, easing:"cubic-bezier(.22,1,.36,1)"};
+  line.animate([{transform:`translateX(${was.left - now.left}px) scaleX(${was.width / now.width})`},{transform:"none"}], {...soft, pseudoElement:"::after"});
+  const parts = [...page.querySelectorAll(".hero, #fave-rows")];
+  const outs = parts.map(el => el.animate([{opacity:getComputedStyle(el).opacity, transform:"none"},{opacity:0, transform:`translate3d(${-dir*10}px,0,0)`}], {duration:130, easing:"ease-in", fill:"forwards"}));
+  setTimeout(() => {
+    if(run === faveRun){ renderFaves(); page.scrollTo({top:0}); parts.forEach(el => slideIn(el, dir, () => run === faveRun, soft)); }
+    outs.forEach(a => a.cancel());
+  }, 130);
 });
 document.getElementById("rows").addEventListener("click", e => {
   if(e.target.closest("a") || e.target.closest(".fav")) return;   // links and hearts act on their own
