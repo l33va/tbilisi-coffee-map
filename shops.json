@@ -4746,9 +4746,16 @@
         "09:00-19:00"
       ],
       "brew": [
-        "espresso"
+        "espresso",
+        "v60",
+        "batch"
       ],
       "score": null,
+      "prices": {
+        "espresso": 7,
+        "cappuccino": 12,
+        "batch": 10
+      },
       "instagram": "salicoffee.tbilisi",
       "place_id": "ChIJIV3UXzINREARPu9-0YoWYHQ",
       "note": "Specialty coffee and breakfast café in the old town, with raf coffee, syrniki and pancakes. Filter coffee, decaf and plant milk too.",
