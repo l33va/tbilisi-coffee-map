@@ -5011,7 +5011,49 @@
       "instagram": "cafestories.ge",
       "place_id": "ChIJeQ3pcp8NREARRBuLgLeeTAQ",
       "note": "Brunch café on Chavchavadze Avenue with pancakes, salads and pastries. Open till 22:00.",
-      "note_ka": "საუზმის კაფე ჭავჭავაძის გამზირზე, ბლინებით, სალათებით და ნამცხვრებით. ღიაა 22:00-მდე."
+      "note_ka": "საუზმის კაფე ჭავჭავაძის გამზირზე, ბლინებით, სალათებით და ნამცხვრებით. ღიაა 22:00-მდე.",
+      "photos": [
+        {
+          "src": "photos/cafe-stories-1.webp",
+          "alt": "Swing seats at a high table by the window"
+        },
+        {
+          "src": "photos/cafe-stories-2.webp",
+          "alt": "Cappuccino next to a vase of flowers"
+        },
+        {
+          "src": "photos/cafe-stories-3.webp",
+          "alt": "White tables under the Stories sign"
+        },
+        {
+          "src": "photos/cafe-stories-4.webp",
+          "alt": "Pancake bowls and iced coffees on the terrace"
+        },
+        {
+          "src": "photos/cafe-stories-5.webp",
+          "alt": "Barista at the bar behind the plants"
+        },
+        {
+          "src": "photos/cafe-stories-6.webp",
+          "alt": "Iced matcha with a yellow layer"
+        },
+        {
+          "src": "photos/cafe-stories-7.webp",
+          "alt": "Grinders and pink cups on the bar"
+        },
+        {
+          "src": "photos/cafe-stories-8.webp",
+          "alt": "Chicken in garlic cream sauce with bread"
+        },
+        {
+          "src": "photos/cafe-stories-9.webp",
+          "alt": "Building with the Stories sign and terrace"
+        },
+        {
+          "src": "photos/cafe-stories-10.webp",
+          "alt": "Tomato soup with croutons and basil"
+        }
+      ]
     },
     {
       "id": "haus-by-roots",
