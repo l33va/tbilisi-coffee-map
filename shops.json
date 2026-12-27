@@ -4320,7 +4320,49 @@
         "Mamuli"
       ],
       "pets": true,
-      "laptop": true
+      "laptop": true,
+      "photos": [
+        {
+          "src": "photos/aut-vera-1.webp",
+          "alt": "Guests at tables outside the brick building"
+        },
+        {
+          "src": "photos/aut-vera-2.webp",
+          "alt": "Coffee with latte art in a deep blue cup, above more blue cups"
+        },
+        {
+          "src": "photos/aut-vera-3.webp",
+          "alt": "Round white tables by the windows, white brick walls"
+        },
+        {
+          "src": "photos/aut-vera-4.webp",
+          "alt": "Meze tray with hummus, muhammara, falafel and pita"
+        },
+        {
+          "src": "photos/aut-vera-5.webp",
+          "alt": "Matcha latte with latte art"
+        },
+        {
+          "src": "photos/aut-vera-6.webp",
+          "alt": "Wooden chairs on the patterned tile floor, a dog under the plants"
+        },
+        {
+          "src": "photos/aut-vera-7.webp",
+          "alt": "Two pans of shakshuka with flatbread"
+        },
+        {
+          "src": "photos/aut-vera-8.webp",
+          "alt": "Green foam-topped cocktail on the wooden bar"
+        },
+        {
+          "src": "photos/aut-vera-9.webp",
+          "alt": "Corner table under climbing plants and the \"I'm in AUT\" neon sign"
+        },
+        {
+          "src": "photos/aut-vera-10.webp",
+          "alt": "Kebab in pita with fries, sauce being poured"
+        }
+      ]
     },
     {
       "id": "aurora-kostava",
