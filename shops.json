@@ -3923,7 +3923,21 @@
           5.9,
           7.9
         ]
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/baho-1.webp",
+          "alt": "Shopfront with a winter garland and coffee sign"
+        },
+        {
+          "src": "photos/baho-2.webp",
+          "alt": "Yellow espresso machine and shelves of beans"
+        },
+        {
+          "src": "photos/baho-3.webp",
+          "alt": "Guest ordering at the bar"
+        }
+      ]
     },
     {
       "id": "baho-tamarashvili",
@@ -4014,7 +4028,25 @@
           9,
           11
         ]
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/daisy-vake-1.webp",
+          "alt": "Bar with pastry cases and a long wooden table"
+        },
+        {
+          "src": "photos/daisy-vake-2.webp",
+          "alt": "Dining room with tables by the windows"
+        },
+        {
+          "src": "photos/daisy-vake-3.webp",
+          "alt": "Corner with a round mirror and red leaves"
+        },
+        {
+          "src": "photos/daisy-vake-4.webp",
+          "alt": "Croissants and a pie on the shelves"
+        }
+      ]
     },
     {
       "id": "daisy-saburtalo",
@@ -4051,7 +4083,25 @@
           9,
           11
         ]
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/daisy-saburtalo-1.webp",
+          "alt": "Garden terrace with string lights"
+        },
+        {
+          "src": "photos/daisy-saburtalo-2.webp",
+          "alt": "Bar and pastry case"
+        },
+        {
+          "src": "photos/daisy-saburtalo-3.webp",
+          "alt": "Long table with flowers"
+        },
+        {
+          "src": "photos/daisy-saburtalo-4.webp",
+          "alt": "Croissants in the display case"
+        }
+      ]
     },
     {
       "id": "cavis",
@@ -4153,7 +4203,21 @@
           7,
           13
         ]
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/black-cup-1.webp",
+          "alt": "Sofa under a tree with the purple Black Cup sign"
+        },
+        {
+          "src": "photos/black-cup-2.webp",
+          "alt": "Barista handing over a coffee at the bar"
+        },
+        {
+          "src": "photos/black-cup-3.webp",
+          "alt": "Cappuccino and a pastry on a black tray"
+        }
+      ]
     },
     {
       "id": "coffee-lair",
@@ -4197,7 +4261,21 @@
           10,
           12
         ]
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/coffee-lair-1.webp",
+          "alt": "Bar with plants and hanging lamps"
+        },
+        {
+          "src": "photos/coffee-lair-2.webp",
+          "alt": "Dog sitting by the coffee shelves"
+        },
+        {
+          "src": "photos/coffee-lair-3.webp",
+          "alt": "Waffles with scrambled eggs by the window"
+        }
+      ]
     },
     {
       "id": "aut-vera",
@@ -4486,7 +4564,21 @@
       "instagram": "dopamineconcept_",
       "place_id": "ChIJac8y9DMNREARb_n4O43Zur8",
       "note": "Small café on a quiet Sololaki side street, known for sourdough toasties and breakfast. Closed on Mondays.",
-      "note_ka": "პატარა კაფე სოლოლაკის მშვიდ ქუჩაზე, ცნობილი საფუვრიანი პურის სენდვიჩებით და საუზმით. ორშაბათს დაკეტილია."
+      "note_ka": "პატარა კაფე სოლოლაკის მშვიდ ქუჩაზე, ცნობილი საფუვრიანი პურის სენდვიჩებით და საუზმით. ორშაბათს დაკეტილია.",
+      "photos": [
+        {
+          "src": "photos/dopamine-concept-1.webp",
+          "alt": "Side street with flowers and the blue Dopamine banner"
+        },
+        {
+          "src": "photos/dopamine-concept-2.webp",
+          "alt": "Breakfast plate with egg, cheese and bread"
+        },
+        {
+          "src": "photos/dopamine-concept-3.webp",
+          "alt": "Toasted sourdough sandwich"
+        }
+      ]
     },
     {
       "id": "ayanoma",
@@ -4635,6 +4727,20 @@
       "note_ka": "კაფე ვაკის პარკის იქით, ჭავჭავაძის გამზირზე, კრუასანებით და საუზმის მენიუთი.",
       "roaster": [
         "The Barn"
+      ],
+      "photos": [
+        {
+          "src": "photos/bliss-corner-1.webp",
+          "alt": "Guest at a table by a wall of plants"
+        },
+        {
+          "src": "photos/bliss-corner-2.webp",
+          "alt": "Two iced matcha drinks and roses on a table"
+        },
+        {
+          "src": "photos/bliss-corner-3.webp",
+          "alt": "Eggs on toast with salad on a pink plate"
+        }
       ]
     },
     {
@@ -4672,7 +4778,25 @@
       "instagram": "spot.chiti",
       "place_id": "ChIJlf9eSwANREARxg94GBWTOx0",
       "note": "Tucked-away breakfast café from the Chiti team, a short walk off Rustaveli Avenue.",
-      "note_ka": "ჩიტის გუნდის მყუდრო საუზმის კაფე, რუსთაველის გამზირიდან ორიოდე ნაბიჯში."
+      "note_ka": "ჩიტის გუნდის მყუდრო საუზმის კაფე, რუსთაველის გამზირიდან ორიოდე ნაბიჯში.",
+      "photos": [
+        {
+          "src": "photos/spot-by-chiti-1.webp",
+          "alt": "Brick-walled room with wooden tables"
+        },
+        {
+          "src": "photos/spot-by-chiti-2.webp",
+          "alt": "Barista at the espresso machine by the window"
+        },
+        {
+          "src": "photos/spot-by-chiti-3.webp",
+          "alt": "Beans going into the grinder"
+        },
+        {
+          "src": "photos/spot-by-chiti-4.webp",
+          "alt": "Iced matcha and iced coffee in the sun"
+        }
+      ]
     },
     {
       "id": "sakhli",
