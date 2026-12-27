@@ -2021,7 +2021,8 @@
       "roasts": false,
       "beans": false,
       "brew": [
-        "espresso"
+        "espresso",
+        "batch"
       ],
       "score": null,
       "top": 51,
@@ -2029,7 +2030,15 @@
       "delivery": "https://wolt.com/en/geo/tbilisi/restaurant/chiti",
       "place_id": "ChIJpYi0zcQNREARL6F2rJl8bNw",
       "note": "Calm light-food café with all-day breakfast and a kids' play corner. Known for zucchini waffles and draniki.",
-      "note_ka": "მშვიდი კაფე მსუბუქი კერძებით, საუზმე მთელი დღე და საბავშვო კუთხე. ცნობილია ყაბაყის ვაფლებით და დრანიკებით."
+      "note_ka": "მშვიდი კაფე მსუბუქი კერძებით, საუზმე მთელი დღე და საბავშვო კუთხე. ცნობილია ყაბაყის ვაფლებით და დრანიკებით.",
+      "prices": {
+        "espresso": 7,
+        "cappuccino": [
+          10,
+          12
+        ],
+        "batch": 8
+      }
     },
     {
       "id": "chiti-chavchavadze",
@@ -2054,14 +2063,23 @@
       "laptop": true,
       "pets": true,
       "brew": [
-        "espresso"
+        "espresso",
+        "batch"
       ],
       "score": null,
       "top": 73,
       "instagram": "chiti.cafe",
       "place_id": "ChIJIbVdAf9zREAR0Lg0SC861cc",
       "note": "Small café at the edge of Vake Park with a shady terrace and resident cats. Kid and pet friendly; good syrniki and draniki.",
-      "note_ka": "პატარა კაფე ვაკის პარკის კიდეზე, ჩრდილიანი ტერასით და კატებით. ბავშვებით და ცხოველებით მისვლა შეიძლება; კარგი სირნიკები და დრანიკები."
+      "note_ka": "პატარა კაფე ვაკის პარკის კიდეზე, ჩრდილიანი ტერასით და კატებით. ბავშვებით და ცხოველებით მისვლა შეიძლება; კარგი სირნიკები და დრანიკები.",
+      "prices": {
+        "espresso": 7,
+        "cappuccino": [
+          10,
+          12
+        ],
+        "batch": 8
+      }
     },
     {
       "id": "unity-bistro",
@@ -2705,6 +2723,13 @@
       "place_id": "ChIJ7QWeZDUNREARVP_3MxGojeY",
       "note": "Small specialty café on a quiet Sololaki side street, with breakfast and a few outdoor seats. Open 8:00–20:00 every day.",
       "note_ka": "პატარა სპეშელთი კაფე სოლოლაკის მყუდრო ქუჩაზე, საუზმით და რამდენიმე გარე მაგიდით. ღიაა ყოველდღე 8:00–20:00.",
+      "prices": {
+        "espresso": 7,
+        "cappuccino": [
+          9,
+          11
+        ]
+      },
       "photos": [
         {
           "src": "photos/krab-1.webp",
@@ -2973,6 +2998,16 @@
       "place_id": "ChIJ05kFXS8NREARer4jsab6FzU",
       "note": "Brunch café in Vake known for its signature -86 dirty coffee. Open till 22:00 every day.",
       "note_ka": "საუზმის კაფე ვაკეში, ცნობილი თავისი -86 დერთი ყავით. ღიაა ყოველდღე 22:00-მდე.",
+      "prices": {
+        "espresso": [
+          6,
+          8
+        ],
+        "cappuccino": [
+          10,
+          12
+        ]
+      },
       "photos": [
         {
           "src": "photos/day-off-1.webp",
@@ -3540,6 +3575,10 @@
       "place_id": "ChIJF02D_BANREARGCFin0CCyhU",
       "note": "Quiet courtyard café with handmade chocolates, brunch and evening drinks. Open till 22:00.",
       "note_ka": "მშვიდი კაფე ეზოში, ხელნაკეთი შოკოლადით, საუზმით და საღამოს სასმელებით. ღიაა 22:00-მდე.",
+      "prices": {
+        "espresso": 8,
+        "cappuccino": 10
+      },
       "photos": [
         {
           "src": "photos/maluli-1.webp",
@@ -4839,6 +4878,16 @@
       "place_id": "ChIJF8p9TABzREARLeUUEm4tOyA",
       "note": "Café past Vake Park on Chavchavadze Avenue with croissants and a breakfast menu.",
       "note_ka": "კაფე ვაკის პარკის იქით, ჭავჭავაძის გამზირზე, კრუასანებით და საუზმის მენიუთი.",
+      "prices": {
+        "espresso": [
+          5,
+          7
+        ],
+        "cappuccino": [
+          9,
+          12
+        ]
+      },
       "roaster": [
         "The Barn"
       ],
@@ -5013,6 +5062,13 @@
       "place_id": "ChIJfaeZVGBzREARIKCIloXrtL0",
       "note": "Italian-style coffee bar and bistro on Kazbegi Avenue, over two floors with a terrace. Open till midnight.",
       "note_ka": "იტალიური სტილის ყავის ბარი და ბისტრო ყაზბეგის გამზირზე, ორ სართულზე, ტერასით. ღიაა შუაღამემდე.",
+      "prices": {
+        "espresso": 7,
+        "cappuccino": [
+          10,
+          13
+        ]
+      },
       "added": "2026-11-23",
       "photos": [
         {
@@ -5092,6 +5148,13 @@
       "place_id": "ChIJeQ3pcp8NREARRBuLgLeeTAQ",
       "note": "Brunch café on Chavchavadze Avenue with pancakes, salads and pastries. Open till 22:00.",
       "note_ka": "საუზმის კაფე ჭავჭავაძის გამზირზე, ბლინებით, სალათებით და ნამცხვრებით. ღიაა 22:00-მდე.",
+      "prices": {
+        "espresso": [
+          8,
+          11
+        ],
+        "cappuccino": 10
+      },
       "photos": [
         {
           "src": "photos/cafe-stories-1.webp",
