@@ -4834,7 +4834,41 @@
           9,
           11
         ]
-      }
+      },
+      "photos": [
+        {
+          "src": "photos/sakhli-1.webp",
+          "alt": "Dining room with round tables and the Sakhli name"
+        },
+        {
+          "src": "photos/sakhli-2.webp",
+          "alt": "Milk coffee with foam and a bowl of cheese pancakes"
+        },
+        {
+          "src": "photos/sakhli-3.webp",
+          "alt": "Bar with the espresso machine and the menu on the wall"
+        },
+        {
+          "src": "photos/sakhli-4.webp",
+          "alt": "Iced coffees and an iced matcha"
+        },
+        {
+          "src": "photos/sakhli-5.webp",
+          "alt": "Sofa seats with the bar in a mirror"
+        },
+        {
+          "src": "photos/sakhli-6.webp",
+          "alt": "Iced americano and a slice of three-chocolate cake"
+        },
+        {
+          "src": "photos/sakhli-7.webp",
+          "alt": "Table with fresh flowers by a white wall"
+        },
+        {
+          "src": "photos/sakhli-8.webp",
+          "alt": "Shopfront with outdoor tables"
+        }
+      ]
     },
     {
       "id": "bar-centrale",
