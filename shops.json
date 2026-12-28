@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "shops": [
     {
       "id": "shavi-original",
@@ -5145,6 +5145,7 @@
       "score": null,
       "top": 63,
       "instagram": "cafestories.ge",
+      "delivery": "https://wolt.com/en/geo/tbilisi/venue/stories-by-affogato",
       "place_id": "ChIJeQ3pcp8NREARRBuLgLeeTAQ",
       "note": "Brunch café on Chavchavadze Avenue with pancakes, salads and pastries. Open till 22:00.",
       "note_ka": "საუზმის კაფე ჭავჭავაძის გამზირზე, ბლინებით, სალათებით და ნამცხვრებით. ღიაა 22:00-მდე.",
