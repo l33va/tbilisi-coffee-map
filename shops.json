@@ -5465,14 +5465,67 @@
       ],
       "brew": [
         "espresso",
-        "v60"
+        "v60",
+        "batch"
       ],
       "score": null,
-      "added": "2026-12-28",
       "instagram": "caffeine.workin",
       "place_id": "ChIJEQ7dO3JzREARKiWqjtNoO0Q",
       "note": "Second Caffeine, near Vake Park: a quiet café with matcha, seasonal drinks and desserts.",
-      "note_ka": "Caffeine-ის მეორე ფილიალი ვაკის პარკთან: წყნარი კაფე მატჩით, სეზონური სასმელებითა და დესერტებით."
+      "note_ka": "Caffeine-ის მეორე ფილიალი ვაკის პარკთან: წყნარი კაფე მატჩით, სეზონური სასმელებითა და დესერტებით.",
+      "prices": {
+        "espresso": 8,
+        "cappuccino": 10,
+        "batch": 8
+      },
+      "laptop": true,
+      "pets": true,
+      "photos": [
+        {
+          "src": "photos/caffeine-chavchavadze-1.webp",
+          "alt": "Two guests at small round tables in a wood-panelled room, with plants by the tall window"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-2.webp",
+          "alt": "Barista holding a cappuccino with latte art and a steel milk jug"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-3.webp",
+          "alt": "Guest drinking coffee outside, under the black WorkIn sign"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-4.webp",
+          "alt": "Cappuccino and three pastries on a round white table in the sun"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-5.webp",
+          "alt": "White espresso machine stacked with cups, the barista behind it"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-6.webp",
+          "alt": "Matcha latte with latte art and a slice of loaf cake"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-7.webp",
+          "alt": "Guest with a cup at the white terrace tables"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-8.webp",
+          "alt": "Espresso dripping into a glass cup on a scale"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-9.webp",
+          "alt": "Bar corner with a grinder, V60 drippers and bags of beans on the shelves"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-10.webp",
+          "alt": "Pink Caffeine by WorkIn takeaway cup"
+        },
+        {
+          "src": "photos/caffeine-chavchavadze-11.webp",
+          "alt": "Two people laughing at the entrance under the Caffeine by WorkIn sign, in black and white"
+        }
+      ]
     }
   ]
 }
