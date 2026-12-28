@@ -9,6 +9,7 @@ More than one Claude chat works on this repo (one for shop data, one for design)
 - `index.html` — the whole app (HTML, CSS, JS in one file).
 - `sw.js` — offline support and updates.
 - `photos/` — shop photos (WebP).
+- `awards/` — official award badges (WebP, 180 px high).
 - `vendor/` — Leaflet and bundled fonts.
 
 ## Before any change
@@ -37,6 +38,9 @@ More than one Claude chat works on this repo (one for shop data, one for design)
   Score = (reviews × rating + m × map average) / (reviews + m), m from the data (29 in Dec 2026); script and data in the project files
   (top-ranking/). Only the rank goes in shops.json, never Google ratings or counts. A new shop
   without `top` goes after ranked ones until the ranking is redone.
+- `awards`: ids from the `AWARDS` table in index.html, best first, on every branch: `[{"id": "e100-2026", "place": 33}]`.
+  Only awards won by the Tbilisi shop or roastery, checked against a source. Leave it out when there are none.
+  A new award needs a badge in `awards/`, a row in `AWARDS` and the file in `SHELL_FILES`.
 - `place_id`: Google place ID (for the reviews link). `instagram`: handle without @.
 - When adding a shop, also follow its Instagram from @tbilisicoffeemap in the built-in browser (if Levan's computer is reachable; slowly, never in bulk).
 - Never copy Google ratings or review text into the app.

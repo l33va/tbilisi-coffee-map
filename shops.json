@@ -31,6 +31,12 @@
       ],
       "score": null,
       "top": 43,
+      "awards": [
+        { "id": "e100-2026", "place": 33 },
+        { "id": "ect-2025" },
+        { "id": "gca-national-2025" },
+        { "id": "gca-silver-2025" }
+      ],
       "instagram": "shavi.coffee",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/shavi-coffeee-roasters",
       "place_id": "ChIJQ8xRsO4NREARdIUSKVZklMQ",
@@ -88,6 +94,12 @@
       ],
       "score": null,
       "top": 69,
+      "awards": [
+        { "id": "e100-2026", "place": 33 },
+        { "id": "ect-2025" },
+        { "id": "gca-national-2025" },
+        { "id": "gca-silver-2025" }
+      ],
       "instagram": "shavi.coffee",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/shavi-coffee-roasters-ninoshvili",
       "place_id": "ChIJW4QwnfcNREAR_a4D8iMld18",
@@ -149,6 +161,12 @@
       ],
       "score": null,
       "top": 28,
+      "awards": [
+        { "id": "e100-2026", "place": 33 },
+        { "id": "ect-2025" },
+        { "id": "gca-national-2025" },
+        { "id": "gca-silver-2025" }
+      ],
       "instagram": "shavi.coffee",
       "delivery": "https://wolt.com/en/geo/tbilisi/venue/shavi-coffee-roasters-sololaki",
       "place_id": "ChIJjdGqyBUNREARk3kcT2m8TcE",
@@ -218,6 +236,12 @@
       ],
       "score": null,
       "top": 23,
+      "awards": [
+        { "id": "e100-2026", "place": 33 },
+        { "id": "ect-2025" },
+        { "id": "gca-national-2025" },
+        { "id": "gca-silver-2025" }
+      ],
       "instagram": "shavi.coffee",
       "prices": {
         "espresso": [
@@ -269,6 +293,9 @@
       ],
       "score": null,
       "top": 72,
+      "awards": [
+        { "id": "e100-2026", "place": 49 }
+      ],
       "instagram": "bnkr_coffee_georgia",
       "place_id": "ChIJAVbzDZcNREARWCWNGCy4oEI",
       "note": "Open till midnight, resident cats, signature coffee drinks with fruit.",
@@ -303,6 +330,9 @@
       ],
       "score": null,
       "top": 78,
+      "awards": [
+        { "id": "e100-2026", "place": 49 }
+      ],
       "instagram": "bnkr_coffee_georgia",
       "place_id": "ChIJWWDAuCoNREAR76ry__TdU-I",
       "note": "Wide bean menu for pour-over. Small inside, nice terrace.",
@@ -2411,6 +2441,9 @@
       ],
       "score": null,
       "top": 1,
+      "awards": [
+        { "id": "ect-2026" }
+      ],
       "instagram": "beanbourbon.roasters",
       "place_id": "ChIJPdw3ZwANREARCm5l1y_I2jI",
       "note": "Small roaster-café in the old town that roasts its own beans and sells them by the bag. Homemade cakes; the lemon cake is the one to get.",
