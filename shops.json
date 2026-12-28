@@ -2901,7 +2901,41 @@
         "batch": 10
       },
       "pets": true,
-      "laptop": true
+      "laptop": true,
+      "photos": [
+        {
+          "src": "photos/slow-vake-1.webp",
+          "alt": "Stone steps with blue tables beside the glass door with the Slow sign"
+        },
+        {
+          "src": "photos/slow-vake-2.webp",
+          "alt": "Barista talking to a guest at the counter, cakes in the glass case"
+        },
+        {
+          "src": "photos/slow-vake-3.webp",
+          "alt": "Long yellow table and chairs under yellow lamps, posters on the wall"
+        },
+        {
+          "src": "photos/slow-vake-4.webp",
+          "alt": "Guests on the long bench at small block tables, drawings on the wall"
+        },
+        {
+          "src": "photos/slow-vake-5.webp",
+          "alt": "Green and red block tables by the window, with tall plants"
+        },
+        {
+          "src": "photos/slow-vake-6.webp",
+          "alt": "Metal counter with pastries, the menu on the wall and red branches above"
+        },
+        {
+          "src": "photos/slow-vake-7.webp",
+          "alt": "Guest working on a laptop at the yellow table, under a large portrait print"
+        },
+        {
+          "src": "photos/slow-vake-8.webp",
+          "alt": "Metal pillar tables on the concrete floor, artwork on the white wall"
+        }
+      ]
     },
     {
       "id": "loomba",
