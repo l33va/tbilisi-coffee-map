@@ -849,7 +849,7 @@
     },
     {
       "id": "caffeine-workin",
-      "name": "Caffeine by WorkIn",
+      "name": "Caffeine by WorkIn — Pekini",
       "area": "Saburtalo",
       "address": "34 Pekini Ave",
       "coords": [
@@ -5444,6 +5444,35 @@
       "place_id": "ChIJIV3UXzINREARPu9-0YoWYHQ",
       "note": "Specialty coffee and breakfast café in the old town, with raf coffee, syrniki and pancakes. Filter coffee, decaf and plant milk too.",
       "note_ka": "სპეშელთი ყავისა და საუზმის კაფე ძველ ქალაქში: რაფი, სირნიკები და ბლინები. აქვთ ფილტრის ყავა, დეკაფი და მცენარეული რძეც."
+    },
+    {
+      "id": "caffeine-chavchavadze",
+      "name": "Caffeine by WorkIn — Chavchavadze",
+      "area": "Vake",
+      "address": "47 Ilia Chavchavadze Ave",
+      "coords": [
+        41.7118302,
+        44.7478385
+      ],
+      "hours": [
+        "09:00-21:00",
+        "09:00-21:00",
+        "09:00-21:00",
+        "09:00-21:00",
+        "09:00-21:00",
+        "09:00-21:00",
+        "09:00-21:00"
+      ],
+      "brew": [
+        "espresso",
+        "v60"
+      ],
+      "score": null,
+      "added": "2026-12-28",
+      "instagram": "caffeine.workin",
+      "place_id": "ChIJEQ7dO3JzREARKiWqjtNoO0Q",
+      "note": "Second Caffeine, near Vake Park: a quiet café with matcha, seasonal drinks and desserts.",
+      "note_ka": "Caffeine-ის მეორე ფილიალი ვაკის პარკთან: წყნარი კაფე მატჩით, სეზონური სასმელებითა და დესერტებით."
     }
   ]
 }
