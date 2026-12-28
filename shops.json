@@ -907,7 +907,12 @@
           "alt": "Cappuccino with latte art and a muffin"
         }
       ],
-      "pets": true
+      "pets": true,
+      "roaster": [
+        "Mamuli",
+        "Rain",
+        "Bonobo"
+      ]
     },
     {
       "id": "industrial",
