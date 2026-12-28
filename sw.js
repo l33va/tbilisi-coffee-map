@@ -5,7 +5,7 @@
    - Map tiles you've looked at are kept (up to MAX_TILES) for offline use.
    Bump VERSION whenever you change index.html, icons or vendor files. */
 
-const VERSION = "v84";
+const VERSION = "v85";
 const SHELL = `shell-${VERSION}`;
 const FONTS = "fonts";
 const TILES = "tiles";
@@ -33,6 +33,11 @@ const SHELL_FILES = [
   "vendor/fonts/noto-sans-georgian-georgian-400-normal.woff2",
   "vendor/fonts/noto-sans-georgian-georgian-500-normal.woff2",
   "vendor/fonts/noto-sans-georgian-georgian-900-normal.woff2",
+  "awards/europes-100-best-2026.webp",
+  "awards/european-coffee-trip.webp",
+  "awards/gca-finalist-europe-2025.webp",
+  "awards/gca-national-winner-georgia-2025.webp",
+  "awards/gca-silver-europe-2025.webp",
   "icons/icon.svg",
   "icons/icon-192.png",
   "icons/icon-512.png",
