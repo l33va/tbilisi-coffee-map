@@ -35,6 +35,7 @@ const SHELL_FILES = [
   "vendor/fonts/noto-sans-georgian-georgian-900-normal.woff2",
   "awards/europes-100-best-2026.webp",
   "awards/european-coffee-trip.webp",
+  "awards/gca-finalist-europe-2025.webp",
   "awards/gca-national-winner-georgia-2025.webp",
   "awards/gca-silver-europe-2025.webp",
   "icons/icon.svg",
