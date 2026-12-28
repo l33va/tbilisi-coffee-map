@@ -96,8 +96,6 @@
       "score": null,
       "top": 69,
       "awards": [
-        { "id": "e100-2026", "place": 33 },
-        { "id": "ect-2025" },
         { "id": "gca-national-2025" },
         { "id": "gca-silver-2025" },
         { "id": "gca-finalist-2025" }
@@ -164,8 +162,6 @@
       "score": null,
       "top": 28,
       "awards": [
-        { "id": "e100-2026", "place": 33 },
-        { "id": "ect-2025" },
         { "id": "gca-national-2025" },
         { "id": "gca-silver-2025" },
         { "id": "gca-finalist-2025" }
@@ -240,8 +236,6 @@
       "score": null,
       "top": 23,
       "awards": [
-        { "id": "e100-2026", "place": 33 },
-        { "id": "ect-2025" },
         { "id": "gca-national-2025" },
         { "id": "gca-silver-2025" },
         { "id": "gca-finalist-2025" }
@@ -334,9 +328,6 @@
       ],
       "score": null,
       "top": 78,
-      "awards": [
-        { "id": "e100-2026", "place": 49 }
-      ],
       "instagram": "bnkr_coffee_georgia",
       "place_id": "ChIJWWDAuCoNREAR76ry__TdU-I",
       "note": "Wide bean menu for pour-over. Small inside, nice terrace.",
