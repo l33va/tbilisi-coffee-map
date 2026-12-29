@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -2407,6 +2407,28 @@
       "text": "Ideali cake, a New Year tradition in the owners' family, served with Georgian tea and homemade jam for 20.50 GEL.",
       "text_ka": "ტორტი იდეალი, მფლობელების ოჯახის საახალწლო ტრადიცია, ქართული ჩაით და სახლის მურაბით, 20.50 ლარი.",
       "source": "story"
+    },
+    {
+      "id": "western-coffee-new-year-pre-party-2026-12-31",
+      "kind": "event",
+      "who": "Western Coffee",
+      "shops": [
+        "western-coffee"
+      ],
+      "date": "2026-12-31",
+      "time": "12:00–17:00",
+      "tag": "New Year party",
+      "tag_ka": "საახალწლო წვეულება",
+      "title": "New Year pre-party",
+      "title_ka": "საახალწლო პრე-ფართი",
+      "where": "2a Veriko Anjaparidze St",
+      "where_ka": "2a Veriko Anjaparidze St",
+      "text": "Champagne, snacks and New Year films in the background, with DJ sets by one of the owners and a friend of the café. Free entry.",
+      "text_ka": "შამპანური, წასახემსებელი და საახალწლო ფილმები ფონად. დიჯეი სეტებს კაფის ერთ-ერთი მფლობელი და მეგობარი დაუკრავენ. შესვლა უფასოა.",
+      "entry": "Free",
+      "entry_ka": "უფასო",
+      "source": "post",
+      "url": "https://www.instagram.com/p/DhiGdffJG71/"
     }
   ]
 }
