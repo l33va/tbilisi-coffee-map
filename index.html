@@ -987,6 +987,7 @@ html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(-
 /* ============================================================
    SHOP DATA lives in shops.json — edit that file, not this one.
    hours: Mon..Sun, "HH:MM-HH:MM", "" = closed. "24:00" = midnight.
+   special (optional): hours on one date, {"2027-01-01": "12:00-20:00", "2027-01-02": ""}; wins over hours that day.
    brew: espresso | v60 | batch | aeropress | chemex
    score (optional): your score out of 10, e.g. 8.5. Shown as ★ 8.5/10.
    top (optional): place in the Google reviews ranking (1 = best). Not shown; sets the default list order.
@@ -1085,10 +1086,11 @@ const newAge = s => {
 const isNew = s => { const d = newAge(s); return d >= 0 && d <= NEW_DAYS; };
 const addedText = s => { const d = newAge(s); return d === 0 ? tr("added today","დაემატა დღეს") : d === 1 ? tr("added yesterday","დაემატა გუშინ") : tr(`added ${d} days ago`, `დაემატა ${d} დღის წინ`); };
 const newTag = () => `<span class="newtag">${tr("NEW","ახალი")}</span>`;
+const NOW_FMT = new Intl.DateTimeFormat("en-US",{
+  timeZone:"Asia/Tbilisi",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"
+});
 function tbilisiNow(){
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US",{
-    timeZone:"Asia/Tbilisi",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"
-  }).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const p = Object.fromEntries(NOW_FMT.formatToParts(new Date()).map(x=>[x.type,x.value]));
   return { day: DAYS.indexOf(p.weekday), min: (+p.hour)*60 + (+p.minute) };
 }
 const toMin = t => { const [h,m] = t.split(":").map(Number); return h*60+m; };
@@ -1100,12 +1102,13 @@ function span(str){
   return {open, close};
 }
 /* a shop's hours k days from today in Tbilisi (-1 = yesterday): special dates (holidays) win over the usual week */
-const dateIn = k => new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Tbilisi"}).format(new Date(Date.now() + k*864e5));
-const specialOn = (shop, k) => { const v = (shop.special || {})[dateIn(k)]; return typeof v === "string" ? v : null; };
+const DATE_FMT = new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Tbilisi"});
+const dateIn = k => DATE_FMT.format(new Date(Date.now() + k*864e5));
+const specialOn = (shop, k) => { if(!shop.special) return null; const v = shop.special[dateIn(k)]; return typeof v === "string" ? v : null; };
 const hoursOn = (shop, k) => specialOn(shop, k) ?? shop.hours[(tbilisiNow().day + k + 7) % 7];
 function status(shop, now = tbilisiNow()){
-  const today = span(shop.hours[now.day]);
-  const yest  = span(shop.hours[(now.day+6)%7]);
+  const today = span(hoursOn(shop, 0));
+  const yest  = span(hoursOn(shop, -1));
   if(yest && yest.close > 1440 && now.min < yest.close-1440)
     return {open:true, closesIn:(yest.close-1440)-now.min};
   if(today && now.min >= today.open && now.min < today.close)
@@ -1114,7 +1117,7 @@ function status(shop, now = tbilisiNow()){
   return {open:false};
 }
 function opensBefore9(shop, now = tbilisiNow()){
-  const t = span(shop.hours[now.day]); return !!t && t.open < 9*60;
+  const t = span(hoursOn(shop, 0)); return !!t && t.open < 9*60;
 }
 const clock = m => { m = ((m % 1440) + 1440) % 1440; return String(Math.floor(m/60)).padStart(2,"0") + ":" + String(m%60).padStart(2,"0"); };
 /* "till 21:00", "closing in 40 min", "opens 09:00" … */
@@ -1151,7 +1154,7 @@ function nextOpenIn(s, now){
   const st = s._st || status(s, now);
   if(st.opensIn != null) return st.opensIn;
   for(let k = 1; k <= 7; k++){
-    const t = span(s.hours[(now.day + k) % 7]);
+    const t = span(hoursOn(s, k));
     if(t) return k*1440 - now.min + t.open;
   }
   return Infinity;
@@ -2085,7 +2088,7 @@ async function drawShopCard(s, mode = "story"){
   let y = IY + IMG + 42;
   x.fillStyle = FG; x.textBaseline = "top"; x.font = `400 ${size}px ${DISP}`;
   lines.forEach((l, i) => x.fillText(l, IX, y + i * size * 1.02));
-  const now = tbilisiNow(), hrs = s.hours[now.day] ? s.hours[now.day].replace("-", "–") : tr("Closed today", "დღეს დაკეტილია");
+  const now = tbilisiNow(), hrs = hoursOn(s, 0) ? hoursOn(s, 0).replace("-", "–") : tr("Closed today", "დღეს დაკეტილია");
   x.font = `400 27px ${MONO}`; x.textAlign = "right"; x.textBaseline = "middle";
   x.fillText(upper(hrs), IX + IN, y + nameH / 2 - 4);
   x.textAlign = "left"; x.textBaseline = "alphabetic";

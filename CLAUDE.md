@@ -30,6 +30,9 @@ More than one Claude chat works on this repo (one for shop data, one for design)
 ## Shop data rules
 - Every shop has `note` (English) and `note_ka` (Georgian): one honest sentence or two, no hype.
 - `hours`: Mon..Sun, "HH:MM-HH:MM", "" = closed.
+- `special`: hours on single dates (holidays), Tbilisi date first: `{"2027-01-01": "12:00-20:00", "2027-01-02": ""}`.
+  Wins over `hours` that day, everywhere in the app. Only from the shop's own post or story. Leave out days that keep the
+  usual hours. Past dates do nothing and can be cleaned out.
 - `prices` in GEL: `espresso`, `cappuccino`, `batch`; a number or two sizes `[9, 13]`.
   Only from a menu or Levan's confirmation. Never guess.
 - `pets`, `laptop`: leave them out of new shops (the app shows "Not listed"); add `true`/`false` only when confirmed.
