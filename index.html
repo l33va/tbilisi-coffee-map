@@ -381,11 +381,19 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
   .gc .pics button,.sheet .pics button{flex:1 0 calc((100% - 12px) / 3)}
   .gc .pics img,.sheet .pics img{width:100%;height:clamp(190px,24vw,360px);object-fit:cover}
 }
-.lightbox{position:fixed;inset:0;z-index:3050;background:var(--lb-bg);display:flex;align-items:center;justify-content:center;padding:56px 12px calc(24px + env(safe-area-inset-bottom,0px))}
+.lightbox{position:fixed;inset:0;z-index:3050;background:var(--lb-bg)}
 .lightbox[hidden]{display:none}
-.lightbox img{max-width:100%;max-height:100%;object-fit:contain}
+/* one photo per screen, side by side: swipe, arrow keys, or the arrow buttons with a mouse */
+.lb-track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.lb-track::-webkit-scrollbar{display:none}
+.lb-slide{flex:0 0 100%;height:100%;min-width:0;box-sizing:border-box;display:flex;align-items:center;justify-content:center;scroll-snap-align:center;scroll-snap-stop:always;padding:calc(env(safe-area-inset-top,0px) + 56px) 12px calc(24px + env(safe-area-inset-bottom,0px))}
+.lb-slide img{max-width:100%;max-height:100%;object-fit:contain}
+.lightbox .lb-go{display:none;position:absolute;top:50%;width:48px;height:48px;margin-top:-24px;place-items:center;background:var(--bg);color:var(--fg);border:1px solid var(--line)}
+.lb-go.prev{left:16px}
+.lb-go.next{right:16px}
+@media (hover:hover) and (pointer:fine){ .lightbox .lb-go:not([hidden]){display:grid} }
 .lightbox .lx{position:absolute;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);width:40px;height:40px;color:var(--fg);font-size:28px;line-height:1}
-.lightbox .cap{position:absolute;left:20px;top:calc(env(safe-area-inset-top,0px) + 20px);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.lightbox .cap{position:absolute;left:20px;right:64px;top:calc(env(safe-area-inset-top,0px) + 20px);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
 
 /* ---------- Favourites ---------- */
 .side{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
@@ -977,7 +985,7 @@ html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(-
     <div style="min-height:24px;flex:none"></div>
   </div>
 </div>
-<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo" data-ta="photo"><span class="cap" id="lb-cap"></span><button class="lx" type="button" id="lb-x" aria-label="Close photo" data-ta="closephoto">&times;</button><img id="lb-img" alt=""></div>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo" data-ta="photo"><span class="cap" id="lb-cap"></span><button class="lx" type="button" id="lb-x" aria-label="Close photo" data-ta="closephoto">&times;</button><div class="lb-track" id="lb-track"></div><button class="lb-go prev" type="button" data-lbgo="-1" aria-label="Previous photo" data-ta="prevphoto"><svg width="20" height="16" viewBox="0 0 22 16" fill="none" aria-hidden="true"><path d="M9 1 2 8l7 7M2 8h19" stroke="currentColor" stroke-width="2"/></svg></button><button class="lb-go next" type="button" data-lbgo="1" aria-label="Next photo" data-ta="nextphoto"><svg width="20" height="16" viewBox="0 0 22 16" fill="none" aria-hidden="true"><path d="M13 1l7 7-7 7M20 8H1" stroke="currentColor" stroke-width="2"/></svg></button></div>
 <div class="toast" id="toast"></div>
 
 <svg class="grain" aria-hidden="true"><rect width="100%" height="100%" filter="url(#grainf)"/></svg>
@@ -1047,7 +1055,7 @@ const KA = {
 const KA_PH = {q:"მოძებნე კაფე, უბანი, ქუჩა", sname:"მაგ. Kokoro Coffee", sarea:"მაგ. ვაკე, ჭავჭავაძის გამზ.", swhy:"კარგი V60, დილით მშვიდია…",
   pname:"შენი კაფის სახელი", paddr:"ქუჩა, ნომერი, უბანი", phours:"ორშ–პარ 08–21, შაბ–კვ 09–20"};
 const KA_ARIA = {faveseg:"შენახული ან ნამყოფი", qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evfilters:"ივენთების ფილტრები", evview:"ხედი", evlist:"სია", evcal:"კალენდარი", evaria:"რა ხდება კაფეებში მალე",
-  share:"რჩეულების გაზიარება სურათად", logo:"ლოგო: ფინჯანი ზემოდან, წითელი ნიშნულით", details:"კაფის დეტალები", photo:"ფოტო", closephoto:"ფოტოს დახურვა"};
+  share:"რჩეულების გაზიარება სურათად", logo:"ლოგო: ფინჯანი ზემოდან, წითელი ნიშნულით", details:"კაფის დეტალები", photo:"ფოტო", closephoto:"ფოტოს დახურვა", prevphoto:"წინა ფოტო", nextphoto:"შემდეგი ფოტო"};
 const AREA_KA = {"Avlabari":"ავლაბარი","Bagebi":"ბაგები","Chugureti":"ჩუღურეთი","Dedaena Park":"დედაენის პარკი","Marjanishvili":"მარჯანიშვილი","Mtatsminda":"მთაწმინდა","Ortachala":"ორთაჭალა",
   "Old Tbilisi":"ძველი თბილისი","Rustaveli":"რუსთაველი","Saburtalo":"საბურთალო","Sololaki":"სოლოლაკი","Station Square":"სადგურის მოედანი","Vake":"ვაკე","Vera":"ვერა"};
 const areaOf = s => lang === "ka" ? (AREA_KA[s.area] || s.area) : s.area;
@@ -1233,12 +1241,35 @@ function photosHtml(s){
 function picsHtml(ps){
   return ps.length ? `<div class="pics">${ps.map(p => `<button type="button" data-photo="${esc(p.src)}" data-alt="${esc(p.alt)}" aria-label="${tr("Open","გახსენი:")} ${esc(p.alt)}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"></button>`).join("")}</div>` : "";
 }
-function openPhoto(src, alt){
-  const lb = document.getElementById("lightbox"), img = document.getElementById("lb-img");
-  img.src = src; img.alt = alt; document.getElementById("lb-cap").textContent = alt;
-  lb.hidden = false; document.getElementById("lb-x").focus();
+/* full size: every photo of the tapped strip, opened on the tapped one */
+let lbPics = [], lbAt = 0;
+function openPhoto(btn){
+  const all = [...btn.closest(".pics").querySelectorAll("[data-photo]")];
+  lbPics = all.map(b => ({src:b.dataset.photo, alt:b.dataset.alt}));
+  const track = document.getElementById("lb-track");
+  track.innerHTML = lbPics.map(p => `<div class="lb-slide"><img src="${esc(p.src)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"></div>`).join("");
+  document.getElementById("lightbox").hidden = false;
+  lbShow(all.indexOf(btn));
+  track.scrollTo({left:lbAt * track.clientWidth, behavior:"instant"});
+  document.getElementById("lb-x").focus();
 }
-function closePhoto(){ const lb = document.getElementById("lightbox"); lb.hidden = true; document.getElementById("lb-img").removeAttribute("src"); }
+function lbShow(i){
+  lbAt = i;
+  const n = lbPics.length;
+  document.getElementById("lb-cap").textContent = (n > 1 ? `${i + 1}/${n} · ` : "") + lbPics[i].alt;
+  document.querySelector(".lb-go.prev").hidden = i === 0;
+  document.querySelector(".lb-go.next").hidden = i === n - 1;
+}
+function lbGo(d){
+  const i = lbAt + d, track = document.getElementById("lb-track");
+  if(i < 0 || i >= lbPics.length) return;
+  track.scrollTo({left:i * track.clientWidth, behavior:calm() ? "instant" : "smooth"});
+}
+document.getElementById("lb-track").addEventListener("scroll", e => {
+  const w = e.target.clientWidth, i = w ? Math.round(e.target.scrollLeft / w) : lbAt;
+  if(i !== lbAt && lbPics[i]) lbShow(i);
+}, {passive:true});
+function closePhoto(){ document.getElementById("lightbox").hidden = true; document.getElementById("lb-track").innerHTML = ""; lbPics = []; }
 let sortBy = "open";   // "open" | "score"
 
 function metaLine(s, now){
@@ -2647,6 +2678,10 @@ function closeGlass(instant){
   later(() => { glass.className = "glass"; markRows(null); const r = faveRow(glassId); if(r) r.scrollIntoView({block:"nearest"}); }, 910);
   later(() => { glassPhase = "closed"; gc.className = "gc"; }, 1370);
 }
+addEventListener("keydown", e => {
+  if(document.getElementById("lightbox").hidden || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
+  e.preventDefault(); lbGo(e.key === "ArrowLeft" ? -1 : 1);
+});
 addEventListener("keydown", e => { if(e.key !== "Escape") return; if(!document.getElementById("lightbox").hidden){ closePhoto(); return; } if(mOpen){ closeMenu(); return; } if(rOpen){ closeRoasters(); return; } closeGlass(); });
 
 /* ---------- Menu: the three lines turn into ×, frosted glass grows out of the button ---------- */
@@ -2798,7 +2833,9 @@ gc.addEventListener("click", e => {
 });
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-photo]");
-  if(b){ e.stopPropagation(); openPhoto(b.dataset.photo, b.dataset.alt); return; }
+  if(b){ e.stopPropagation(); openPhoto(b); return; }
+  const go = e.target.closest("[data-lbgo]");
+  if(go){ e.stopPropagation(); lbGo(+go.dataset.lbgo); return; }
   if(e.target.closest("#lightbox")) closePhoto();
 }, true);
 
