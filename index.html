@@ -1228,7 +1228,9 @@ function linksHtml(s){
 /* photos: "photos/x.webp" or {"src": "...", "alt": "..."} */
 const photoList = s => (Array.isArray(s.photos) ? s.photos : []).map((p,i) => typeof p === "string" ? {src:p, alt:`${s.name}, ${tr("photo","ფოტო")} ${i+1}`} : {src:p.src, alt:(lang === "en" && p.alt) || `${s.name}, ${tr("photo","ფოტო")} ${i+1}`}).filter(p => p.src);
 function photosHtml(s){
-  const ps = photoList(s);
+  return picsHtml(photoList(s));
+}
+function picsHtml(ps){
   return ps.length ? `<div class="pics">${ps.map(p => `<button type="button" data-photo="${esc(p.src)}" data-alt="${esc(p.alt)}" aria-label="${tr("Open","გახსენი:")} ${esc(p.alt)}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"></button>`).join("")}</div>` : "";
 }
 function openPhoto(src, alt){
@@ -2572,7 +2574,9 @@ function evPageHtml(e, i, total){
     : e.source === "story" && sh && sh.instagram ? `<a href="https://www.instagram.com/${esc(sh.instagram)}/" target="_blank" rel="noopener" data-ev="event-story" data-shop="${esc(e.id)}">${tr("Their Instagram ↗","მათი Instagram ↗")}</a>`
     : `<span>${e.source === "story" ? tr("Instagram story","Instagram სთორი") : tr("Instagram post","Instagram პოსტი")}</span>`;
   // same layout as the "Event opened" design: tag line, title, shop link, one photo, text, facts, calendar, directions
-  const pic = sh ? photoList(sh)[0] : null;
+  // an event's own photos (events.json "photos", same shape as a shop's) win over the shop's first photo
+  const own = photoList({name:evL(e, "title"), photos:e.photos});
+  const pic = !own.length && sh ? photoList(sh)[0] : null;
   const row = (k, v) => `<div class="ep-row"><span>${k}</span>${v}</div>`;
   return `
     <div class="gtop">
@@ -2581,6 +2585,7 @@ function evPageHtml(e, i, total){
     <div class="fx s1 ep-tag"><span class="t">${esc(evTag(e))}</span>${x ? `<span>· ${x.wd} ${x.n} ${x.mon}${e.time ? " · " + esc(e.time) : ""}</span>` : `<span>· ${tr("seen ","ნანახია ")}${fmtDay(e.seen)}</span>`}</div>
     <h2 class="fx s2 ep-title">${esc(evL(e, "title"))}</h2>
     ${sh ? `<span class="fx s2"><button class="ep-shop" id="gevshop" type="button">${esc(e.who)}${many ? " · " + tr("all locations","ყველა ფილიალი") : ""} →</button></span>` : ""}
+    ${own.length ? `<div class="fx s3">${picsHtml(own)}</div>` : ""}
     ${pic ? `<img class="fx s3 ep-pic" src="${esc(pic.src)}" alt="${esc(pic.alt)}" loading="lazy">` : ""}
     <p class="fx s4 ep-text">${esc(evL(e, "text"))}</p>
     <div class="fx s5 ep-rows">
