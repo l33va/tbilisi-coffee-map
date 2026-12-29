@@ -207,7 +207,7 @@ main{position:fixed;top:0;bottom:0;left:0;right:0}   /* lists run under both gla
 #list,#faves,#events,#contact{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(var(--hdr-b) + 10px) 20px calc(var(--nav) + var(--safe-b) + 24px);
   scroll-padding:calc(var(--hdr-b) + 10px) 0 calc(var(--nav) + var(--safe-b) + 10px)}
 /* the map runs under the floating header; its controls start below the glass */
-.leaflet-top{top:calc(var(--hdr-b) + 4px) !important}
+.leaflet-top{top:calc(var(--hdr-b) + 4px) !important;z-index:800 !important}   /* a tall shop sheet covers the zoom buttons, so its × stays tappable */
 body.v-faves .search,body.v-faves .chips,body.v-contact .search,body.v-contact .chips,body.v-events #chips{display:none}
 body:not(.v-events) #ev-chips{display:none}
 #map{background:var(--bg)}
