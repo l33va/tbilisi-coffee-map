@@ -342,7 +342,11 @@
       "where_ka": "მთელი დეკემბერი",
       "text": "Bonobo's Rwanda Nyamasheke is the house batch brew, free for every guest until 18:00 all December. Bonobo's Peru Gesha is on the bar too.",
       "text_ka": "Bonobo-ს Rwanda Nyamasheke სახლის ბეჩ ბრუა, დეკემბერში ყველა სტუმრისთვის უფასო 18:00-მდე. ბარზეა Bonobo-ს Peru Gesha-ც.",
-      "url": "https://www.instagram.com/hatsandcoffeetbilisi/p/Dgeb3xWDXRz/"
+      "url": "https://www.instagram.com/hatsandcoffeetbilisi/p/Dgeb3xWDXRz/",
+      "photos": [
+        {"src": "photos/hats-bonobo-2026-12-1.webp", "alt": "Bag of Bonobo's Rwanda Nyamasheke"},
+        {"src": "photos/hats-bonobo-2026-12-2.webp", "alt": "Bag of Bonobo's Peru Gesha"}
+      ]
     },
     {
       "kind": "menu",
@@ -421,7 +425,12 @@
       "title_ka": "ბრანჩი და იაპონური ლანჩი",
       "text": "New brunch and lunch menus, with a Japanese lunch. Also gift boxes with tea, matcha and ceramics.",
       "text_ka": "ახალი ბრანჩის და ლანჩის მენიუ, იაპონური ლანჩით. ასევე სასაჩუქრე ყუთები ჩაით, მაჩით და კერამიკით.",
-      "url": "https://www.instagram.com/ayanomacoffee/p/Dgaq019kVHd/"
+      "url": "https://www.instagram.com/ayanomacoffee/p/Dgaq019kVHd/",
+      "photos": [
+        {"src": "photos/ayanoma-brunch-lunch-2026-12-1.webp", "alt": "Salmon salad bowl with a rice ball"},
+        {"src": "photos/ayanoma-brunch-lunch-2026-12-2.webp", "alt": "Chicken and vegetable bowl with a rice ball"},
+        {"src": "photos/ayanoma-brunch-lunch-2026-12-3.webp", "alt": "Sliced beef bowl with a rice ball"}
+      ]
     },
     {
       "kind": "menu",
@@ -851,7 +860,12 @@
       "text": "A winter drinks list: salted tangerine filter, raspberry cake mocha, tangerine calamansi lemonade, forest chamomile tea, a citrus cocktail and a buckwheat cheesecake latte.",
       "text_ka": "ზამთრის სასმელები: მანდარინის ფილტრი მარილით, ჟოლოს ნამცხვრის მოკა, მანდარინისა და კალამანსის ლიმონათი, ტყის გვირილის ჩაი, ციტრუსის კოქტეილი და წიწიბურის ჩიზქეიქის ლატე.",
       "source": "post",
-      "url": "https://www.instagram.com/karaqi.bakery.tbi/p/DhSYffzJccE/"
+      "url": "https://www.instagram.com/karaqi.bakery.tbi/p/DhSYffzJccE/",
+      "photos": [
+        {"src": "photos/karaqi-winter-2026-12-1.webp", "alt": "Four winter drinks on a metal tray"},
+        {"src": "photos/karaqi-winter-2026-12-2.webp", "alt": "Coffee drink with sugared berries"},
+        {"src": "photos/karaqi-winter-2026-12-3.webp", "alt": "Citrus cocktail in front of the Karaqi sign"}
+      ]
     },
     {
       "id": "okro-japanese-pastry-2026-12",
@@ -904,7 +918,12 @@
       "text": "Gingerbread latte, gingerbread hot cocoa and a caramel latte, next to the Christmas breakfasts with red caviar and salmon.",
       "text_ka": "ჯანჯაფილის ლატე, ჯანჯაფილის ცხელი კაკაო და კარამელის ლატე, წითელი ხიზილალითა და ორაგულით საშობაო საუზმეებთან ერთად.",
       "source": "post",
-      "url": "https://www.instagram.com/kartli.joys/p/Dgwl91cgnmb/"
+      "url": "https://www.instagram.com/kartli.joys/p/Dgwl91cgnmb/",
+      "photos": [
+        {"src": "photos/kartli-joys-gingerbread-2026-12-1.webp", "alt": "Gingerbread latte with whipped cream and a gingerbread man"},
+        {"src": "photos/kartli-joys-gingerbread-2026-12-2.webp", "alt": "Gingerbread hot cocoa with toasted meringue"},
+        {"src": "photos/kartli-joys-gingerbread-2026-12-3.webp", "alt": "Caramel latte with whipped cream and edible glitter"}
+      ]
     },
     {
       "id": "unity-christmas-2026-12",
@@ -938,7 +957,10 @@
       "text": "Glühwein is back for winter.",
       "text_ka": "ზამთრისთვის გლიუვაინი დაბრუნდა.",
       "source": "post",
-      "url": "https://www.instagram.com/asters_coffeeplace_tbilisi/p/DgzTw_AKzHH/"
+      "url": "https://www.instagram.com/asters_coffeeplace_tbilisi/p/DgzTw_AKzHH/",
+      "photos": [
+        {"src": "photos/asters-gluhwein-2026-12-1.webp", "alt": "Glass of Glühwein held up by a window with Christmas baubles"}
+      ]
     },
     {
       "id": "coffee-line-pumpkin-2026-12",
@@ -1041,7 +1063,10 @@
       "text": "Nur's Christmas Blend is back, with Christmas gift bags and new biscotti.",
       "text_ka": "Nur-ის საშობაო ბლენდი დაბრუნდა, საშობაო საჩუქრის ჩანთებით და ახალი ბისკოტით.",
       "source": "post",
-      "url": "https://www.instagram.com/nur_coffeeshop/p/Dg21YUWonkd/"
+      "url": "https://www.instagram.com/nur_coffeeshop/p/Dg21YUWonkd/",
+      "photos": [
+        {"src": "photos/nur-christmas-blend-2026-12-1.webp", "alt": "Illustration with a bag of Nur's Christmas Blend"}
+      ]
     },
     {
       "id": "slow-hot-chocolate-2026-12",
@@ -1443,7 +1468,11 @@
       "text": "New smoked salmon croissant and a bumble coffee (espresso with fresh orange juice), alongside the strawberry matcha and hot chocolate.",
       "text_ka": "ახალი შებოლილი ორაგულის კრუასანი და ბამბლ ყავა (ესპრესო ახალგამოწურული ფორთოხლის წვენით), მარწყვის მატჩასა და ცხელ შოკოლადთან ერთად.",
       "source": "post",
-      "url": "https://www.instagram.com/p/DhHyX6fANLJ/"
+      "url": "https://www.instagram.com/p/DhHyX6fANLJ/",
+      "photos": [
+        {"src": "photos/brio-salmon-croissant-2026-12-1.webp", "alt": "Smoked salmon croissant on a metal tray"},
+        {"src": "photos/brio-salmon-croissant-2026-12-2.webp", "alt": "Salmon croissant and a bumble coffee on an outdoor table"}
+      ]
     },
     {
       "id": "daisy-christmas-desserts-2026-12",
@@ -1461,7 +1490,12 @@
       "text": "Kartoshka cake with caramel and pecan, orange cake wrapped in white chocolate, and ginger caramel cheesecake.",
       "text_ka": "კარტოშკა კარამელითა და პეკანით, ფორთოხლის ნამცხვარი თეთრ შოკოლადში და ჯანჯაფილ-კარამელის ჩიზქეიქი.",
       "source": "post",
-      "url": "https://www.instagram.com/p/DhF4tStjGk8/"
+      "url": "https://www.instagram.com/p/DhF4tStjGk8/",
+      "photos": [
+        {"src": "photos/daisy-christmas-desserts-2026-12-1.webp", "alt": "Kartoshka cakes shaped like pine cones"},
+        {"src": "photos/daisy-christmas-desserts-2026-12-2.webp", "alt": "Orange cakes shaped like mandarins"},
+        {"src": "photos/daisy-christmas-desserts-2026-12-3.webp", "alt": "Ginger caramel cheesecake with a gingerbread man"}
+      ]
     },
     {
       "id": "pulp-winter-pastries-2026-12",
@@ -1495,7 +1529,12 @@
       "text": "Winter drinks and sweets, including a gingerbread latte and teddy bear cocoa.",
       "text_ka": "ზამთრის სასმელები და ტკბილეული, მათ შორის ჯანჯაფილის ლატე და დათუნია-კაკაო.",
       "source": "post",
-      "url": "https://www.instagram.com/p/DhCqV5blbpS/"
+      "url": "https://www.instagram.com/p/DhCqV5blbpS/",
+      "photos": [
+        {"src": "photos/spot-winter-2026-12-1.webp", "alt": "Gingerbread latte with whipped cream"},
+        {"src": "photos/spot-winter-2026-12-2.webp", "alt": "Teddy bear cocoa with marshmallows"},
+        {"src": "photos/spot-winter-2026-12-3.webp", "alt": "Apple-pear charlotte tea with whipped cream"}
+      ]
     },
     {
       "id": "chiti-new-year-2026-12",
@@ -1530,7 +1569,10 @@
       "text": "A Christmas menu by chef Eteri Dvalishvili, built on family recipes.",
       "text_ka": "შეფ ეთერი დვალიშვილის საშობაო მენიუ, ოჯახური რეცეპტების მიხედვით.",
       "source": "post",
-      "url": "https://www.instagram.com/p/DhDGE4qRJV_/"
+      "url": "https://www.instagram.com/p/DhDGE4qRJV_/",
+      "photos": [
+        {"src": "photos/chicos-christmas-2026-12-1.webp", "alt": "Christmas dishes and a red drink on the table"}
+      ]
     },
     {
       "id": "barr-hot-dog-2026-12",
@@ -1565,7 +1607,11 @@
       "text": "Whole pies to pre-order by DM for New Year's Eve, only 15 this year. Pick up on 31 December or arrange paid delivery.",
       "text_ka": "მთლიანი ღვეზლები ახალი წლისთვის, წინასწარი შეკვეთით DM-ში; წელს მხოლოდ 15. გატანა 31 დეკემბერს ან ფასიანი მიტანა.",
       "source": "post",
-      "url": "https://www.instagram.com/p/DhA8GjAI6Uc/"
+      "url": "https://www.instagram.com/p/DhA8GjAI6Uc/",
+      "photos": [
+        {"src": "photos/cavis-nye-pies-2026-12-1.webp", "alt": "Cherry pie"},
+        {"src": "photos/cavis-nye-pies-2026-12-2.webp", "alt": "Almond pie with plum"}
+      ]
     },
     {
       "id": "okro-cookie-boxes-2026-12",
@@ -1658,7 +1704,10 @@
       "where_ka": "12 Iakob Nikoladze St",
       "text": "A new menu of fresh dishes with Japanese-French flavours, plus freshly baked lavender and chocolate madeleines. The handmade cookie gift boxes are still on.",
       "text_ka": "ახალი მენიუ იაპონურ-ფრანგული გემოებით და ახლად გამომცხვარი ლავანდისა და შოკოლადის მადლენები. ხელნაკეთი ნამცხვრის სასაჩუქრე ყუთებიც ისევ არის.",
-      "source": "story"
+      "source": "story",
+      "photos": [
+        {"src": "photos/okro-new-menu-2026-12-21-1.webp", "alt": "Box of handmade cookies"}
+      ]
     },
     {
       "id": "baba-rain-christmas-coffee-2026-12-21",
@@ -1787,7 +1836,11 @@
       "text": "Mandarin V60, a Mandarin Bumble, coffee Glühwein (alcoholic or not) and Olivier salad. They also sell an 8-day advent calendar for the first days of January.",
       "text_ka": "მანდარინის V60, მანდარინის ბამბლი, ყავის გლინტვეინი (ალკოჰოლით ან მის გარეშე) და ოლივიე. ასევე იყიდება 8-დღიანი ადვენტ-კალენდარი იანვრის პირველი დღეებისთვის.",
       "source": "post",
-      "url": "https://www.instagram.com/bnkr_coffee_georgia/p/DhILWGnDXAf/"
+      "url": "https://www.instagram.com/bnkr_coffee_georgia/p/DhILWGnDXAf/",
+      "photos": [
+        {"src": "photos/bnkr-winter-specials-2026-12-1.webp", "alt": "Red winter drink with rosemary in an orange BNKR cup"},
+        {"src": "photos/bnkr-winter-specials-2026-12-2.webp", "alt": "Olivier salad on a black plate"}
+      ]
     },
     {
       "id": "sakhli-secret-santa-2026-12-26",
@@ -1893,7 +1946,12 @@
       "text": "Three seasonal drinks: gingerbread raf with oat milk and homemade gingerbread syrup, nutmeg mocha with homemade spiced chocolate syrup, and orange peel cacao with 70% dark chocolate and cinnamon.",
       "text_ka": "სამი სეზონური სასმელი: ჯანჯაფილის რაფი შვრიის რძით და სახლის ჯანჯაფილის სიროფით, მოკა მუსკატის კაკლით და სახლის სანელებლიანი შოკოლადის სიროფით, და კაკაო ფორთოხლის ცედრით, 70%-იანი შავი შოკოლადით და დარიჩინით.",
       "source": "post",
-      "url": "https://www.instagram.com/p/DhVH6ytpYAk/"
+      "url": "https://www.instagram.com/p/DhVH6ytpYAk/",
+      "photos": [
+        {"src": "photos/cityhikers-winter-2026-12-24-1.webp", "alt": "The three winter drinks together"},
+        {"src": "photos/cityhikers-winter-2026-12-24-2.webp", "alt": "Gingerbread raf with a gingerbread man"},
+        {"src": "photos/cityhikers-winter-2026-12-24-3.webp", "alt": "Orange peel cacao"}
+      ]
     },
     {
       "id": "pulp-evening-christmas-2026-12-24",
@@ -1933,7 +1991,11 @@
       "text_ka": "ზამთრის წყვილი, რომელსაც ერთად უკვეთავთ: შტოლენი ლიმნის კურდით და სანელებლიანი ცხელი ღვინო. 7 იანვრის ჩათვლით.",
       "source": "post",
       "url": "https://www.instagram.com/limona_bistro/p/DhUzAP8iNo7/",
-      "until": "2027-01-07"
+      "until": "2027-01-07",
+      "photos": [
+        {"src": "photos/limona-stollen-mulled-wine-2026-12-24-1.webp", "alt": "Stollen with lemon curd and a cup of mulled wine"},
+        {"src": "photos/limona-stollen-mulled-wine-2026-12-24-2.webp", "alt": "Close-up of the stollen with dried orange and lemon curd"}
+      ]
     },
     {
       "id": "unity-christmas-2026-12-24",
@@ -1950,7 +2012,10 @@
       "text": "Gingerbread latte, orange cocoa, eggnog, mulled wine, Christmas cookies and Christmas syrniki. The New Year gift sets for coffee lovers (55, 100 or 155 GEL) are still on.",
       "text_ka": "ჯანჯაფილის ლატე, ფორთოხლის კაკაო, ეგნოგი, ცხელი ღვინო, საშობაო ორცხობილები და საშობაო სირნიკები. ყავის მოყვარულთა საახალწლო ნაკრებებიც (55, 100 ან 155 ლარი) ისევ არის.",
       "source": "post",
-      "url": "https://www.instagram.com/unity_bistro/reel/DhP6yW9I2sr/"
+      "url": "https://www.instagram.com/unity_bistro/reel/DhP6yW9I2sr/",
+      "photos": [
+        {"src": "photos/unity-christmas-2026-12-24-1.webp", "alt": "Christmas drinks, cookies and syrniki on the table"}
+      ]
     },
     {
       "id": "coffee-line-duck-2026-12-24",
@@ -1984,7 +2049,11 @@
       "text": "Swedish mulled wine with orange, lemon, cinnamon, ginger, cloves and cardamom, served with raisins and almonds in the cup. The saffron buns (lussekatter) are still being baked.",
       "text_ka": "შვედური ცხელი ღვინო ფორთოხლით, ლიმნით, დარიჩინით, ჯანჯაფილით, მიხაკით და კარდამონით; ჭიქაში ქიშმიშს და ნუშსაც უმატებენ. ზაფრანის ფუნთუშებს (ლუსეკატერს) ისევ აცხობენ.",
       "source": "post",
-      "url": "https://www.instagram.com/fika_swedish_cafe/p/DhPkmdkjGLJ/"
+      "url": "https://www.instagram.com/fika_swedish_cafe/p/DhPkmdkjGLJ/",
+      "photos": [
+        {"src": "photos/fika-glogg-2026-12-24-1.webp", "alt": "Glass of glögg held next to a felt gnome"},
+        {"src": "photos/fika-glogg-2026-12-24-2.webp", "alt": "Glass of glögg on a saucer"}
+      ]
     },
     {
       "id": "loomba-desserts-2026-12-24",
@@ -2001,7 +2070,11 @@
       "text": "New small desserts, and freshly made sandwiches on sourdough or ciabatta.",
       "text_ka": "ახალი პატარა დესერტები და ახლად მომზადებული სენდვიჩები საფუვრიან პურზე ან ჩაბატაზე.",
       "source": "post",
-      "url": "https://www.instagram.com/loombafoodlab/p/DhU0ciwDQnq/"
+      "url": "https://www.instagram.com/loombafoodlab/p/DhU0ciwDQnq/",
+      "photos": [
+        {"src": "photos/loomba-desserts-2026-12-24-1.webp", "alt": "Small chocolate desserts on white plates"},
+        {"src": "photos/loomba-desserts-2026-12-24-2.webp", "alt": "Small dessert with a purple latte"}
+      ]
     },
     {
       "id": "day-off-holiday-2026-12-24",
@@ -2018,7 +2091,10 @@
       "text": "Holiday drinks, and crunchy mini croissants served like cereal with day off.'s signature milk.",
       "text_ka": "საშობაო სასმელები და ხრაშუნა მინი კრუასანები day off.-ის საფირმო რძით.",
       "source": "post",
-      "url": "https://www.instagram.com/dayoff.geo/p/DhSHi94KIJv/"
+      "url": "https://www.instagram.com/dayoff.geo/p/DhSHi94KIJv/",
+      "photos": [
+        {"src": "photos/day-off-holiday-2026-12-24-1.webp", "alt": "Mini croissant cereal with milk and a \"For Santa\" card"}
+      ]
     },
     {
       "id": "chika-gingerbread-2026-12-24",
@@ -2037,7 +2113,11 @@
       "text": "Decorated gingerbread cookies at all three locations. Rustaveli and Laghidze also have the Christmas stollen and specials: caviar toast, Olivier with salmon or ham, and cottage cheese pancakes with dulce de leche.",
       "text_ka": "მორთული ჯანჯაფილის ორცხობილები სამივე ფილიალში. რუსთაველსა და ლაღიძეზე ასევე არის საშობაო შტოლენი და საახალწლო მენიუ: ტოსტი ხიზილალით, ოლივიე ორაგულით ან ლორით და მაჭკატები დულსე დე ლეჩეთი.",
       "source": "post",
-      "url": "https://www.instagram.com/chika.coffee/p/DhSbz1Mjg1c/"
+      "url": "https://www.instagram.com/chika.coffee/p/DhSbz1Mjg1c/",
+      "photos": [
+        {"src": "photos/chika-gingerbread-2026-12-24-1.webp", "alt": "Four gingerbread cookies: snow bear, gingerbread man, Christmas tree and snowman"},
+        {"src": "photos/chika-gingerbread-2026-12-24-2.webp", "alt": "Decorated gingerbread cookies"}
+      ]
     },
     {
       "id": "baba-cocoa-2026-12-24",
@@ -2071,7 +2151,10 @@
       "text": "Made by Ruby: ginger cookies, cherry and blueberry jam, Christmas tea, adjika, a card and a 15% off certificate for breakfast or lunch. Order and ask the price by DM. The big pancakes, sweet or savoury, are still on.",
       "text_ka": "Ruby-ს მომზადებული: ჯანჯაფილის ორცხობილები, ალუბლის და მოცვის ჯემი, საშობაო ჩაი, აჯიკა, ბარათი და 15%-იანი ფასდაკლების სერტიფიკატი საუზმეზე ან ლანჩზე. შეკვეთა და ფასი DM-ით. დიდი პანქეიქები, ტკბილი ან მარილიანი, ისევ არის.",
       "source": "post",
-      "url": "https://www.instagram.com/ruby_tbilisi/p/DhQd88IEUqm/"
+      "url": "https://www.instagram.com/ruby_tbilisi/p/DhQd88IEUqm/",
+      "photos": [
+        {"src": "photos/ruby-gift-box-2026-12-24-1.webp", "alt": "Open gift box with ginger cookies, jams and a 15% off card"}
+      ]
     },
     {
       "id": "arka-new-year-cake-2026-12-24",
@@ -2088,7 +2171,10 @@
       "text": "Arka is taking pre-orders for its New Year's Eve cake. Price not listed; ask by DM.",
       "text_ka": "Arka საახალწლო ტორტზე წინასწარ შეკვეთებს იღებს. ფასი მითითებული არ არის; ჰკითხეთ DM-ით.",
       "source": "story",
-      "until": "2026-12-31"
+      "until": "2026-12-31",
+      "photos": [
+        {"src": "photos/arka-new-year-cake-2026-12-24-1.webp", "alt": "Arka's cake with lit sparklers"}
+      ]
     },
     {
       "id": "sali-festive-2026-12-27",
@@ -2148,7 +2234,12 @@
       "text": "Caviar toast (32 GEL), Olivier muffins with ham, shrimp or red caviar (25–30), a smoked cheese sandwich (30), mulled wine (16, or 14 alcohol-free), Irish coffee with blackcurrant (20) and Christmas cocoa (16). The winter drinks, among them Tbilisi Loves You and the mandarin matcha, are still on.",
       "text_ka": "ტოსტი ხიზილალით (32 ლარი), ოლივიეს მაფინები ლორით, კრევეტით ან წითელი ხიზილალით (25–30), სენდვიჩი შებოლილი ყველით (30), ცხელი ღვინო (16, უალკოჰოლო 14), ირლანდიური ყავა შავი მოცხარით (20) და საშობაო კაკაო (16). ზამთრის სასმელებიც ისევ არის, მათ შორის Tbilisi Loves You და მანდარინის მატჩა.",
       "source": "post",
-      "url": "https://www.instagram.com/minda.cafe/p/DhVRYYPpAKp/"
+      "url": "https://www.instagram.com/minda.cafe/p/DhVRYYPpAKp/",
+      "photos": [
+        {"src": "photos/minda-new-year-2026-12-27-1.webp", "alt": "Caviar toast"},
+        {"src": "photos/minda-new-year-2026-12-27-2.webp", "alt": "Olivier muffin with red caviar"},
+        {"src": "photos/minda-new-year-2026-12-27-3.webp", "alt": "Irish coffee with cream"}
+      ]
     },
     {
       "id": "slow-gluhwein-panettone-2026-12-27",
@@ -2166,7 +2257,10 @@
       "text": "New Glühwein with orange, honey and winter spices, 17 GEL. Also a Christmas panettone with raisins, in limited numbers: pre-order by DM for 30 or 31 December.",
       "text_ka": "ახალი ცხელი ღვინო ფორთოხლით, თაფლით და ზამთრის სანელებლებით, 17 ლარი. ასევე საშობაო პანეტონე ქიშმიშით, შეზღუდული რაოდენობით: წინასწარი შეკვეთა DM-ით, 30 ან 31 დეკემბრისთვის.",
       "source": "post",
-      "url": "https://www.instagram.com/slow.tbilisi/p/DhcxC78Hk7-/"
+      "url": "https://www.instagram.com/slow.tbilisi/p/DhcxC78Hk7-/",
+      "photos": [
+        {"src": "photos/slow-gluhwein-panettone-2026-12-27-1.webp", "alt": "Cup of Glühwein with orange"}
+      ]
     },
     {
       "id": "no-more-mondays-gluhwein-2026-12-27",
@@ -2183,7 +2277,10 @@
       "text": "Mulled wine with spices and plenty of orange peel, from 13 GEL a mug.",
       "text_ka": "ცხელი ღვინო სანელებლებით და ბევრი ფორთოხლის ცედრით, ჭიქა 13 ლარიდან.",
       "source": "post",
-      "url": "https://www.instagram.com/nomomocafe/reel/DhX0rF8KmIV/"
+      "url": "https://www.instagram.com/nomomocafe/reel/DhX0rF8KmIV/",
+      "photos": [
+        {"src": "photos/no-more-mondays-gluhwein-2026-12-27-1.webp", "alt": "Red mug of Glühwein"}
+      ]
     },
     {
       "id": "808-staff-bowls-2026-12-27",
@@ -2200,7 +2297,12 @@
       "text": "The team's own daily lunch is now on the menu, in three bowls: salmon and shrimp, chicken teriyaki, or fully vegan.",
       "text_ka": "გუნდის ყოველდღიური ლანჩი ახლა მენიუშია, სამი ბოული: ორაგული და კრევეტი, ქათამი ტერიაკი ან სრულად ვეგანური.",
       "source": "post",
-      "url": "https://www.instagram.com/808.eightoeight/p/DhcV6t7jQgs/"
+      "url": "https://www.instagram.com/808.eightoeight/p/DhcV6t7jQgs/",
+      "photos": [
+        {"src": "photos/808-staff-bowls-2026-12-27-1.webp", "alt": "Salmon and shrimp bowl"},
+        {"src": "photos/808-staff-bowls-2026-12-27-2.webp", "alt": "Chicken teriyaki bowl"},
+        {"src": "photos/808-staff-bowls-2026-12-27-3.webp", "alt": "Vegan bowl"}
+      ]
     },
     {
       "id": "baba-chocolate-box-2026-12-27",
@@ -2217,7 +2319,10 @@
       "text": "A Tbilisi and Christmas themed box of bonbons, with fillings such as pine ganache, salted caramel and black currant. Also new beans from Spanish roasters, sold by the bag. The Cocoa Special, stollen and Christmas tree croissants were also added this month.",
       "text_ka": "თბილისისა და შობის თემაზე შექმნილი ბონბონების ყუთი, მათ შორის ფიჭვის განაშით, მარილიანი კარამელით და შავი მოცხარით. ასევე ახალი ყავა ესპანელი როსტერებისგან, შეკვრებით. ამ თვეში დაემატა განსაკუთრებული კაკაო, შტოლენი და ნაძვის ხე-კრუასანებიც.",
       "source": "post",
-      "url": "https://www.instagram.com/baba_bakery_tbilisi/reel/DhcPAWdTW21/"
+      "url": "https://www.instagram.com/baba_bakery_tbilisi/reel/DhcPAWdTW21/",
+      "photos": [
+        {"src": "photos/baba-chocolate-box-2026-12-27-1.webp", "alt": "Tbilisi and Christmas themed box of bonbons"}
+      ]
     },
     {
       "id": "sash-new-year-salads-2026-12-27",
@@ -2235,7 +2340,10 @@
       "text": "New Year salad orders are open, and each comes with a handmade mini mug for your tree by @ma.ceramic.studio. DM \"salad\" for the menu and prices. Pick up until 31 December, 14:00.",
       "text_ka": "საახალწლო სალათების შეკვეთა ღიაა და თითოეულს ნაძვის ხისთვის ხელნაკეთი მინი ფინჯანი მოჰყვება @ma.ceramic.studio-სგან. მენიუსა და ფასებისთვის მისწერეთ DM-ით „salad“. გატანა 31 დეკემბრის 14:00-მდე.",
       "source": "post",
-      "url": "https://www.instagram.com/sash.coffee/reel/Dhae1jDIYbt/"
+      "url": "https://www.instagram.com/sash.coffee/reel/Dhae1jDIYbt/",
+      "photos": [
+        {"src": "photos/sash-new-year-salads-2026-12-27-1.webp", "alt": "Bowl of Olivier salad and a mini mug"}
+      ]
     },
     {
       "id": "coffee-line-salad-set-2026-12-27",
@@ -2252,7 +2360,11 @@
       "text": "A set of classic New Year salads. The duck with caramelised pear was also added this week, for a limited time.",
       "text_ka": "კლასიკური საახალწლო სალათების სეტი. ამ კვირაში დაემატა იხვიც დაკარამელებული მსხლით, შეზღუდული დროით.",
       "source": "post",
-      "url": "https://www.instagram.com/coffee_line.ge/reel/DhXiWq3swNk/"
+      "url": "https://www.instagram.com/coffee_line.ge/reel/DhXiWq3swNk/",
+      "photos": [
+        {"src": "photos/coffee-line-salad-set-2026-12-27-1.webp", "alt": "Three New Year salads on a plate"},
+        {"src": "photos/coffee-line-salad-set-2026-12-27-2.webp", "alt": "Duck with caramelised pear"}
+      ]
     },
     {
       "id": "bliss-pretzel-2026-12-27",
@@ -2270,7 +2382,10 @@
       "text": "Pretzels made to a German recipe, with salt brought from Germany. The Danube Wave and Bee Sting cakes are at both Bliss Tunes and Bliss Corner. Christmas stollen was added earlier this month.",
       "text_ka": "ბრეცელი გერმანული რეცეპტით და გერმანიიდან ჩამოტანილი მარილით. ნამცხვრები „დუნაის ტალღა“ და „ფუტკრის ნაკბენი“ Bliss Tunes-შიც არის და Bliss Corner-შიც. საშობაო შტოლენი ამ თვის დასაწყისში დაემატა.",
       "source": "post",
-      "url": "https://www.instagram.com/blisstunes_/p/DhafBHhpY78/"
+      "url": "https://www.instagram.com/blisstunes_/p/DhafBHhpY78/",
+      "photos": [
+        {"src": "photos/bliss-pretzel-2026-12-27-1.webp", "alt": "Pretzel on a green plate"}
+      ]
     },
     {
       "id": "cafe-stories-chicken-2026-12-27",
@@ -2287,7 +2402,11 @@
       "text": "A new dish: chicken fillet in a garlic cream sauce.",
       "text_ka": "ახალი კერძი: ქათმის ფილე ნივრიან ნაღების სოუსში.",
       "source": "post",
-      "url": "https://www.instagram.com/cafestories.ge/p/DhX2LASDWpe/"
+      "url": "https://www.instagram.com/cafestories.ge/p/DhX2LASDWpe/",
+      "photos": [
+        {"src": "photos/cafe-stories-chicken-2026-12-27-1.webp", "alt": "Chicken fillet in garlic cream sauce with bread"},
+        {"src": "photos/cafe-stories-chicken-2026-12-27-2.webp", "alt": "The chicken dish with a glass of wine"}
+      ]
     },
     {
       "id": "industrial-free-coffee-2026-12-27",
@@ -2304,7 +2423,10 @@
       "text": "Order any breakfast and get a small Americano or cappuccino free.",
       "text_ka": "ნებისმიერ საუზმესთან პატარა ამერიკანო ან კაპუჩინო უფასოა.",
       "source": "post",
-      "url": "https://www.instagram.com/industrialcoffee.ge/reel/DhZ5zbnACuJ/"
+      "url": "https://www.instagram.com/industrialcoffee.ge/reel/DhZ5zbnACuJ/",
+      "photos": [
+        {"src": "photos/industrial-free-coffee-2026-12-27-1.webp", "alt": "Breakfast plate with berries and two dips"}
+      ]
     },
     {
       "id": "shavi-drip-bags-2026-12-27",
@@ -2324,7 +2446,10 @@
       "text": "Drip bags are now sold at all Shavi locations. New on filter: a washed Ethiopia Yirgacheffe Chelbesa. The Christmas Blend came out earlier this month.",
       "text_ka": "დრიპ-პაკეტები უკვე იყიდება Shavi-ს ყველა ფილიალში. ახალი ფილტრ ყავა: გარეცხილი Ethiopia Yirgacheffe Chelbesa. საშობაო ბლენდი ამ თვის დასაწყისში გამოვიდა.",
       "source": "post",
-      "url": "https://www.instagram.com/shavi.coffee/reel/DhX7jMGAotA/"
+      "url": "https://www.instagram.com/shavi.coffee/reel/DhX7jMGAotA/",
+      "photos": [
+        {"src": "photos/shavi-drip-bags-2026-12-27-1.webp", "alt": "Coffee brewing in a Shavi drip bag"}
+      ]
     },
     {
       "id": "barr-holiday-cups-2026-12-27",
@@ -2342,7 +2467,11 @@
       "text": "Limited-edition holiday cups. Until 31 January, 1 GEL from every large drink goes to First Step Georgia, which supports children with disabilities and their families. The hot dog and Sandough were also new this month.",
       "text_ka": "სადღესასწაულო ჭიქების შეზღუდული სერია. 31 იანვრამდე ყოველი დიდი სასმელიდან 1 ლარი გადაეცემა First Step Georgia-ს, რომელიც შშმ ბავშვებს და მათ ოჯახებს ეხმარება. ამ თვის სიახლეებია ჰოთ-დოგი და Sandough-ც.",
       "source": "post",
-      "url": "https://www.instagram.com/barr.tbs/p/DhXxqTjDU6t/"
+      "url": "https://www.instagram.com/barr.tbs/p/DhXxqTjDU6t/",
+      "photos": [
+        {"src": "photos/barr-holiday-cups-2026-12-27-1.webp", "alt": "Holiday cup held in a hand"},
+        {"src": "photos/barr-holiday-cups-2026-12-27-2.webp", "alt": "Stacks of holiday cups at the bar"}
+      ]
     },
     {
       "id": "baho-advent-calendar-2026-12-27",
@@ -2377,7 +2506,10 @@
       "text": "Brioche with cream cheese and caviar.",
       "text_ka": "ბრიოში კრემ-ყველით და ხიზილალით.",
       "source": "post",
-      "url": "https://www.instagram.com/minimalist.tbilisi/reel/DhYKb3zu3tq/"
+      "url": "https://www.instagram.com/minimalist.tbilisi/reel/DhYKb3zu3tq/",
+      "photos": [
+        {"src": "photos/minimalist-caviar-brioche-2026-12-27-1.webp", "alt": "Brioche with cream cheese and caviar"}
+      ]
     },
     {
       "id": "chiti-new-year-drinks-2026-12-27",
@@ -2395,7 +2527,12 @@
       "text": "Teddybear cocoa, apple-pear charlotte tea, gingerbread latte, cocoa with Baileys and an Earl Grey matcha. The New Year's food menu, with Olivier, dressed herring and caviar toast, is still on.",
       "text_ka": "დათუნია-კაკაო, ვაშლისა და მსხლის შარლოტის ჩაი, ჯანჯაფილის ლატე, კაკაო Baileys-ით და ერლ გრეის მატჩა. საახალწლო კერძებიც ისევ არის: ოლივიე, შუბა და ტოსტი ხიზილალით.",
       "source": "post",
-      "url": "https://www.instagram.com/chiti.cafe/p/Dhc-wAKirVa/"
+      "url": "https://www.instagram.com/chiti.cafe/p/Dhc-wAKirVa/",
+      "photos": [
+        {"src": "photos/chiti-new-year-drinks-2026-12-27-1.webp", "alt": "Teddybear cocoa"},
+        {"src": "photos/chiti-new-year-drinks-2026-12-27-2.webp", "alt": "Apple-pear charlotte tea"},
+        {"src": "photos/chiti-new-year-drinks-2026-12-27-3.webp", "alt": "Gingerbread latte"}
+      ]
     },
     {
       "id": "abyssinia-ideali-2026-12-27",
@@ -2411,7 +2548,10 @@
       "where_ka": "5 Besiki Square",
       "text": "Ideali cake, a New Year tradition in the owners' family, served with Georgian tea and homemade jam for 20.50 GEL.",
       "text_ka": "ტორტი იდეალი, მფლობელების ოჯახის საახალწლო ტრადიცია, ქართული ჩაით და სახლის მურაბით, 20.50 ლარი.",
-      "source": "story"
+      "source": "story",
+      "photos": [
+        {"src": "photos/abyssinia-ideali-2026-12-27-1.webp", "alt": "Slice of Ideali cake"}
+      ]
     },
     {
       "id": "western-coffee-new-year-pre-party-2026-12-31",
