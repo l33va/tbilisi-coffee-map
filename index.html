@@ -628,6 +628,19 @@ html.calm .gstain.land{animation:none}
 .awl small{display:block}
 html:not([data-theme="light"]) :is(.awb,.awl) img{filter:drop-shadow(0 0 .6px rgba(255,255,255,.75))}   /* keeps black badges visible on dark */
 @media (prefers-reduced-motion:reduce){.awl{animation:none}}
+/* hours today: a tap opens the whole week */
+.ginf.ghrs{width:100%;min-height:44px;text-align:left}
+.ghrs .hv{display:flex;align-items:center;gap:8px}
+.ghrs svg{width:9px;height:6px;flex:none;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ghrs[aria-expanded="true"]{border-bottom-color:transparent}
+.ghrs[aria-expanded="true"] svg{transform:rotate(180deg)}
+.ghrs:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.gweek{list-style:none;scroll-margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--g-line);animation:gsItem .42s cubic-bezier(.16,1,.3,1) both}
+.gweek[hidden]{display:none}
+.gweek li{display:flex;justify-content:space-between;gap:12px;padding:5px 17px 5px 0;font-size:12px;line-height:1.35;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.gweek li.now{color:var(--fg);font-weight:500}
+.gweek small{margin-left:8px;font-size:11px}
+@media (prefers-reduced-motion:reduce){.gweek{animation:none}.ghrs svg{transition:none}}
 /* roaster: links in the shop card, the picker, the Beans line */
 .ginf.groast{height:auto;min-height:40px;padding:8px 0;align-items:flex-start}
 .rlinks{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;text-align:right}
@@ -1086,6 +1099,10 @@ function span(str){
   if(close <= open) close += 1440;              // closes after midnight
   return {open, close};
 }
+/* a shop's hours k days from today in Tbilisi (-1 = yesterday): special dates (holidays) win over the usual week */
+const dateIn = k => new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Tbilisi"}).format(new Date(Date.now() + k*864e5));
+const specialOn = (shop, k) => { const v = (shop.special || {})[dateIn(k)]; return typeof v === "string" ? v : null; };
+const hoursOn = (shop, k) => specialOn(shop, k) ?? shop.hours[(tbilisiNow().day + k + 7) % 7];
 function status(shop, now = tbilisiNow()){
   const today = span(shop.hours[now.day]);
   const yest  = span(shop.hours[(now.day+6)%7]);
@@ -2406,6 +2423,20 @@ function awardsHtml(s){
       <ul class="awl" id="gawl" hidden>${list.map(a => `<li><a href="${a.url}" target="_blank" rel="noopener" data-ev="award" data-shop="${s.id}">${img(a)}<span><b>${esc(a.text)}</b><small>${esc(a.name)}</small></span><i>${a.year} ↗</i></a></li>`).join("")}</ul>
     </div>`;
 }
+/* today's hours; a tap opens the week, Monday to Sunday, each day read for its next date so holiday hours land on the right day */
+const DAYS_LONG = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+const DAYS_LONG_KA = ["ორშაბათი","სამშაბათი","ოთხშაბათი","ხუთშაბათი","პარასკევი","შაბათი","კვირა"];
+function hoursHtml(s){
+  const day = tbilisiNow().day, today = hoursOn(s, 0);
+  const rows = DAYS_LONG.map((d, i) => {
+    const k = (i - day + 7) % 7, h = hoursOn(s, k), sp = specialOn(s, k) != null, x = sp ? evDay(dateIn(k)) : null;
+    return `<li class="${k ? "" : "now"}${h ? "" : " off"}"${k ? "" : ' aria-current="date"'}><span>${tr(d, DAYS_LONG_KA[i])}${x ? `<small>${x.n} ${x.mon}</small>` : ""}</span><span>${h ? esc(h.replace("-", "–")) : tr("Closed","დაკეტილია")}</span></li>`;
+  }).join("");
+  return `<div class="fx s7">
+      <button type="button" class="ginf ghrs" id="ghrs" aria-expanded="false" aria-controls="gweek"><span>${tr("Hours today","დღეს ღიაა")}</span><span class="hv">${today ? esc(today.replace("-", "–")) : tr("Closed today","დღეს დაკეტილია")}<svg viewBox="0 0 9 6" fill="none" aria-hidden="true"><path d="M1 1l3.5 3.5L8 1" stroke="currentColor" stroke-width="1.5"/></svg></span></button>
+      <ul class="gweek" id="gweek" aria-label="${tr("Hours this week","კვირის საათები")}" hidden>${rows}</ul>
+    </div>`;
+}
 const distHtml = s => s._d != null
   ? `<span class="gbig">${longDist(s._d)}</span><span class="glab">${tr("From where you are","შენგან")}</span>`
   : `<button class="gloc" id="gloc" type="button">${tr("Show distance from me →","მანძილის ჩვენება →")}</button>`;
@@ -2425,7 +2456,6 @@ function glassHtml(s, i, total, back){
   const status = st.open
     ? (soon ? tr(`Closing in ${st.closesIn} min`, `იკეტება ${st.closesIn} წუთში`) : tr("Open now","ახლა ღიაა")) + tr(` · till ${closeAt}`, ` · ${closeAt}-მდე`)
     : tr("Closed","დაკეტილია") + (st.opensIn != null ? " · " + whenText(st, now) : "");
-  const hrs = s.hours[now.day] ? s.hours[now.day].replace("-", "–") : tr("Closed today","დღეს დაკეტილია");
   const pr = s.prices || {};
   const missing = !isPrice(pr.espresso) || !isPrice(pr.cappuccino) || !isPrice(pr.batch);
   return `
@@ -2447,7 +2477,7 @@ function glassHtml(s, i, total, back){
     <div class="ginfo">
       <span class="fx s6 ginf groast"><span>${tr("Roaster","როუსტერი")}</span>${roastersOf(s).length ? `<span class="rlinks">${roastersOf(s).map(r => `<button type="button" data-roaster-go="${esc(r)}">${esc(r)} →</button>`).join("")}</span>` : roasterText(s)}</span>
       ${awardsHtml(s)}
-      <span class="fx s7 ginf"><span>${tr("Hours today","დღეს ღიაა")}</span><span>${esc(hrs)}</span></span>
+      ${hoursHtml(s)}
       <div class="fx s7 g2"><span class="ginf"><span>${tr("Pets","ცხოველები")}</span>${yesNo(s.pets)}</span><span class="ginf"><span>${tr("Laptop","ლეპტოპი")}</span>${yesNo(s.laptop)}</span></div>
     </div>
     <div class="fx s7 glinks"><button type="button" id="gmap">${tr("Map →","რუკა →")}</button><a href="${googleUrl(s)}" target="_blank" rel="noopener" data-ev="google" data-shop="${s.id}" aria-label="${tr("Google reviews","Google შეფასებები")}">Google ↗</a>${igLink(s)}${deliveryHtml(s)}</div>
@@ -2487,11 +2517,15 @@ function fillCard(s, i, total, back, onBack){
   document.getElementById("gshare").onclick = () => toggleShareMenu(id);
   bindSave(id); bindDist();
   const tell = document.getElementById("gtell"); if(tell) tell.onclick = () => tellUs(id);
-  const aw = document.getElementById("gaw"); if(aw) aw.onclick = () => {
-    const open = aw.getAttribute("aria-expanded") !== "true";
-    aw.setAttribute("aria-expanded", open);
-    document.getElementById("gawl").hidden = !open;
-  };
+  [["gaw", "gawl"], ["ghrs", "gweek"]].forEach(([btn, list]) => {   // lines that open a list under them
+    const b = document.getElementById(btn); if(!b) return;
+    b.onclick = () => {
+      const open = b.getAttribute("aria-expanded") !== "true";
+      b.setAttribute("aria-expanded", open);
+      document.getElementById(list).hidden = !open;
+      if(open && list === "gweek") document.getElementById(list).scrollIntoView({block:"nearest", behavior:calm() ? "auto" : "smooth"});   // the line sits low on the card
+    };
+  });
 }
 // swap what the open glass shows (event page <-> shop card), blurring the new content in
 function swapGlass(fill){
