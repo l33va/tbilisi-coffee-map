@@ -33,6 +33,7 @@ More than one Claude chat works on this repo (one for shop data, one for design)
 - `prices` in GEL: `espresso`, `cappuccino`, `batch`; a number or two sizes `[9, 13]`.
   Only from a menu or Levan's confirmation. Never guess.
 - `pets`, `laptop`: leave them out of new shops (the app shows "Not listed"); add `true`/`false` only when confirmed.
+- `breakfast`: `true` for shops that serve breakfast or brunch (the Breakfast filter). Only when confirmed; leave it out otherwise.
 - `beans`, `roasts`, `roaster`: only set when confirmed. Say what's unconfirmed.
 - `top`: place in the Google reviews ranking (1 = best), the default list order when location is off.
   Score = (reviews × rating + m × map average) / (reviews + m), m from the data (29 in Dec 2026); script and data in the project files
