@@ -526,6 +526,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -642,6 +643,7 @@
       "roasts": true,
       "beans": true,
       "laptop": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -676,6 +678,7 @@
       "roasts": true,
       "beans": true,
       "laptop": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60"
@@ -773,6 +776,7 @@
       ],
       "roasts": true,
       "beans": true,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -964,6 +968,7 @@
       "roasts": false,
       "beans": false,
       "laptop": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -1027,6 +1032,7 @@
         "Mamuli",
         "Tasty Coffee"
       ],
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -1124,6 +1130,7 @@
       "roasts": false,
       "beans": false,
       "laptop": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -1182,6 +1189,7 @@
       },
       "roasts": true,
       "beans": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -1227,6 +1235,7 @@
       },
       "roasts": true,
       "beans": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -1272,6 +1281,7 @@
       },
       "roasts": true,
       "beans": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -1450,6 +1460,7 @@
       "roasts": false,
       "beans": false,
       "laptop": true,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -1492,6 +1503,7 @@
       "roasts": false,
       "beans": false,
       "laptop": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -1611,6 +1623,7 @@
       "roaster": [
         "Shavi"
       ],
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -1664,6 +1677,7 @@
       "roaster": [
         "Bonanza"
       ],
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60"
@@ -1729,6 +1743,7 @@
         "Mamuli",
         "Tasty Coffee"
       ],
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -1797,6 +1812,7 @@
       "roasts": false,
       "beans": false,
       "pets": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -2083,6 +2099,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -2125,6 +2142,7 @@
       "beans": false,
       "laptop": true,
       "pets": true,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -2289,6 +2307,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60"
@@ -2408,6 +2427,7 @@
         "Mamuli",
         "Tsvari"
       ],
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -2631,6 +2651,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -2789,6 +2810,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -2902,6 +2924,7 @@
       ],
       "roasts": true,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -2995,6 +3018,7 @@
       ],
       "roasts": true,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -3073,6 +3097,7 @@
       ],
       "roasts": true,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -3138,6 +3163,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -3265,6 +3291,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -3336,6 +3363,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -3449,6 +3477,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -3507,6 +3536,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -3566,6 +3596,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -3616,6 +3647,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -3665,6 +3697,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -3715,6 +3748,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -3874,6 +3908,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -3936,6 +3971,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -3996,6 +4032,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -4095,6 +4132,7 @@
       },
       "roasts": true,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -4204,6 +4242,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -4260,6 +4299,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -4324,6 +4364,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -4440,6 +4481,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
@@ -4796,6 +4838,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -4996,6 +5039,7 @@
       },
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -5047,6 +5091,7 @@
       },
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -5104,6 +5149,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -5159,6 +5205,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60"
@@ -5231,6 +5278,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -5317,6 +5365,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso"
       ],
@@ -5397,6 +5446,7 @@
       ],
       "roasts": false,
       "beans": false,
+      "breakfast": true,
       "brew": [
         "espresso",
         "batch"
@@ -5533,6 +5583,7 @@
         "09:00-19:00",
         "09:00-19:00"
       ],
+      "breakfast": true,
       "brew": [
         "espresso",
         "v60",
