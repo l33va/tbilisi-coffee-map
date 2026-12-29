@@ -57,6 +57,8 @@ More than one Claude chat works on this repo (one for shop data, one for design)
 - Menu updates (`"kind": "menu"`) need `"seen"`: the date they were added. The app hides one
   a month after that date, or sooner when a newer menu update for any of the same shops is added.
   Don't delete old ones by hand; the app handles it.
+- `photos` (optional): the update's own photos, `[{"src": "photos/<event id>-<n>.webp", "alt": "..."}]`. They show on the
+  event's page instead of the shop's first photo. Prepare them as under Photos.
 
 ## Photos
 - `convert in.jpg -auto-orient -resize "1400x1400>" -strip -quality 78 photos/<id>-<n>.webp`
