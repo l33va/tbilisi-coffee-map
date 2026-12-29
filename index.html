@@ -381,10 +381,15 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
   .gc .pics button,.sheet .pics button{flex:1 0 calc((100% - 12px) / 3)}
   .gc .pics img,.sheet .pics img{width:100%;height:clamp(190px,24vw,360px);object-fit:cover}
 }
-.lightbox{position:fixed;inset:0;z-index:3050;background:var(--lb-bg)}
+.lightbox{position:fixed;inset:0;z-index:3050;--lbo:1}
+.lightbox::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--lb-bg);opacity:var(--lbo)}
+/* swiped down, the photo follows the finger and the backdrop clears */
+.lightbox .cap,.lightbox .lx{opacity:calc(var(--lbo) * 2 - 1)}
+.lightbox.settle::before,.lightbox.settle .cap,.lightbox.settle .lx{transition:opacity .24s ease}
+.lightbox.settle .lb-slide img{transition:transform .24s cubic-bezier(.16,1,.3,1)}
 .lightbox[hidden]{display:none}
 /* one photo per screen, side by side: swipe, arrow keys, or the arrow buttons with a mouse */
-.lb-track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.lb-track{touch-action:pan-x pinch-zoom;display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .lb-track::-webkit-scrollbar{display:none}
 .lb-slide{flex:0 0 100%;height:100%;min-width:0;box-sizing:border-box;display:flex;align-items:center;justify-content:center;scroll-snap-align:center;scroll-snap-stop:always;padding:calc(env(safe-area-inset-top,0px) + 56px) 12px calc(24px + env(safe-area-inset-bottom,0px))}
 .lb-slide img{max-width:100%;max-height:100%;object-fit:contain}
@@ -500,12 +505,13 @@ nav button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
   box-shadow:inset 0 1px 0 var(--edge-1),inset 0 0 0 1px var(--edge-2);
 }
 .glass.show{visibility:visible}
+.glass.under{z-index:1999}   /* the shop card, waiting under an update opened from it */
 .glass.frost{background-color:var(--glass-2);-webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%)}
 .glass.anim{transition:clip-path .76s cubic-bezier(.76,0,.24,1),backdrop-filter .76s ease,-webkit-backdrop-filter .76s ease,background-color .76s ease}
 @supports not ((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){.glass.frost{background-color:var(--glass-fb)}}
 .gc{display:flex;flex-direction:column;height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch}
 /* the shop card reaches the screen edges, so the cup stain can run off the side */
-#glass .gc{margin:0 -20px;padding:0 20px}
+#glass .gc,.glass.under .gc{margin:0 -20px;padding:0 20px}
 .fx{display:block;transform:translateY(16px);filter:blur(16px);opacity:0;transition:transform .76s cubic-bezier(.16,1,.3,1),filter .76s cubic-bezier(.16,1,.3,1),opacity .42s ease}
 .gc.in .fx{transform:none;filter:blur(0);opacity:1}
 .gc.in .s2{transition-delay:.06s}.gc.in .s3{transition-delay:.12s}.gc.in .s4{transition-delay:.19s}
@@ -1273,7 +1279,53 @@ document.getElementById("lb-track").addEventListener("scroll", e => {
   const w = e.target.clientWidth, i = w ? Math.round(e.target.scrollLeft / w) : lbAt;
   if(i !== lbAt && lbPics[i]) lbShow(i);
 }, {passive:true});
-function closePhoto(){ document.getElementById("lightbox").hidden = true; document.getElementById("lb-track").innerHTML = ""; lbPics = []; }
+/* swipe a photo down to close it; sideways stays with the strip */
+const lbEl = document.getElementById("lightbox");
+let lbDrag = null, lbTimer = 0, lbSwiped = 0;
+const lbImg = () => document.getElementById("lb-track").children[lbAt]?.firstElementChild;
+function lbMove(dy, opacity){
+  const im = lbImg(); if(im) im.style.transform = dy ? `translateY(${dy}px) scale(${1 - Math.min(dy / 2400, .12)})` : "";
+  lbEl.style.setProperty("--lbo", opacity);
+}
+function lbRelease(close){
+  const d = lbDrag; lbDrag = null;
+  if(!d || !d.on) return;
+  lbSwiped = Date.now();   // the click that may follow a swipe isn't a tap
+  if(close && calm()){ closePhoto(); return; }
+  lbEl.classList.toggle("settle", !calm());
+  if(!close){ lbMove(0, 1); return; }
+  lbMove(innerHeight, 0);
+  lbTimer = setTimeout(closePhoto, 220);
+}
+lbEl.addEventListener("pointerdown", e => {
+  if(e.pointerType === "mouse" || lbTimer) return;
+  if(!e.isPrimary){ lbRelease(false); return; }   // a second finger: pinching, not swiping
+  if(e.target.closest("button") || (window.visualViewport && visualViewport.scale > 1.05)) return;
+  lbDrag = {id:e.pointerId, x:e.clientX, y:e.clientY, dy:0, v:0, t:e.timeStamp, on:false};
+});
+lbEl.addEventListener("pointermove", e => {
+  const d = lbDrag; if(!d || e.pointerId !== d.id) return;
+  const dx = e.clientX - d.x, dy = d.on ? Math.max(0, e.clientY - d.y) : e.clientY - d.y;
+  if(!d.on){
+    if(Math.max(Math.abs(dx), Math.abs(dy)) < 10) return;
+    if(dy <= Math.abs(dx)){ lbDrag = null; return; }
+    d.on = true; lbEl.classList.remove("settle");
+  }
+  const dt = e.timeStamp - d.t; if(dt > 0){ d.v = (dy - d.dy) / dt; d.t = e.timeStamp; }
+  d.dy = dy;
+  lbMove(dy, Math.max(.25, 1 - dy / 420));
+});
+lbEl.addEventListener("pointerup", e => {
+  const d = lbDrag; if(!d || e.pointerId !== d.id) return;
+  const v = e.timeStamp - d.t > 80 ? 0 : d.v;   // held still before letting go
+  lbRelease(d.dy > 110 || (d.dy > 30 && v > .35));
+});
+lbEl.addEventListener("pointercancel", e => { if(lbDrag && e.pointerId === lbDrag.id) lbRelease(false); });
+function closePhoto(){
+  clearTimeout(lbTimer); lbTimer = 0; lbDrag = null;
+  lbEl.classList.remove("settle"); lbEl.style.removeProperty("--lbo");
+  lbEl.hidden = true; document.getElementById("lb-track").innerHTML = ""; lbPics = [];
+}
 let sortBy = "open";   // "open" | "score"
 
 function metaLine(s, now){
@@ -2419,7 +2471,7 @@ document.addEventListener("click", e => { const c = e.target.closest("[data-cal]
    ============================================================ */
 const glass = document.getElementById("glass"), gc = document.getElementById("gc");
 const FULL = "inset(0px 0px 0px 0px round 0px)";
-let glassPhase = "closed", glassTimers = [], glassId = null, glassSrc = "faves", glassShop = null;
+let glassPhase = "closed", glassTimers = [], glassId = null, glassSrc = "faves", glassShop = null, glassCard = null;
 const srcSel = () => glassSrc === "map" ? "#sheet" : glassSrc === "list" ? "#rows" : glassSrc === "events" ? "#ev-rows" : "#fave-rows";
 const later = (fn, ms) => glassTimers.push(setTimeout(fn, ms));
 const calm = () => typeof prefs.calm === "boolean" ? prefs.calm : matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -2427,8 +2479,7 @@ const applyCalm = () => document.documentElement.classList.toggle("calm", calm()
 applyCalm();
 const setInert = on => ["header","main","nav"].forEach(t => { const el = document.querySelector(t); if(el) el.inert = on; });
 const faveRow = id => document.querySelector(`${srcSel()} [data-id="${CSS.escape(id)}"]`);
-function rowClip(id){
-  const row = faveRow(id);
+function rowClip(id, row = faveRow(id)){
   const r = row ? row.getBoundingClientRect() : {top:innerHeight/2-30, bottom:innerHeight/2+30};
   return `inset(${Math.max(0, r.top)}px 8px ${Math.max(0, innerHeight - r.bottom)}px 8px round 14px)`;
 }
@@ -2570,7 +2621,7 @@ function openGlass(id, src = "faves"){
 }
 function fillCard(s, i, total, back, onBack){
   const id = s.id;
-  glassShop = id;
+  glassShop = id; glassCard = [i, total, back, onBack];
   gc.innerHTML = glassHtml(s, i, total, back);
   document.getElementById("gback").onclick = onBack;
   const gall = document.getElementById("gevall"); if(gall) gall.onclick = () => { closeGlass(true); show("events"); };
@@ -2634,13 +2685,17 @@ function evPageHtml(e, i, total){
     <div style="flex:1;min-height:16px"></div>
     ${dir ? `<span class="fx s7"><a class="gdir" href="${dir}" target="_blank" rel="noopener" data-ev="event-directions" data-shop="${esc(e.id)}"><span>${tr("Directions","მარშრუტი")}</span><svg width="22" height="16" viewBox="0 0 22 16" fill="none" aria-hidden="true"><path d="M13 1l7 7-7 7M20 8H1" stroke="currentColor" stroke-width="2"/></svg></a></span>` : ""}`;
 }
-function fillEvent(e){
+function fillEvent(e, back, onBack = closeGlass){
   const all = evLive(), i = Math.max(0, all.findIndex(x => x.id === e.id));
   glassShop = null;
   gc.innerHTML = evPageHtml(e, i, all.length);
-  document.getElementById("gback").onclick = closeGlass;
+  const gb = document.getElementById("gback"); gb.onclick = onBack;
+  if(back) gb.lastChild.textContent = back;
   const b = document.getElementById("gevshop"), sh = evShop(e);
-  if(b && sh) b.onclick = () => swapGlass(() => fillCard(decorate(sh, tbilisiNow()), 0, 1, tr("Event","ივენთი"), () => swapGlass(() => fillEvent(e))));
+  if(b && sh) b.onclick = () => {
+    under.forEach(l => l.stale = true);   // saved or "been here" may change on the card opened now
+    swapGlass(() => fillCard(decorate(sh, tbilisiNow()), 0, 1, tr("Event","ივენთი"), () => swapGlass(() => fillEvent(e, back, onBack))));
+  };
 }
 function openEvent(evid, on, src = "events"){
   if(glassPhase !== "closed") return;
@@ -2651,8 +2706,42 @@ function openEvent(evid, on, src = "events"){
   growGlass(evid);
   countEvent("event-open/" + evid, "Event opened: " + evid);
 }
+/* An update tapped on the shop card: the card moves to a layer underneath, and the update's page
+   grows out of the tapped lines like a shop card grows out of its row. Back shrinks it into them again. */
+const under = [];
+function openFromCard(e, item){
+  if(glassPhase !== "detail" || !glassShop) return;
+  glassTimers.forEach(clearTimeout); glassTimers = [];
+  const el = document.createElement("div"), box = document.createElement("div"), top = gc.scrollTop, clip = rowClip("", item);
+  el.className = "glass show frost under"; el.inert = true; box.className = "gc in";
+  const back = document.getElementById("gback").textContent;
+  el.append(box); under.push({el, box, item, shop:glassShop, card:glassCard, stale:false});
+  box.append(...gc.childNodes);
+  glass.after(...under.map(l => l.el));   // after the glass, so its ids are found first
+  under.forEach(l => l.box.scrollTop = l.top ?? (l.top = top));
+  gc.className = "gc";   // the page starts out of focus, not fading out of view
+  fillEvent(e, back, backToCard); gc.scrollTop = 0;
+  growGlass("", clip);
+}
+function backToCard(){
+  if(glassPhase !== "detail") return;
+  glassTimers.forEach(clearTimeout); glassTimers = [];
+  const l = under[under.length - 1];
+  const land = () => {
+    under.pop();
+    glass.className = "glass show frost"; glass.style.clipPath = FULL; gc.className = "gc in";
+    if(l.stale) fillCard(decorate(SHOPS.find(x => x.id === l.shop), tbilisiNow()), ...l.card);
+    else { gc.replaceChildren(...l.box.childNodes); glassShop = l.shop; glassCard = l.card; }
+    l.el.remove(); gc.scrollTop = l.top;
+    glassPhase = "detail"; document.getElementById("gback").focus({preventScroll:true});
+  };
+  if(calm()){ land(); return; }
+  glassPhase = "closing"; gc.className = "gc out";
+  later(() => { glassPhase = "collapse"; glass.className = "glass show anim"; glass.style.clipPath = rowClip("", l.item); }, 170);
+  later(land, 930);
+}
 // frosted glass grows out of the tapped row, then the content blurs in
-function growGlass(id){
+function growGlass(id, clip){
   if(calm()){
     glassPhase = "detail";
     glass.style.clipPath = FULL; glass.className = "glass show frost"; gc.className = "gc in";
@@ -2661,9 +2750,9 @@ function growGlass(id){
   }
   glassPhase = "press";
   gc.className = "gc";
-  glass.style.clipPath = rowClip(id);
   glass.className = "glass show";
-  markRows(id);
+  glass.style.clipPath = clip || rowClip(id);
+  if(!clip) markRows(id);
   void glass.offsetWidth;                                  // let the row-shaped glass paint first
   later(() => { glassPhase = "flood"; glass.className = "glass show anim frost"; glass.style.clipPath = FULL; }, 150);
   later(() => { glassPhase = "detail"; gc.className = "gc in"; setInert(true); document.getElementById("gback").focus({preventScroll:true}); }, 510);
@@ -2671,6 +2760,7 @@ function growGlass(id){
 function closeGlass(instant){
   if(glassPhase !== "detail") return;
   glassTimers.forEach(clearTimeout); glassTimers = [];
+  under.splice(0).forEach(l => l.el.remove());
   setInert(false);
   if(instant === true || calm()){
     glass.className = "glass"; gc.className = "gc"; glassPhase = "closed"; markRows(null);
@@ -2825,11 +2915,7 @@ rgc.addEventListener("click", e => {
 gc.addEventListener("click", e => {
   const item = e.target.closest("[data-evitem]"), ev = item && !e.target.closest("a") && item.querySelector("[data-evpage]");   // the whole update opens its page; its links act on their own
   if(ev){
-    const news = evById(ev.dataset.evpage), shop = glassShop && SHOPS.find(x => x.id === glassShop);
-    if(!news || !shop) return;
-    const back = document.getElementById("gback").onclick, backLabel = document.getElementById("gback").textContent;
-    // the event page's back button returns to this shop card
-    swapGlass(() => { fillEvent(news); const gb = document.getElementById("gback"); gb.lastChild.textContent = backLabel; gb.onclick = () => swapGlass(() => fillCard(decorate(shop, tbilisiNow()), 0, 1, backLabel, back)); });
+    const news = evById(ev.dataset.evpage); if(news) openFromCard(news, item);
     return;
   }
   const b = e.target.closest("[data-roaster-go]"); if(!b) return;
@@ -2841,7 +2927,7 @@ document.addEventListener("click", e => {
   if(b){ e.stopPropagation(); openPhoto(b); return; }
   const go = e.target.closest("[data-lbgo]");
   if(go){ e.stopPropagation(); lbGo(+go.dataset.lbgo); return; }
-  if(e.target.closest("#lightbox")) closePhoto();
+  if(e.target.closest("#lightbox") && Date.now() - lbSwiped > 350) closePhoto();
 }, true);
 
 /* ---------- Contact: sections, preferences, forms ---------- */
