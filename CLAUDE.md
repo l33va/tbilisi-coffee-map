@@ -33,6 +33,8 @@ More than one Claude chat works on this repo (one for shop data, one for design)
 - `special`: hours on single dates (holidays), Tbilisi date first: `{"2027-01-01": "12:00-20:00", "2027-01-02": ""}`.
   Wins over `hours` that day, everywhere in the app. Only from the shop's own post or story. Leave out days that keep the
   usual hours. Past dates do nothing and can be cleaned out.
+  On the dates in `HOLIDAYS` (index.html) a shop without `special` gets a "holiday hours not confirmed" note. If a shop posts
+  that it keeps its usual hours, add those hours as `special` for the date, so the note goes away.
 - `prices` in GEL: `espresso`, `cappuccino`, `batch`; a number or two sizes `[9, 13]`.
   Only from a menu or Levan's confirmation. Never guess.
 - `pets`, `laptop`: leave them out of new shops (the app shows "Not listed"); add `true`/`false` only when confirmed.
