@@ -207,7 +207,7 @@ main{position:fixed;top:0;bottom:0;left:0;right:0}   /* lists run under both gla
 #list,#faves,#events,#contact{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(var(--hdr-b) + 10px) 20px calc(var(--nav) + var(--safe-b) + 24px);
   scroll-padding:calc(var(--hdr-b) + 10px) 0 calc(var(--nav) + var(--safe-b) + 10px)}
 /* the map runs under the floating header; its controls start below the glass */
-.leaflet-top{top:calc(var(--hdr-b) + 4px) !important}
+.leaflet-top{top:calc(var(--hdr-b) + 4px) !important;z-index:800 !important}   /* a tall shop sheet covers the zoom buttons, so its × stays tappable */
 body.v-faves .search,body.v-faves .chips,body.v-contact .search,body.v-contact .chips,body.v-events #chips{display:none}
 body:not(.v-events) #ev-chips{display:none}
 #map{background:var(--bg)}
@@ -729,6 +729,7 @@ html[lang="ka"] .evmon{bottom:calc(7.8% - 2px)}
 .cmenu small{font-size:12px;color:var(--dim)}
 /* the news block inside a shop card */
 .gev{margin-top:18px;border-top:1.5px solid var(--fg);border-bottom:1px solid var(--line);padding:12px 0 14px}
+.gev-i{cursor:pointer}
 .gev-i + .gev-i{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
 .gev-h{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
 .gev-h > span{display:flex;align-items:center;gap:7px}
@@ -751,7 +752,10 @@ html[lang="ka"] .evmon{bottom:calc(7.8% - 2px)}
 .gev small em{font-style:normal;color:var(--red)}
 .gev p{margin-top:7px;font-size:12px;line-height:1.45;color:var(--note)}
 .gev .links{margin-top:11px}
-.sheet .sev{margin-top:10px;display:flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg)}
+.sheet .sev{margin-top:6px;width:100%;min-height:44px;display:flex;align-items:center;gap:9px;text-align:left;line-height:1.4;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg)}
+.sheet .sev + .sev{margin-top:0;border-top:0}
+.sheet .sev span:first-of-type{flex:1;min-width:0}
+.sheet .sev em{font-style:normal;color:var(--red)}
 .sheet .sev i{width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
 
 /* ---------- Snow: until the end of January (html.snow is set by the script, which holds the end date) ----------
@@ -1691,7 +1695,7 @@ function newsHtml(id){
   const anyEvent = items.some(e => e.kind !== "menu");
   return `<div class="fx s4 gev">
       <div class="gev-h"><span><i></i>${anyEvent ? tr("Coming up","მალე") : tr("New on the menu","მენიუს სიახლე")}</span><button type="button" id="gevall">${tr("All events →","ყველა ივენთი →")}</button></div>
-      ${items.map(e => `<div class="gev-i">
+      ${items.map(e => `<div class="gev-i" data-evitem>
         <button type="button" class="gev-t" data-evpage="${esc(e.id)}">${esc(evL(e, "title"))} →</button>
         <small>${e.kind === "menu" ? [anyEvent ? tr("New on the menu","მენიუს სიახლე") : "", esc(evL(e, "where")), tr("seen ","ნანახია ") + fmtDay(e.seen)].filter(Boolean).join(" · ") : evWhen(e) + (e.where ? " · " + esc(evL(e, "where")) : "")}</small>
         <p>${esc(evL(e, "text"))}</p>
@@ -1836,7 +1840,7 @@ function openSheet(id, pan = true){
     <h3>${esc(s.name)}</h3>
     <div class="meta">${esc(areaOf(s))} · ${esc(s.address)}${s._d != null ? " · " + fmtDist(s._d) : ""}</div>
     ${unsureOn(s, 0) ? `<div class="meta unsure">${unsureText()}</div>` : ""}
-    ${newsFor(s.id).slice(0, 1).map(e => `<div class="sev"><i></i>${esc(evL(e, "title"))} · ${e.kind === "menu" ? tr("new on the menu","მენიუს სიახლე") : evWhen(e)}</div>`).join("")}
+    ${newsFor(s.id).map(e => `<button type="button" class="sev" data-id="${esc(e.id)}" data-evid="${esc(e.id)}"><i></i><span>${esc(evL(e, "title"))} · ${e.kind === "menu" ? tr("new on the menu","მენიუს სიახლე") : evWhen(e)}</span><span aria-hidden="true">→</span></button>`).join("")}
     <p class="note">${esc(noteOf(s))}</p>
     ${photosHtml(s)}
     ${tagsHtml(s)}
@@ -2398,6 +2402,7 @@ document.getElementById("ev-rows").addEventListener("click", e => {
   if(e.target.closest("#ev-tomenu")){ setEvView("list", true); const m = document.getElementById("ev-menus"); if(m) m.scrollIntoView({block:"start"}); return; }
   const c = e.target.closest("[data-evid]"); if(c) openEvent(c.dataset.evid, c.dataset.on);
 });
+document.getElementById("sheet").addEventListener("click", e => { const c = e.target.closest("[data-evid]"); if(c) openEvent(c.dataset.evid, "", "map"); });   // the map's shop card
 document.getElementById("ev-view").addEventListener("click", e => { const b = e.target.closest("[data-evview]"); if(b && b.dataset.evview !== evView) setEvView(b.dataset.evview); });
 document.getElementById("ev-chips").addEventListener("click", e => {
   const f = e.target.closest("[data-evf]"); if(!f) return;
@@ -2415,7 +2420,7 @@ document.addEventListener("click", e => { const c = e.target.closest("[data-cal]
 const glass = document.getElementById("glass"), gc = document.getElementById("gc");
 const FULL = "inset(0px 0px 0px 0px round 0px)";
 let glassPhase = "closed", glassTimers = [], glassId = null, glassSrc = "faves", glassShop = null;
-const srcSel = () => glassSrc === "list" ? "#rows" : glassSrc === "events" ? "#ev-rows" : "#fave-rows";
+const srcSel = () => glassSrc === "map" ? "#sheet" : glassSrc === "list" ? "#rows" : glassSrc === "events" ? "#ev-rows" : "#fave-rows";
 const later = (fn, ms) => glassTimers.push(setTimeout(fn, ms));
 const calm = () => typeof prefs.calm === "boolean" ? prefs.calm : matchMedia("(prefers-reduced-motion: reduce)").matches;
 const applyCalm = () => document.documentElement.classList.toggle("calm", calm());
@@ -2611,7 +2616,7 @@ function evPageHtml(e, i, total){
   const row = (k, v) => `<div class="ep-row"><span>${k}</span>${v}</div>`;
   return `
     <div class="gtop">
-      <span class="fx s1"><button class="gback" id="gback" type="button"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M6 1 1 6l5 5M1 6h14" stroke="currentColor" stroke-width="1.6"/></svg>${tr("Events","ივენთები")}</button></span>
+      <span class="fx s1"><button class="gback" id="gback" type="button"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M6 1 1 6l5 5M1 6h14" stroke="currentColor" stroke-width="1.6"/></svg>${glassSrc === "map" ? tr("Map","რუკა") : tr("Events","ივენთები")}</button></span>
     </div>
     <div class="fx s1 ep-tag"><span class="t">${esc(evTag(e))}</span>${x ? `<span>· ${x.wd} ${x.n} ${x.mon}${e.time ? " · " + esc(e.time) : ""}</span>` : `<span>· ${tr("seen ","ნანახია ")}${fmtDay(e.seen)}</span>`}</div>
     <h2 class="fx s2 ep-title">${esc(evL(e, "title"))}</h2>
@@ -2637,10 +2642,10 @@ function fillEvent(e){
   const b = document.getElementById("gevshop"), sh = evShop(e);
   if(b && sh) b.onclick = () => swapGlass(() => fillCard(decorate(sh, tbilisiNow()), 0, 1, tr("Event","ივენთი"), () => swapGlass(() => fillEvent(e))));
 }
-function openEvent(evid, on){
+function openEvent(evid, on, src = "events"){
   if(glassPhase !== "closed") return;
   const e = evById(evid, on); if(!e) return;
-  glassSrc = "events"; glassId = evid;
+  glassSrc = src; glassId = evid;
   glassTimers.forEach(clearTimeout); glassTimers = [];
   fillEvent(e);
   growGlass(evid);
@@ -2818,13 +2823,13 @@ rgc.addEventListener("click", e => {
   closeRoasters(); rKind === "area" ? setArea(r) : setRoaster(r);
 });
 gc.addEventListener("click", e => {
-  const ev = e.target.closest("[data-evpage]");
+  const item = e.target.closest("[data-evitem]"), ev = item && !e.target.closest("a") && item.querySelector("[data-evpage]");   // the whole update opens its page; its links act on their own
   if(ev){
-    const item = evById(ev.dataset.evpage), shop = glassShop && SHOPS.find(x => x.id === glassShop);
-    if(!item || !shop) return;
+    const news = evById(ev.dataset.evpage), shop = glassShop && SHOPS.find(x => x.id === glassShop);
+    if(!news || !shop) return;
     const back = document.getElementById("gback").onclick, backLabel = document.getElementById("gback").textContent;
     // the event page's back button returns to this shop card
-    swapGlass(() => { fillEvent(item); const gb = document.getElementById("gback"); gb.lastChild.textContent = backLabel; gb.onclick = () => swapGlass(() => fillCard(decorate(shop, tbilisiNow()), 0, 1, backLabel, back)); });
+    swapGlass(() => { fillEvent(news); const gb = document.getElementById("gback"); gb.lastChild.textContent = backLabel; gb.onclick = () => swapGlass(() => fillCard(decorate(shop, tbilisiNow()), 0, 1, backLabel, back)); });
     return;
   }
   const b = e.target.closest("[data-roaster-go]"); if(!b) return;
