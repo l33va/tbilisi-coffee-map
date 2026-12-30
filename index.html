@@ -1007,6 +1007,7 @@ html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(-
    SHOP DATA lives in shops.json — edit that file, not this one.
    hours: Mon..Sun, "HH:MM-HH:MM", "" = closed. "24:00" = midnight.
    special (optional): hours on one date, {"2027-01-01": "12:00-20:00", "2027-01-02": ""}; wins over hours that day.
+   paused (optional): true = temporarily closed; hours are kept but not used until it is removed.
    brew: espresso | v60 | batch | aeropress | chemex
    score (optional): your score out of 10, e.g. 8.5. Shown as ★ 8.5/10.
    top (optional): place in the Google reviews ranking (1 = best). Not shown; sets the default list order.
@@ -1124,12 +1125,14 @@ function span(str){
 const DATE_FMT = new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Tbilisi"});
 const dateIn = k => DATE_FMT.format(new Date(Date.now() + k*864e5));
 const specialOn = (shop, k) => { if(!shop.special) return null; const v = shop.special[dateIn(k)]; return typeof v === "string" ? v : null; };
-const hoursOn = (shop, k) => specialOn(shop, k) ?? shop.hours[(tbilisiNow().day + k + 7) % 7];
+const hoursOn = (shop, k) => shop.paused ? "" : specialOn(shop, k) ?? shop.hours[(tbilisiNow().day + k + 7) % 7];
 /* holidays when many shops change their hours: a shop with no `special` dates hasn't posted any, so its usual hours are shown with a note */
 const HOLIDAYS = ["2027-01-01", "2027-01-02"];
-const unsureOn = (shop, k) => !shop.special && HOLIDAYS.includes(dateIn(k));
+const unsureOn = (shop, k) => !shop.paused && !shop.special && HOLIDAYS.includes(dateIn(k));
 const unsureText = () => tr("holiday hours not confirmed", "სადღესასწაულო საათები დაუზუსტებელია");
+const pausedText = () => tr("Temporarily closed", "დროებით დაკეტილია");
 function status(shop, now = tbilisiNow()){
+  if(shop.paused) return {open:false, paused:true};
   const today = span(hoursOn(shop, 0));
   const yest  = span(hoursOn(shop, -1));
   if(yest && yest.close > 1440 && now.min < yest.close-1440)
@@ -1145,6 +1148,7 @@ function opensBefore9(shop, now = tbilisiNow()){
 const clock = m => { m = ((m % 1440) + 1440) % 1440; return String(Math.floor(m/60)).padStart(2,"0") + ":" + String(m%60).padStart(2,"0"); };
 /* "till 21:00", "closing in 40 min", "opens 09:00" … */
 function whenText(st, now){
+  if(st.paused) return tr("temporarily closed", "დროებით დაკეტილია");
   if(st.open){
     if(st.closesIn <= 45) return tr(`closing in ${st.closesIn} min`, `იკეტება ${st.closesIn} წუთში`);
     const t = now.min + st.closesIn;
@@ -2196,7 +2200,7 @@ async function drawShopCard(s, mode = "story"){
   let y = IY + IMG + 42;
   x.fillStyle = FG; x.textBaseline = "top"; x.font = `400 ${size}px ${DISP}`;
   lines.forEach((l, i) => x.fillText(l, IX, y + i * size * 1.02));
-  const now = tbilisiNow(), hrs = hoursOn(s, 0) ? hoursOn(s, 0).replace("-", "–") : tr("Closed today", "დღეს დაკეტილია");
+  const now = tbilisiNow(), hrs = hoursOn(s, 0) ? hoursOn(s, 0).replace("-", "–") : s.paused ? pausedText() : tr("Closed today", "დღეს დაკეტილია");
   x.font = `400 27px ${MONO}`; x.textAlign = "right"; x.textBaseline = "middle";
   x.fillText(upper(hrs), IX + IN, y + nameH / 2 - 4);
   x.textAlign = "left"; x.textBaseline = "alphabetic";
@@ -2538,6 +2542,7 @@ function awardsHtml(s){
 const DAYS_LONG = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 const DAYS_LONG_KA = ["ორშაბათი","სამშაბათი","ოთხშაბათი","ხუთშაბათი","პარასკევი","შაბათი","კვირა"];
 function hoursHtml(s){
+  if(s.paused) return `<span class="fx s7 ginf"><span>${tr("Hours","საათები")}</span>${pausedText()}</span>`;
   const day = tbilisiNow().day, today = hoursOn(s, 0);
   const rows = DAYS_LONG.map((d, i) => {
     const k = (i - day + 7) % 7, h = hoursOn(s, k), sp = specialOn(s, k) != null, x = sp ? evDay(dateIn(k)) : null;
@@ -2566,7 +2571,7 @@ function glassHtml(s, i, total, back){
   const closeAt = (now.min + (st.closesIn || 0)) % 1440 === 0 ? "24:00" : clock(now.min + (st.closesIn || 0));
   const status = st.open
     ? (soon ? tr(`Closing in ${st.closesIn} min`, `იკეტება ${st.closesIn} წუთში`) : tr("Open now","ახლა ღიაა")) + tr(` · till ${closeAt}`, ` · ${closeAt}-მდე`)
-    : tr("Closed","დაკეტილია") + (st.opensIn != null ? " · " + whenText(st, now) : "");
+    : st.paused ? pausedText() : tr("Closed","დაკეტილია") + (st.opensIn != null ? " · " + whenText(st, now) : "");
   const pr = s.prices || {};
   const missing = !isPrice(pr.espresso) || !isPrice(pr.cappuccino) || !isPrice(pr.batch);
   return `
