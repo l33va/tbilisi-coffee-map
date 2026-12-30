@@ -199,6 +199,24 @@ html.calm *,html.calm *::before,html.calm *::after{animation-duration:0s !import
 .chip[data-k="new"]::before{content:"";position:absolute;inset:-1px;padding:1px;border-radius:inherit;background:linear-gradient(90deg,var(--nb1),var(--nb2));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
 .chip[data-k="new"][aria-pressed="true"]{background:linear-gradient(90deg,var(--nb1),var(--nb2));color:var(--on-new)}
 
+/* the filters pull down: the arrow under the row opens a panel with every filter, sorted into groups */
+body:not(.v-faves):not(.v-contact):not(.v-events) header{padding-bottom:0}   /* the arrow sits in the panel's bottom margin, so the header is no taller for it */
+body:is(.v-faves,.v-contact,.v-events) :is(#xf,#pull){display:none}
+#xf{position:relative;margin-top:10px;overflow:hidden}
+#xf #chips{margin-top:0}
+#fpanel{position:absolute;left:0;right:0;top:0;padding:4px 0 6px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;visibility:hidden}
+#fpanel::-webkit-scrollbar{display:none}
+#fpanel .flab{font-size:11px;line-height:14px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim);margin:0 2px 10px}
+#fpanel .fline{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+#fpanel .ffoot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--g-line);padding:12px 2px 0;font-size:11px;line-height:16px;letter-spacing:.05em;text-transform:uppercase}
+#fpanel .ffoot b{font-weight:500}
+#fpanel .ffoot button{position:relative;font:inherit;letter-spacing:inherit;text-transform:inherit;border-bottom:1px solid var(--hair)}
+#fpanel .ffoot button::after{content:"";position:absolute;inset:-12px -12px -8px}
+#pull{position:relative;display:flex;align-items:center;justify-content:center;width:64px;height:12px;margin:0 auto;touch-action:none}
+#pull::after{content:"";position:absolute;inset:-2px -20px -30px}   /* 44 px for the finger, most of it below the header */
+#pull svg{width:14px;height:6px;display:block}
+#pull:focus-visible{outline:2px solid var(--fg);outline-offset:-1px;border-radius:6px}
+
 /* ---------- Views ---------- */
 main{position:fixed;top:0;bottom:0;left:0;right:0}   /* lists run under both glass layers */
 :root{--hdr-b:calc(var(--hdr) + env(safe-area-inset-top,0px) + 8px)}   /* bottom edge of the floating header */
@@ -850,8 +868,12 @@ html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(-
     <input id="q" type="search" placeholder="Search shops, areas, streets" data-tp="q" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Search shops" data-ta="q">
     <button id="q-clear" type="button" aria-label="Clear search" data-ta="qclear" hidden>&times;</button>
   </div>
-  <div class="chips" id="chips" role="group" aria-label="Filters" data-ta="filters"></div>
+  <div id="xf">
+    <div class="chips" id="chips" role="group" aria-label="Filters" data-ta="filters"></div>
+    <div id="fpanel" role="group" aria-label="Filters" data-ta="filters" inert></div>
+  </div>
   <div class="chips" id="ev-chips" role="group" aria-label="Event filters" data-ta="evfilters"></div>
+  <button id="pull" type="button" aria-expanded="false" aria-controls="fpanel" aria-label="All filters" data-ta="allfilters"><svg viewBox="0 0 14 6" fill="none" aria-hidden="true"><path d="M2 1L7 5L12 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </header>
 
 <main>
@@ -1065,7 +1087,7 @@ const KA = {
 };
 const KA_PH = {q:"მოძებნე კაფე, უბანი, ქუჩა", sname:"მაგ. Kokoro Coffee", sarea:"მაგ. ვაკე, ჭავჭავაძის გამზ.", swhy:"კარგი V60, დილით მშვიდია…",
   pname:"შენი კაფის სახელი", paddr:"ქუჩა, ნომერი, უბანი", phours:"ორშ–პარ 08–21, შაბ–კვ 09–20"};
-const KA_ARIA = {faveseg:"შენახული ან ნამყოფი", qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evfilters:"ივენთების ფილტრები", evview:"ხედი", evlist:"სია", evcal:"კალენდარი", evaria:"რა ხდება კაფეებში მალე",
+const KA_ARIA = {faveseg:"შენახული ან ნამყოფი", qraria:"QR კოდი tbilisicoffeemap.com-ისთვის", menuopen:"მენიუ", menuclose:"მენიუს დახურვა", menu:"მენიუ", q:"კაფეების ძებნა", qclear:"ძებნის გასუფთავება", filters:"ფილტრები", allfilters:"ყველა ფილტრი", heroaria:"ახლა ღია კაფეები", favearia:"შენახული კაფეები", evfilters:"ივენთების ფილტრები", evview:"ხედი", evlist:"სია", evcal:"კალენდარი", evaria:"რა ხდება კაფეებში მალე",
   share:"რჩეულების გაზიარება სურათად", logo:"ლოგო: ფინჯანი ზემოდან, წითელი ნიშნულით", details:"კაფის დეტალები", photo:"ფოტო", closephoto:"ფოტოს დახურვა", prevphoto:"წინა ფოტო", nextphoto:"შემდეგი ფოტო"};
 const AREA_KA = {"Avlabari":"ავლაბარი","Bagebi":"ბაგები","Chugureti":"ჩუღურეთი","Dedaena Park":"დედაენის პარკი","Marjanishvili":"მარჯანიშვილი","Mtatsminda":"მთაწმინდა","Ortachala":"ორთაჭალა",
   "Old Tbilisi":"ძველი თბილისი","Rustaveli":"რუსთაველი","Saburtalo":"საბურთალო","Sololaki":"სოლოლაკი","Station Square":"სადგურის მოედანი","Vake":"ვაკე","Vera":"ვერა"};
@@ -1209,6 +1231,12 @@ const FILTERS = [
   {key:"delivery", label:"Delivery",       ka:"მიტანა",           test:s => deliveryLinks(s).length > 0},
   {key:"early",    label:"Opens before 9", ka:"იხსნება 9-მდე",    test:s => opensBefore9(s)},
   {key:"pour",     label:"Pour-over",      ka:"ფილტრი",           test:s => s.brew.includes("v60") || s.brew.includes("chemex") || s.brew.includes("aeropress")},
+];
+// how the pull-down panel sorts them; every filter belongs in one group
+const FILTER_GROUPS = [
+  {label:"Place",             ka:"ადგილი",            keys:["new","area","early"]},
+  {label:"Coffee",            ka:"ყავა",              keys:["roaster","roasts","pour","beans"]},
+  {label:"Food and delivery", ka:"საჭმელი და მიტანა", keys:["breakfast","delivery"]},
 ];
 // a chip only shows when at least one shop can match it
 const chipShown = f => f.key === "new" ? SHOPS.some(isNew) : f.key === "delivery" ? SHOPS.some(s => deliveryLinks(s).length) : true;
@@ -1404,10 +1432,17 @@ function renderChips(){
   const roasterChip = roasterCounts().length
     ? `<button class="chip" data-roaster aria-pressed="${!!roasterSel}" aria-label="${roasterSel ? tr(`Roaster: ${esc(roasterSel)}. Tap to clear`, `როუსტერი: ${esc(roasterSel)}. გასასუფთავებლად დააჭირე`) : tr("Filter by roaster","როუსტერით გაფილტვრა")}">${roasterSel ? `${esc(roasterSel)} <span aria-hidden="true">×</span>` : `${tr("Roaster","როუსტერი")}<svg viewBox="0 0 9 6" fill="none" aria-hidden="true"><path d="M1 1l3.5 3.5L8 1" stroke="currentColor" stroke-width="1.4"/></svg>`}</button>`
     : "";
-  document.getElementById("chips").innerHTML = FILTERS.filter(chipShown).map(f =>
-    `<button class="chip" data-k="${f.key}" aria-pressed="${active.has(f.key)}">${tr(f.label, f.ka)}</button>` + (f.key === "new" ? areaChip + roasterChip : "")).join("");
+  const chip = f => `<button class="chip" data-k="${f.key}" aria-pressed="${active.has(f.key)}">${tr(f.label, f.ka)}</button>`;
+  const foc = document.activeElement, focIn = foc && foc.closest("#chips,#fpanel"), focSel = focIn && (foc.dataset.k ? `[data-k="${foc.dataset.k}"]` : foc.hasAttribute("data-area") ? "[data-area]" : foc.hasAttribute("data-roaster") ? "[data-roaster]" : "");
+  document.getElementById("chips").innerHTML = FILTERS.filter(chipShown).map(f => chip(f) + (f.key === "new" ? areaChip + roasterChip : "")).join("");
   if(!SHOPS.some(isNew)) document.getElementById("chips").insertAdjacentHTML("afterbegin", areaChip + roasterChip);   // Roaster comes first when there's no New chip
+  // the pull-down panel: the same filters, in groups
+  const n = visible().length, one = k => k === "area" ? areaChip : k === "roaster" ? roasterChip : FILTERS.filter(f => f.key === k && chipShown(f)).map(chip).join("");
+  document.getElementById("fpanel").innerHTML = FILTER_GROUPS.map(g => `<div class="flab">${tr(g.label, g.ka)}</div><div class="fline">${g.keys.map(one).join("")}</div>`).join("") +
+    `<div class="ffoot"><b>${SHOPS.length ? tr(`${n} ${n === 1 ? "shop" : "shops"}`, `${n} კაფე`) : ""}</b>${active.size || areaSel || roasterSel ? `<button type="button" data-clear>${tr("Clear all","გასუფთავება")}</button>` : ""}</div>`;
+  if(focSel){ const b = focIn.querySelector(focSel); if(b) b.focus({preventScroll:true}); }   // keep the keyboard's place after a redraw
   if(typeof chipsEnd === "function") chipsEnd();
+  pullSet(pullP);
 }
 
 function renderHero(){
@@ -1963,6 +1998,7 @@ function show(view){
     ve.classList.toggle("active", v===view);
     const t = document.getElementById("tab-"+v); if(t){ if(v===view) t.setAttribute("aria-current", "page"); else t.removeAttribute("aria-current"); }
   });
+  if(changed) pullTo(0, true);
   updateHeader(); navEl.classList.remove("hide");
   if(view==="events"){   // opening the tab marks what's there as seen, so the tab's dot goes away
     evLive().forEach(e => evSeen.add(e.id)); store.set("cm-ev-seen", [...evSeen].slice(-200));
@@ -1979,7 +2015,74 @@ function toast(msg){
   clearTimeout(toast._t); toast._t = setTimeout(()=>t.classList.remove("show"), 2600);
 }
 
-document.getElementById("chips").addEventListener("click", e => {
+/* ---------- Pull-down filters: 0 = just the row, 1 = every filter ---------- */
+let pullP = 0, pullRaf = 0;
+const xfEl = document.getElementById("xf"), rowEl = document.getElementById("chips"), panEl = document.getElementById("fpanel"), pullEl = document.getElementById("pull");
+const clamp1 = x => Math.max(0, Math.min(1, x));
+// closed and open heights; on a short screen the panel stops above the tabs and scrolls inside
+function pullRange(){
+  const head = document.querySelector("header").getBoundingClientRect(), closed = rowEl.offsetHeight, rest = head.top + head.height - xfEl.offsetHeight;
+  const top = panEl.scrollTop; panEl.style.height = "auto";
+  const open = Math.max(closed + 40, Math.min(panEl.scrollHeight, navEl.getBoundingClientRect().top - rest - 12));
+  panEl.style.height = open + "px"; panEl.scrollTop = top;
+  return [closed, open];
+}
+function pullSet(p){
+  pullP = p;
+  const lines = [...panEl.children], sharp = e => { e.style.opacity = e.style.filter = e.style.transform = ""; };
+  rowEl.inert = p > 0; panEl.inert = p < 1; panEl.style.visibility = p ? "visible" : "";
+  pullEl.setAttribute("aria-expanded", p === 1);
+  const d = 2 * (1 - 2 * p);   // the arrow goes flat halfway, then points up
+  pullEl.querySelector("path").setAttribute("d", `M2 ${3 - d}L7 ${3 + d}L12 ${3 - d}`);
+  if(!p){ xfEl.style.height = ""; rowEl.style.visibility = ""; sharp(rowEl); lines.forEach(sharp); return; }
+  if(!xfEl.offsetWidth) return;   // hidden on the other tabs
+  const [closed, open] = pullRange(), h = closed + (open - closed) * p, off = clamp1(p / .22);
+  xfEl.style.height = h + "px"; rowEl.style.visibility = off === 1 ? "hidden" : "";
+  if(p === 1){ lines.forEach(sharp); return; }
+  // the row blurs out, then each line of filters comes into focus as the edge passes it
+  const focus = (e, a, blur) => { e.style.opacity = a; e.style.filter = a > .99 ? "" : `blur(${((1 - a) * blur).toFixed(2)}px)`; };
+  focus(rowEl, 1 - off, 6);
+  const tops = lines.map(e => e.offsetTop - panEl.scrollTop);
+  lines.forEach((e, i) => { const a = off * (1 - Math.pow(1 - clamp1((h - tops[i] - 8) / 60), 3)); focus(e, a, 8); e.style.transform = `translateY(${(-10 * (1 - a)).toFixed(1)}px)`; });
+}
+function pullTo(to, now){
+  cancelAnimationFrame(pullRaf);
+  if(now || calm() || pullP === to){ pullSet(to); return; }
+  const from = pullP; let t0 = 0;
+  const step = t => { t0 = t0 || t; const x = clamp1((t - t0) / 340); pullSet(x === 1 ? to : from + (to - from) * (1 - Math.pow(1 - x, 3))); if(x < 1) pullRaf = requestAnimationFrame(step); };
+  pullRaf = requestAnimationFrame(step);
+}
+{
+  let d = null, dragged = false;
+  pullEl.addEventListener("pointerdown", e => {
+    if(e.button > 0 || d) return;
+    cancelAnimationFrame(pullRaf); dragged = false;
+    const [closed, open] = pullRange();
+    d = {id:e.pointerId, y:e.clientY, from:pullP, span:open - closed, hi:e.clientY, lo:e.clientY};
+    pullEl.setPointerCapture(e.pointerId);
+  });
+  pullEl.addEventListener("pointermove", e => {
+    if(!d || e.pointerId !== d.id) return;
+    const dy = e.clientY - d.y;
+    d.last = e.clientY; d.hi = Math.max(d.hi, d.last); d.lo = Math.min(d.lo, d.last);
+    if(!dragged && Math.abs(dy) < 5) return;
+    dragged = true;
+    pullSet(clamp1(d.from + dy / d.span));
+  });
+  const end = e => {
+    if(!d || e.pointerId !== d.id) return;
+    // 32 px finishes the move, unless the finger turned back before letting go
+    const home = Math.round(d.from), far = home ? d.y - d.last : d.last - d.y, back = home ? d.last - d.lo : d.hi - d.last; d = null;
+    if(dragged) pullTo(far > 32 && back < 24 ? 1 - home : home);
+    else if(pullP % 1) dragged = true, pullTo(Math.round(pullP));   // caught mid-move and let go
+    setTimeout(() => { dragged = false; }, 60);   // only the click that belongs to this drag is ignored
+  };
+  pullEl.addEventListener("pointerup", end); pullEl.addEventListener("pointercancel", end);
+  pullEl.addEventListener("click", () => { if(dragged){ dragged = false; return; } pullTo(pullP > .5 ? 0 : 1); });
+}
+addEventListener("resize", () => { if(pullP) pullSet(pullP); });
+panEl.addEventListener("click", e => { if(e.target.closest("[data-clear]")){ active.clear(); areaSel = roasterSel = null; render(); } });
+xfEl.addEventListener("click", e => {
   const b = e.target.closest(".chip"); if(!b) return;
   if(b.hasAttribute("data-area")){ if(areaSel) setArea(null); else openRoasters("area"); return; }
   if(b.hasAttribute("data-roaster")){ if(roasterSel) setRoaster(null); else openRoasters(); return; }
@@ -2782,7 +2885,7 @@ addEventListener("keydown", e => {
   if(document.getElementById("lightbox").hidden || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
   e.preventDefault(); lbGo(e.key === "ArrowLeft" ? -1 : 1);
 });
-addEventListener("keydown", e => { if(e.key !== "Escape") return; if(!document.getElementById("lightbox").hidden){ closePhoto(); return; } if(mOpen){ closeMenu(); return; } if(rOpen){ closeRoasters(); return; } closeGlass(); });
+addEventListener("keydown", e => { if(e.key !== "Escape") return; if(!document.getElementById("lightbox").hidden){ closePhoto(); return; } if(mOpen){ closeMenu(); return; } if(rOpen){ closeRoasters(); return; } if(pullP && glassPhase === "closed"){ if(panEl.contains(document.activeElement)) pullEl.focus({preventScroll:true}); pullTo(0); return; } closeGlass(); });
 
 /* ---------- Menu: the three lines turn into ×, frosted glass grows out of the button ---------- */
 const mglass = document.getElementById("mglass"), mgc = document.getElementById("mgc"), menubtn = document.getElementById("menubtn"), mclose = document.getElementById("mclose");
@@ -2882,7 +2985,7 @@ function setArea(a){
   const l = document.getElementById("list"); if(l) l.scrollTop = 0;
 }
 function chipClip(){
-  const c = document.querySelector(rKind === "area" ? ".chip[data-area]" : ".chip[data-roaster]"), r = c ? c.getBoundingClientRect() : {top:innerHeight/2-20, bottom:innerHeight/2+20, left:20, right:innerWidth-20};
+  const c = (pullP ? panEl : rowEl).querySelector(rKind === "area" ? ".chip[data-area]" : ".chip[data-roaster]"), r = c ? c.getBoundingClientRect() : {top:innerHeight/2-20, bottom:innerHeight/2+20, left:20, right:innerWidth-20};
   return `inset(${Math.max(0, r.top)}px ${Math.max(0, innerWidth - r.right)}px ${Math.max(0, innerHeight - r.bottom)}px ${Math.max(0, r.left)}px round 2px)`;
 }
 function openRoasters(kind = "roaster"){
