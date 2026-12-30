@@ -212,7 +212,13 @@ body:is(.v-faves,.v-contact,.v-events) :is(#xf,#pull){display:none}
 #fpanel .ffoot b{font-weight:500}
 #fpanel .ffoot button{position:relative;font:inherit;letter-spacing:inherit;text-transform:inherit;border-bottom:1px solid var(--hair)}
 #fpanel .ffoot button::after{content:"";position:absolute;inset:-12px -12px -8px}
-#pull{position:relative;display:flex;align-items:center;justify-content:center;width:64px;height:12px;margin:0 auto;touch-action:none}
+#pull{position:relative;display:flex;align-items:center;justify-content:center;width:64px;height:12px;margin:0 auto}
+/* a finger can pull anywhere on the header, so the page must not take up-and-down swipes there; the row still swipes sideways */
+header{-webkit-user-select:none;user-select:none}
+header input{-webkit-user-select:text;user-select:text}
+header,header *{touch-action:none}
+header .chips,header .chips *{touch-action:pan-x}
+header #fpanel.long,header #fpanel.long *{touch-action:pan-y}   /* short screens: the panel scrolls inside */
 #pull::after{content:"";position:absolute;inset:-2px -20px -30px}   /* 44 px for the finger, most of it below the header */
 #pull svg{width:14px;height:6px;display:block}
 #pull:focus-visible{outline:2px solid var(--fg);outline-offset:-1px;border-radius:6px}
@@ -2024,6 +2030,7 @@ function pullRange(){
   const head = document.querySelector("header").getBoundingClientRect(), closed = rowEl.offsetHeight, rest = head.top + head.height - xfEl.offsetHeight;
   const top = panEl.scrollTop; panEl.style.height = "auto";
   const open = Math.max(closed + 40, Math.min(panEl.scrollHeight, navEl.getBoundingClientRect().top - rest - 12));
+  panEl.classList.toggle("long", open < panEl.scrollHeight - 1);
   panEl.style.height = open + "px"; panEl.scrollTop = top;
   return [closed, open];
 }
@@ -2052,33 +2059,41 @@ function pullTo(to, now){
   const step = t => { t0 = t0 || t; const x = clamp1((t - t0) / 340); pullSet(x === 1 ? to : from + (to - from) * (1 - Math.pow(1 - x, 3))); if(x < 1) pullRaf = requestAnimationFrame(step); };
   pullRaf = requestAnimationFrame(step);
 }
+// pull anywhere on the header; taps and sideways swipes stay with whatever is under the finger
 {
-  let d = null, dragged = false;
-  pullEl.addEventListener("pointerdown", e => {
-    if(e.button > 0 || d) return;
-    cancelAnimationFrame(pullRaf); dragged = false;
-    const [closed, open] = pullRange();
-    d = {id:e.pointerId, y:e.clientY, from:pullP, span:open - closed, hi:e.clientY, lo:e.clientY};
-    pullEl.setPointerCapture(e.pointerId);
+  const hdEl = document.querySelector("header"); let d = null, dragged = false;
+  hdEl.addEventListener("pointerdown", e => {
+    if(!e.isPrimary || e.button > 0) return;
+    d = null; dragged = false;
+    if(!xfEl.offsetWidth || panEl.classList.contains("long") && panEl.contains(e.target)) return;
+    if(e.target.id === "q" && (e.pointerType === "mouse" || document.activeElement === e.target)) return;   // selecting text in the search box
+    d = {id:e.pointerId, x:e.clientX, y:e.clientY};
   });
-  pullEl.addEventListener("pointermove", e => {
+  hdEl.addEventListener("pointermove", e => {
     if(!d || e.pointerId !== d.id) return;
-    const dy = e.clientY - d.y;
+    if(!dragged){
+      const dx = Math.abs(e.clientX - d.x), dy = Math.abs(e.clientY - d.y);
+      if(Math.max(dx, dy) < 6) return;
+      if(dx > dy){ d = null; return; }
+      cancelAnimationFrame(pullRaf); dragged = true;
+      const [closed, open] = pullRange();
+      Object.assign(d, {from:pullP, span:open - closed, hi:d.y, lo:d.y});
+      hdEl.setPointerCapture(e.pointerId);
+    }
     d.last = e.clientY; d.hi = Math.max(d.hi, d.last); d.lo = Math.min(d.lo, d.last);
-    if(!dragged && Math.abs(dy) < 5) return;
-    dragged = true;
-    pullSet(clamp1(d.from + dy / d.span));
+    pullSet(clamp1(d.from + (d.last - d.y) / d.span));
   });
   const end = e => {
     if(!d || e.pointerId !== d.id) return;
+    const g = d; d = null; if(!dragged) return;
     // 32 px finishes the move, unless the finger turned back before letting go
-    const home = Math.round(d.from), far = home ? d.y - d.last : d.last - d.y, back = home ? d.last - d.lo : d.hi - d.last; d = null;
-    if(dragged) pullTo(far > 32 && back < 24 ? 1 - home : home);
-    else if(pullP % 1) dragged = true, pullTo(Math.round(pullP));   // caught mid-move and let go
+    const home = Math.round(g.from), far = home ? g.y - g.last : g.last - g.y, back = home ? g.last - g.lo : g.hi - g.last;
+    pullTo(far > 32 && back < 24 ? 1 - home : home);
     setTimeout(() => { dragged = false; }, 60);   // only the click that belongs to this drag is ignored
   };
-  pullEl.addEventListener("pointerup", end); pullEl.addEventListener("pointercancel", end);
-  pullEl.addEventListener("click", () => { if(dragged){ dragged = false; return; } pullTo(pullP > .5 ? 0 : 1); });
+  hdEl.addEventListener("pointerup", end); hdEl.addEventListener("pointercancel", end);
+  hdEl.addEventListener("click", e => { if(dragged){ dragged = false; e.preventDefault(); e.stopPropagation(); } }, true);
+  pullEl.addEventListener("click", () => pullTo(pullP > .5 ? 0 : 1));
 }
 addEventListener("resize", () => { if(pullP) pullSet(pullP); });
 panEl.addEventListener("click", e => { if(e.target.closest("[data-clear]")){ active.clear(); areaSel = roasterSel = null; render(); } });
