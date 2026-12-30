@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "shops": [
     {
       "id": "shavi-original",
@@ -2820,6 +2820,7 @@
         "09:00-21:00",
         "09:00-21:00"
       ],
+      "paused": true,
       "roasts": false,
       "beans": false,
       "laptop": true,
@@ -2830,8 +2831,8 @@
       "top": 56,
       "instagram": "anxiousandtired.coffeeshop",
       "place_id": "ChIJpy8IxAQNREARiugZxiwSFcM",
-      "note": "Cosy little café in Chugureti with coffee, matcha drinks, teas and cake. Open 9:00–21:00 every day.",
-      "note_ka": "მყუდრო პატარა კაფე ჩუღურეთში: ყავა, მატჩას სასმელები, ჩაი და ნამცხვრები. ღიაა ყოველდღე 9:00–21:00.",
+      "note": "Cosy little café in Chugureti with coffee, matcha drinks, teas and cake.",
+      "note_ka": "მყუდრო პატარა კაფე ჩუღურეთში: ყავა, მატჩას სასმელები, ჩაი და ნამცხვრები.",
       "pets": true,
       "photos": [
         {
