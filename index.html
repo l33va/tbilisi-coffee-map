@@ -1173,6 +1173,10 @@ function status(shop, now = tbilisiNow()){
 function opensBefore9(shop, now = tbilisiNow()){
   const t = span(hoursOn(shop, 0)); return !!t && t.open < 9*60;
 }
+// "late" = open till 22:00 or later today
+function openLate(shop){
+  const t = span(hoursOn(shop, 0)); return !!t && t.close >= 22*60;
+}
 const clock = m => { m = ((m % 1440) + 1440) % 1440; return String(Math.floor(m/60)).padStart(2,"0") + ":" + String(m%60).padStart(2,"0"); };
 /* "till 21:00", "closing in 40 min", "opens 09:00" … */
 function whenText(st, now){
@@ -1232,15 +1236,17 @@ function focus(s){
 const FILTERS = [
   {key:"new",      label:"New",            ka:"ახალი",            test:s => isNew(s)},
   {key:"breakfast",label:"Breakfast",      ka:"საუზმე",           test:s => s.breakfast === true},
+  {key:"laptop",   label:"Laptop OK",      ka:"ლეპტოპით",         test:s => s.laptop === true},
   {key:"roasts",   label:"Roasts own",     ka:"საკუთარი მოხალვა", test:s => s.roasts},
   {key:"beans",    label:"Sells beans",    ka:"ყიდის მარცვალს",   test:s => s.beans === true},
   {key:"delivery", label:"Delivery",       ka:"მიტანა",           test:s => deliveryLinks(s).length > 0},
   {key:"early",    label:"Opens before 9", ka:"იხსნება 9-მდე",    test:s => opensBefore9(s)},
+  {key:"late",     label:"Open late",      ka:"ღიაა გვიანამდე",   test:s => openLate(s)},
   {key:"pour",     label:"Pour-over",      ka:"ფილტრი",           test:s => s.brew.includes("v60") || s.brew.includes("chemex") || s.brew.includes("aeropress")},
 ];
 // how the pull-down panel sorts them; every filter belongs in one group
 const FILTER_GROUPS = [
-  {label:"Place",             ka:"ადგილი",            keys:["new","area","early"]},
+  {label:"Place",             ka:"ადგილი",            keys:["new","area","early","late","laptop"]},
   {label:"Coffee",            ka:"ყავა",              keys:["roaster","roasts","pour","beans"]},
   {label:"Food and delivery", ka:"საჭმელი და მიტანა", keys:["breakfast","delivery"]},
 ];
