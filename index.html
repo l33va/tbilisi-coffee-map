@@ -22,6 +22,14 @@ function cmApplyTheme(choice){
   var m = document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute("content", light ? "#EBEBE7" : "#161616");
 }
 (function(){ var c = "auto"; try{ c = (JSON.parse(localStorage.getItem("cm-prefs")) || {}).theme || "auto"; }catch(e){} cmApplyTheme(c); })();
+/* tbilisicoffeemap.com/#dont-count-me leaves this phone out of the GoatCounter numbers, #count-me puts it back.
+   Runs before the counter loads, so the visit that opens the link isn't counted either. "skipgc" is GoatCounter's own switch. */
+function cmCountLink(){
+  var h = location.hash; if(h !== "#dont-count-me" && h !== "#count-me") return false;
+  try{ if(h === "#dont-count-me") localStorage.setItem("skipgc", "t"); else localStorage.removeItem("skipgc"); }catch(e){}
+  return true;
+}
+cmCountLink();
 </script>
 <style>
 /* ============================================================
@@ -987,7 +995,7 @@ html.snow .search::before{left:22px;right:22px;bottom:calc(100% - 1px);--m:var(-
           <b style="color:var(--brew)">E V B A C</b><span data-t="brewd">How a shop brews: espresso, V60, batch brew, AeroPress, Chemex</span>
         </div>
       </div>
-      <div class="about-sec"><div class="lab" style="margin-top:0" data-t="privh">Privacy</div><p data-t="priv">We count visits anonymously with GoatCounter. No cookies, no accounts, nothing personal. Your favourites and the shops you've been to stay on your phone. <a href="privacy.html">Privacy policy</a></p></div>
+      <div class="about-sec"><div class="lab" style="margin-top:0" data-t="privh">Privacy</div><p data-t="priv">We count visits anonymously with GoatCounter. No cookies, no accounts, nothing personal. Your favourites and the shops you've been to stay on your phone. <a href="privacy.html">Privacy policy</a></p><p id="about-skip" hidden></p></div>
       <div class="about-sec"><div class="lab" style="margin-top:0" data-t="datah">Data and credits</div><p id="about-data"></p><p data-t="stainc" style="margin-top:8px">Some cup stains by <a href="https://www.vector4free.com" target="_blank" rel="noopener">Vector4Free</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, slightly changed.</p></div>
       <div class="about-sec"><div class="lab" style="margin-top:0" data-t="touchh">Get in touch</div><p><span data-t="touch">Made in Tbilisi by Levan Bezarashvili. Write to</span><a id="about-mail" href="mailto:bezarashwili@gmail.com">bezarashwili@gmail.com</a></p></div>
     </div>
@@ -1909,7 +1917,7 @@ function renderMap(list){
     const f = s._f;
     const lab = s._st.open && f.b < 1 ? `<span class="plab${f.cls === "soon" ? " soon" : ""}">${esc(s.name)}${f.cls === "soon" ? " · " + tr(`${s._st.closesIn} min`, `${s._st.closesIn} წთ`) : ""}</span>` : "";
     const icon = L.divIcon({className:"", html:`<div class="pin ${f.cls} ${isNew(s)?"new":""} ${favs.has(s.id)?"starred":""} ${s.id===sel?"sel":""}" style="--b:${f.b}px;--o:${f.o}"></div>${been[s.id] ? `<div class="pstain ${f.cls}">${stainSvg(s.id)}</div>` : ""}${lab}`, iconSize:[16,16], iconAnchor:[8,8]});
-    markers[s.id] = L.marker(s.coords, {icon, title:s.name, alt:s.name}).on("click", () => openSheet(s.id)).addTo(layer);
+    markers[s.id] = L.marker(s.coords, {icon, title:s.name, alt:s.name}).on("click", () => { openSheet(s.id); countShop(s); }).addTo(layer);
   });
   if(sel && !markers[sel]) closeSheet();
   cullLabels();
@@ -2387,6 +2395,14 @@ async function drawShopCard(s, mode = "story"){
 /* a link that opens straight on this shop's card: tbilisicoffeemap.com/#shop/brinks */
 const shopLink = id => location.origin + location.pathname.replace(/index\.html$/, "") + "#shop/" + encodeURIComponent(id);
 function openFromLink(){
+  if(cmCountLink()){
+    history.replaceState(null, "", location.pathname + location.search);
+    if(glassPhase !== "closed") closeGlass(true);
+    renderAbout(); show("contact"); document.querySelector('#seg [data-panel="about"]').click();
+    document.getElementById("about-skip").parentElement.scrollIntoView({block:"center"});
+    toast(notCounted() ? tr("Done. This phone isn't counted.","მზადაა. ეს ტელეფონი არ ითვლება.") : tr("This phone is counted.","ეს ტელეფონი ითვლება."));
+    return;
+  }
   const m = location.hash.match(/^#shop\/([^/?#]+)/); if(!m) return;
   const id = decodeURIComponent(m[1]);
   history.replaceState(null, "", location.pathname + location.search);   // so closing the card or reloading doesn't reopen it
@@ -2451,8 +2467,21 @@ async function shareShop(id, mode = "story"){
 }
 /* Anonymous counts (GoatCounter): no cookies, nothing personal */
 function countEvent(path, title){
-  try{ if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({path, title, event:true}); }catch(e){}
+  const send = () => { try{ window.goatcounter.count({path, title, event:true}); }catch(e){} };
+  if(window.goatcounter && window.goatcounter.count){ send(); return; }
+  const s = document.querySelector("script[data-goatcounter]");   // the counter is still loading, e.g. a shared link just opened
+  if(s) s.addEventListener("load", send, {once:true});
 }
+/* A café's page opened, from the list, faves, map, an event or a shared link. Counted once per café per visit:
+   opening it again within 8 hours (GoatCounter's own length of a visit) doesn't count. */
+const VISIT_MS = 8 * 3600e3, shopOpened = new Map();
+function countShop(s){
+  const last = shopOpened.get(s.id), now = Date.now();
+  if(last && now - last < VISIT_MS) return;
+  shopOpened.set(s.id, now);
+  countEvent("open-shop/" + s.id, "Café opened · " + s.name);
+}
+const notCounted = () => { try{ return localStorage.getItem("skipgc") === "t"; }catch(e){ return false; } };
 document.addEventListener("click", e => {
   const a = e.target.closest && e.target.closest("a[data-ev]");
   if(a) countEvent(`${a.dataset.ev}/${a.dataset.shop}`, `${a.dataset.ev} · ${a.dataset.shop}`);
@@ -2751,6 +2780,7 @@ function openGlass(id, src = "faves"){
 function fillCard(s, i, total, back, onBack){
   const id = s.id;
   glassShop = id; glassCard = [i, total, back, onBack];
+  countShop(s);
   gc.innerHTML = glassHtml(s, i, total, back);
   document.getElementById("gback").onclick = onBack;
   const gall = document.getElementById("gevall"); if(gall) gall.onclick = () => { closeGlass(true); show("events"); };
@@ -3075,6 +3105,8 @@ function renderPrefs(){
     sw(tr("Reduce motion","ნაკლები ანიმაცია"), "data-calm", calm());
 }
 function renderAbout(){
+  const skip = document.getElementById("about-skip"); skip.hidden = !notCounted();
+  skip.innerHTML = `${tr("Visits from this phone aren't counted.","ამ ტელეფონიდან ვიზიტები არ ითვლება.")} <a href="#count-me">${tr("Count them again","ისევ დათვლა")}</a>`;
   document.getElementById("about-data").textContent =
     tr(`${SHOPS.length} shops${UPDATED ? ", list updated " + UPDATED : ""}. Hours are read in Tbilisi time. Map data © OpenStreetMap contributors. Map by Leaflet. Type: Archivo Black, IBM Plex Mono and Noto Sans Georgian.`,
        `${SHOPS.length} კაფე${UPDATED ? ", სია განახლდა " + UPDATED : ""}. საათები თბილისის დროით. რუკის მონაცემები © OpenStreetMap-ის მონაწილეები. რუკა: Leaflet. შრიფტები: Archivo Black, IBM Plex Mono და Noto Sans Georgian.`);
