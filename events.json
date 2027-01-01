@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "events": [
     {
       "id": "coffeelab-amerimeri-2026-12-05",
@@ -1404,17 +1404,19 @@
         "okro"
       ],
       "date": "2026-12-28",
+      "days": [0, 1, 2, 3, 4, 5, 6],
+      "until": "2027-01-31",
       "time": "",
       "tag": "Exhibition",
       "tag_ka": "გამოფენა",
-      "title": "Mie Fukushima exhibition opens",
-      "title_ka": "მიე ფუკუშიმას გამოფენის გახსნა",
+      "title": "Mie Fukushima exhibition",
+      "title_ka": "მიე ფუკუშიმას გამოფენა",
       "where": "12 Iakob Nikoladze St",
       "where_ka": "12 Iakob Nikoladze St",
-      "text": "\"He is.\", new works in indigo dye, sumi ink and washi paper by Tbilisi-based Japanese artist Mie Fukushima, from 28 December.",
-      "text_ka": "„He is.“ — თბილისში მცხოვრები იაპონელი მხატვრის, მიე ფუკუშიმას ახალი ნამუშევრები ინდიგოთი, სუმის მელნითა და ვაშის ქაღალდზე, 28 დეკემბრიდან.",
+      "text": "\"He is.\", new works in indigo dye, sumi ink and washi paper by Tbilisi-based Japanese artist Mie Fukushima, on view until the end of January.",
+      "text_ka": "„He is.“ — თბილისში მცხოვრები იაპონელი მხატვრის, მიე ფუკუშიმას ახალი ნამუშევრები ინდიგოთი, სუმის მელნითა და ვაშის ქაღალდზე, იანვრის ბოლომდე.",
       "source": "post",
-      "url": "https://www.instagram.com/p/DhCtLRJxiwO/"
+      "url": "https://www.instagram.com/p/DhiFwK_IDFs/"
     },
     {
       "id": "okro-sushi-event-2027-01-10",
@@ -2574,6 +2576,205 @@
       "entry_ka": "უფასო",
       "source": "post",
       "url": "https://www.instagram.com/p/DhiGdffJG71/"
+    },
+    {
+      "id": "chika-lid-figurines-2026-12-30",
+      "kind": "menu",
+      "who": "Chika",
+      "shops": [
+        "chika-rustaveli",
+        "chika-laghidze",
+        "chika-orbeliani"
+      ],
+      "seen": "2027-01-01",
+      "until": "2027-01-20",
+      "title": "Collect five figurines, get a free drink",
+      "title_ka": "შეაგროვეთ ხუთი ფიგურა და მიიღეთ უფასო სასმელი",
+      "where": "All locations",
+      "where_ka": "ყველა ფილიალში",
+      "text": "Takeaway cup lids come with tiny holiday figurines: Santa and the Christmas tree at 9 Kostava, the snowman and the mitten at 6 Laghidze, the Grinch at Bazari Orbeliani. Collect all five and any drink is free, until 20 January. The gingerbread cookies were also added in December.",
+      "text_ka": "წასაღები ჭიქების თავსახურებზე პატარა საახალწლო ფიგურებია: სანტა და ნაძვის ხე კოსტავას 9-ში, თოვლის ბაბუა და ხელთათმანი ლაღიძის 6-ში, გრინჩი ბაზარ ორბელიანში. შეაგროვეთ ხუთივე და ნებისმიერი სასმელი უფასოა, 20 იანვრის ჩათვლით. დეკემბერში ჯანჯაფილის ორცხობილებიც დაემატა.",
+      "source": "post",
+      "url": "https://www.instagram.com/chika.coffee/reel/DhkaLxPuLg-/",
+      "photos": [
+        {
+          "src": "photos/chika-lid-figurines-2026-12-30-1.webp",
+          "alt": "Santa and Christmas tree figurines on Chika cup lids"
+        }
+      ]
+    },
+    {
+      "id": "barr-new-year-2026-12-30",
+      "kind": "menu",
+      "who": "BARR",
+      "shops": [
+        "barr"
+      ],
+      "seen": "2027-01-01",
+      "title": "New Year menu",
+      "title_ka": "საახალწლო მენიუ",
+      "where": "64 Ilia Chavchavadze Ave",
+      "where_ka": "64 Ilia Chavchavadze Ave",
+      "text": "Olivier with mortadella and red caviar, vinaigrette with anchovies, crepes with chicken, mushrooms and mozzarella, a potato waffle with creamy shrimp, and flatbread with red caviar and butter. The charity holiday cups are on until 31 January: 1 GEL from every large drink goes to First Step Georgia.",
+      "text_ka": "ოლივიე მორტადელითა და წითელი ხიზილალით, ვინეგრეტი ანჩოუსით, ბლინები ქათმით, სოკოთი და მოცარელით, კარტოფილის ვაფლი კრევეტებით ნაღების სოუსში და ბრტყელი პური წითელი ხიზილალითა და კარაქით. საქველმოქმედო სადღესასწაულო ჭიქები 31 იანვრამდეა: ყოველი დიდი სასმელიდან 1 ლარი First Step Georgia-ს გადაეცემა.",
+      "source": "post",
+      "url": "https://www.instagram.com/barr.tbs/p/DhkLLfulwTw/",
+      "photos": [
+        {
+          "src": "photos/barr-new-year-2026-12-30-1.webp",
+          "alt": "Olivier with mortadella, red caviar and quail egg"
+        },
+        {
+          "src": "photos/barr-new-year-2026-12-30-2.webp",
+          "alt": "Beetroot vinaigrette with anchovies and parmesan croutons"
+        }
+      ]
+    },
+    {
+      "id": "21pm-new-year-2026-12-28",
+      "kind": "menu",
+      "who": "21PM",
+      "shops": [
+        "21pm"
+      ],
+      "seen": "2027-01-01",
+      "title": "New Year menu",
+      "title_ka": "საახალწლო მენიუ",
+      "where": "21 Petre Melikishvili St",
+      "where_ka": "21 Petre Melikishvili St",
+      "text": "Olivier with chicken or salmon (23 / 29 GEL), dressed herring (25), caviar tartlets (32), crepes with salmon or caviar (22 / 32), cherry vareniki (18 / 25) and Bird's Milk cake (17). To drink: mulled wine (15), a tangerine cocktail (23), cinnabon or honey raf (18).",
+      "text_ka": "ოლივიე ქათმით ან ორაგულით (23 / 29 ლარი), შუბა (25), ტარტალეტები ხიზილალით (32), ბლინები ორაგულით ან ხიზილალით (22 / 32), ალუბლის ვარენიკები (18 / 25) და ტორტი „ჩიტის რძე“ (17). სასმელები: გლინტვაინი (15), მანდარინის კოქტეილი (23), სინაბონის ან თაფლის რაფი (18).",
+      "source": "post",
+      "url": "https://www.instagram.com/21pm.cafe/p/DhfjImbjhk5/",
+      "photos": [
+        {
+          "src": "photos/21pm-new-year-2026-12-28-1.webp",
+          "alt": "Olivier salad with salmon and boiled egg"
+        },
+        {
+          "src": "photos/21pm-new-year-2026-12-28-2.webp",
+          "alt": "Cherry vareniki with sour cream"
+        }
+      ]
+    },
+    {
+      "id": "coffee-line-winter-drinks-2026-12-28",
+      "kind": "menu",
+      "who": "Coffee Line",
+      "shops": [
+        "coffee-line"
+      ],
+      "seen": "2027-01-01",
+      "title": "Winter drinks",
+      "title_ka": "ზამთრის სასმელები",
+      "where": "10 Konstantine Eristavi St",
+      "where_ka": "10 Konstantine Eristavi St",
+      "text": "Five new drinks: cocoa with marshmallows and cotton candy, ginger-honey latte, spruce-infused mulled wine with cornelian cherries, sea buckthorn and quince tea, and berry and winter spice tea. The New Year salad set and the duck with caramelised pear were also added in December.",
+      "text_ka": "ხუთი ახალი სასმელი: კაკაო მარშმელოუთი და შაქრის ბამბით, ჯანჯაფილისა და თაფლის ლატე, გლინტვაინი ნაძვის არომატითა და შინდით, ქაცვისა და კომშის ჩაი და კენკრისა და ზამთრის სანელებლების ჩაი. დეკემბერში საახალწლო სალათების სეტი და იხვი დაკარამელებული მსხლითაც დაემატა.",
+      "source": "post",
+      "url": "https://www.instagram.com/coffee_line.ge/p/DhfcZThDCPc/",
+      "photos": [
+        {
+          "src": "photos/coffee-line-winter-drinks-2026-12-28-1.webp",
+          "alt": "Ginger-honey latte"
+        },
+        {
+          "src": "photos/coffee-line-winter-drinks-2026-12-28-2.webp",
+          "alt": "Spruce-infused mulled wine with cornelian cherries"
+        }
+      ]
+    },
+    {
+      "id": "minimalist-gingerbread-cocoa-2026-12-29",
+      "kind": "menu",
+      "who": "Minimalist",
+      "shops": [
+        "minimalist"
+      ],
+      "seen": "2027-01-01",
+      "title": "Gingerbread cocoa",
+      "title_ka": "ჯანჯაფილის ორცხობილის კაკაო",
+      "where": "110 Zakaria Paliashvili St",
+      "where_ka": "110 Zakaria Paliashvili St",
+      "text": "Cocoa with whipped cream and a gingerbread man on top. The brioche with cream cheese and caviar was also added in December.",
+      "text_ka": "კაკაო ათქვეფილი ნაღებითა და ჯანჯაფილის კაცუნათი. დეკემბერში ბრიოში კრემ-ყველითა და ხიზილალითაც დაემატა.",
+      "source": "post",
+      "url": "https://www.instagram.com/minimalist.tbilisi/reel/DhiDLKpOJ-C/",
+      "photos": [
+        {
+          "src": "photos/minimalist-gingerbread-cocoa-2026-12-29-1.webp",
+          "alt": "Gingerbread cocoa with whipped cream and a gingerbread man"
+        }
+      ]
+    },
+    {
+      "id": "loomba-holiday-2026-12-28",
+      "kind": "menu",
+      "who": "Food Lab by Loomba",
+      "shops": [
+        "loomba"
+      ],
+      "seen": "2027-01-01",
+      "title": "Christmas Balls and Holiday Bars",
+      "title_ka": "საშობაო ბურთულები და სადღესასწაულო ბატონჩიკები",
+      "where": "10 Akaki Shanidze St",
+      "where_ka": "10 Akaki Shanidze St",
+      "text": "Two festive sweets, sold one by one or in a gift box of four Christmas Balls and four Holiday Bars. At the café or on Wolt.",
+      "text_ka": "ორი სადღესასწაულო ტკბილეული, ცალობით ან სასაჩუქრე ყუთში: ოთხი საშობაო ბურთულა და ოთხი ბატონჩიკი. კაფეში ან Wolt-ზე.",
+      "source": "post",
+      "url": "https://www.instagram.com/loombafoodlab/p/Dhfq3XCjZJ-/",
+      "photos": [
+        {
+          "src": "photos/loomba-holiday-2026-12-28-1.webp",
+          "alt": "Gift box of Christmas Balls and Holiday Bars"
+        }
+      ]
+    },
+    {
+      "id": "brio-focaccia-2026-12-28",
+      "kind": "menu",
+      "who": "brio",
+      "shops": [
+        "brio"
+      ],
+      "seen": "2027-01-01",
+      "title": "Focaccia sandwiches",
+      "title_ka": "ფოკაჩას სენდვიჩები",
+      "where": "61 Gorgasali St",
+      "where_ka": "61 Gorgasali St",
+      "text": "Focaccia sandwiches made through the day in the kitchen of sister restaurant Luca. The salmon croissant and the bumble coffee (espresso with fresh orange juice) were also added in December.",
+      "text_ka": "ფოკაჩას სენდვიჩები, რომლებსაც მთელი დღე ამზადებენ მეგობარი რესტორნის, Luca-ს სამზარეულოში. დეკემბერში ორაგულის კრუასანი და ბამბლ ყავაც (ესპრესო ახალგამოწურული ფორთოხლის წვენით) დაემატა.",
+      "source": "post",
+      "url": "https://www.instagram.com/brio.specialty.coffee/reel/Dhf81U6gjCv/",
+      "photos": [
+        {
+          "src": "photos/brio-focaccia-2026-12-28-1.webp",
+          "alt": "Three focaccia sandwiches on a plate"
+        }
+      ]
+    },
+    {
+      "id": "industrial-champagne-2026-12-30",
+      "kind": "menu",
+      "who": "Industrial Specialty Coffee",
+      "shops": [
+        "industrial"
+      ],
+      "seen": "2027-01-01",
+      "title": "Free glass of champagne",
+      "title_ka": "უფასო ჭიქა შამპანური",
+      "where": "27/29 Ilia Chavchavadze Ave",
+      "where_ka": "27/29 Ilia Chavchavadze Ave",
+      "text": "A complimentary glass of champagne for the holidays. The post gives no conditions or end date, so ask when you order. A few days earlier they also posted a free small Americano or cappuccino with any breakfast.",
+      "text_ka": "სადღესასწაულოდ ერთი ჭიქა შამპანური უფასოა. პოსტში პირობები და ვადა არ წერია, ამიტომ შეკვეთისას ჰკითხეთ. რამდენიმე დღით ადრე ნებისმიერ საუზმესთან უფასო პატარა ამერიკანო ან კაპუჩინოც გამოაცხადეს.",
+      "source": "post",
+      "url": "https://www.instagram.com/industrialcoffee.ge/reel/Dhj2knAzO8n/",
+      "photos": [
+        {
+          "src": "photos/industrial-champagne-2026-12-30-1.webp",
+          "alt": "Champagne poured into a glass"
+        }
+      ]
     }
   ]
 }
